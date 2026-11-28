@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-repricing-of-economic-power",
+    title: "The Repricing of Economic Power",
+    excerpt: "The most consequential financial development is the growing separation between the countries financing AI, those manufacturing its infrastructure and those capturing its economic value.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=800&q=80",
+    date: "November 28, 2026",
+    read: "5 min read",
+    time: "20:00",
+    kind: "night"
+  },
+  {
     url: "/europes-great-fracture-2026-11-28",
     title: "Europe's Great Fracture",
     excerpt: "France keeps market access but loses ground as Europe's capital reallocation begins to separate transformation from continuity.",
