@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-weekend-edition-the-great-repricing",
+    title: "The Inflection Point: the Big Take: Weekend Edition the Great Repricing",
+    excerpt: "A new hierarchy of technological and sovereign power is forming, determined by the availability, nationality and cost of capital.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=80",
+    date: "November 28, 2026",
+    read: "4 min read",
+    time: "19:12",
+    kind: "day"
+  },
+  {
     url: "/the-productivity-dividend-trap",
     title: "The Productivity Dividend Trap",
     excerpt: "Europe can lead in AI adoption yet fall behind in capital formation, sovereignty and wealth creation.",
