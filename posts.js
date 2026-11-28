@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europes-great-fracture-2026-11-28",
+    title: "Europe's Great Fracture",
+    excerpt: "France keeps market access but loses ground as Europe's capital reallocation begins to separate transformation from continuity.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80",
+    date: "November 28, 2026",
+    read: "9 min read",
+    time: "19:53",
+    kind: "day"
+  },
+  {
     url: "/the-inflection-point-the-big-take-weekend-edition-the-great-repricing",
     title: "The Inflection Point: the Big Take: Weekend Edition the Great Repricing",
     excerpt: "A new hierarchy of technological and sovereign power is forming, determined by the availability, nationality and cost of capital.",
