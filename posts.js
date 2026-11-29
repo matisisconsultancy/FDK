@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-global-take-the-inflection-point",
+    title: "*The Global Take: The Inflection Point: *",
+    excerpt: "Why the international financial media may be misreading Europe's political future — and what a counter-cycle would mean for European assets.",
+    tag: "Midday Pulse · Europe",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80",
+    date: "November 29, 2026",
+    read: "5 min read",
+    time: "16:46",
+    kind: "day"
+  },
+  {
     url: "/the-inflection-point-sunday-europes-great-fracture",
     title: "The Inflection Point: Sunday Europe's Great Fracture",
     excerpt: "Why Europe's fiscal, social and energy pressures are converging into a self-reinforcing loop of capital erosion.",
