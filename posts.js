@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/one-by-velocity-intelligence-portfolio",
+    title: "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
+    excerpt: "The GVI headline holds at 108.0 as US retail evidence signals AI moving from compute to commercial power.",
+    tag: "GVI · Macro",
+    slot: "GVI",
+    image: "https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=800&q=80",
+    date: "November 29, 2026",
+    read: "5 min read",
+    time: "11:32",
+    kind: "day"
+  },
+  {
     url: "/european-banking-union-sunday-edition",
     title: "European Banking Union: Sunday Edition",
     excerpt: "Italy's banking consolidation contest has become the testing ground for Europe's unfinished Banking Union.",
