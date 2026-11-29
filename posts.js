@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-political-repricing",
+    title: "The Great Political Repricing",
+    excerpt: "Political outcomes, not technological performance, may determine the next rotation of global capital.",
+    tag: "Morning Brief · Macro",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1454372182658-c712e4c5a1db?auto=format&fit=crop&w=800&q=80",
+    date: "November 29, 2026",
+    read: "4 min read",
+    time: "10:39",
+    kind: "day"
+  },
+  {
     url: "/edition-the-big-take",
     title: "Edition: The Big Take",
     excerpt: "Technological acceleration and sovereign financial resilience are becoming inseparable — and the divide is widening.",
