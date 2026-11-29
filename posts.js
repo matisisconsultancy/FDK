@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-ballot-box-strikes-back",
+    title: "The Ballot Box Strikes Back",
+    excerpt: "Spain's record 18:00 turnout challenges a PP–Vox consensus and sets up a potential repricing across Spanish assets.",
+    tag: "The Close · Political Risk",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    date: "November 29, 2026",
+    read: "5 min read",
+    time: "19:24",
+    kind: "night"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-11-29",
     title: "GVI Corporate Benchmark",
     excerpt: "AI is repricing intermediation; the next winners convert abundant intelligence into trusted transactions and sustainable returns.",
