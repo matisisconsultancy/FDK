@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-two-speeds-of-intelligence",
+    title: "The Two Speeds of Intelligence",
+    excerpt: "Today's review confirms the central thesis holds — no new material inflection — as the United States defends its computing edge and China fights to preserve its innovation velocity.",
+    tag: "Midday Pulse · AI",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=800&q=80",
+    date: "November 29, 2026",
+    read: "4 min read",
+    time: "13:19",
+    kind: "day"
+  },
+  {
     url: "/one-by-velocity-intelligence-portfolio",
     title: "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
     excerpt: "The GVI headline holds at 108.0 as US retail evidence signals AI moving from compute to commercial power.",
