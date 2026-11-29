@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-banking-union-sunday-edition",
+    title: "European Banking Union: Sunday Edition",
+    excerpt: "Italy's banking consolidation contest has become the testing ground for Europe's unfinished Banking Union.",
+    tag: "In Focus · Banking",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=80",
+    date: "November 29, 2026",
+    read: "6 min read",
+    time: "11:20",
+    kind: "day"
+  },
+  {
     url: "/the-great-capital-disconnect",
     title: "The Great Capital Disconnect",
     excerpt: "Equities are rallying while institutional capital withdraws — the next phase of The Great Split separates price recovery from durable, productive capital.",
