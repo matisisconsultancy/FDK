@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-sunday-europes-great-fracture",
+    title: "The Inflection Point: Sunday Europe's Great Fracture",
+    excerpt: "Why Europe's fiscal, social and energy pressures are converging into a self-reinforcing loop of capital erosion.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=800&q=80",
+    date: "November 29, 2026",
+    read: "5 min read",
+    time: "14:12",
+    kind: "day"
+  },
+  {
     url: "/the-two-speeds-of-intelligence",
     title: "The Two Speeds of Intelligence",
     excerpt: "Today's review confirms the central thesis holds — no new material inflection — as the United States defends its computing edge and China fights to preserve its innovation velocity.",
