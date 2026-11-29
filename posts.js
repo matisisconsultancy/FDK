@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/edition-the-big-take",
+    title: "Edition: The Big Take",
+    excerpt: "Technological acceleration and sovereign financial resilience are becoming inseparable — and the divide is widening.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80",
+    date: "November 29, 2026",
+    read: "5 min read",
+    time: "09:57",
+    kind: "day"
+  },
+  {
     url: "/the-repricing-of-economic-power",
     title: "The Repricing of Economic Power",
     excerpt: "The most consequential financial development is the growing separation between the countries financing AI, those manufacturing its infrastructure and those capturing its economic value.",
