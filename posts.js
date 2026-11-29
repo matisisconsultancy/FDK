@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-capital-disconnect",
+    title: "The Great Capital Disconnect",
+    excerpt: "Equities are rallying while institutional capital withdraws — the next phase of The Great Split separates price recovery from durable, productive capital.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80",
+    date: "November 29, 2026",
+    read: "4 min read",
+    time: "11:12",
+    kind: "day"
+  },
+  {
     url: "/the-great-political-repricing",
     title: "The Great Political Repricing",
     excerpt: "Political outcomes, not technological performance, may determine the next rotation of global capital.",
