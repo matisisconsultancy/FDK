@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-repricing-of-certainty",
+    title: "The Great Repricing of Certainty",
+    excerpt: "Spain's turnout shock, OPEC+'s deferral and the AI financing question all price the same variable: declining institutional predictability.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1504198266287-1659872e6590?auto=format&fit=crop&w=800&q=80",
+    date: "November 29, 2026",
+    read: "5 min read",
+    time: "19:52",
+    kind: "night"
+  },
+  {
     url: "/the-ballot-box-strikes-back",
     title: "The Ballot Box Strikes Back",
     excerpt: "Spain's record 18:00 turnout challenges a PP–Vox consensus and sets up a potential repricing across Spanish assets.",
