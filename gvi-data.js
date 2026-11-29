@@ -177,7 +177,8 @@ window.GVI_DATA = {
       "the-gravity-of-capital",
       "the-new-geography-of-economic-power",
       "the-great-contest-for-returns",
-      "one-by-velocity-intelligence-portfolio"
+      "one-by-velocity-intelligence-portfolio",
+      "gvi-corporate-benchmark-2026-11-29"
     ]
   },
   "daily": {
@@ -3414,7 +3415,7 @@ window.GVI_DATA = {
     ]
   },
   "corporateBenchmark": {
-    "asOf": "2026-11-18",
+    "asOf": "2026-11-29",
     "title": "GVI Corporate Benchmark",
     "leaders": [
       {
@@ -3422,80 +3423,80 @@ window.GVI_DATA = {
         "name": "TSMC",
         "score": 99.8,
         "delta": 0,
-        "trend": "flat",
-        "note": "October revenue rose 59.7% to NT$586.89bn."
+        "trend": "up",
+        "note": "Advanced manufacturing"
       },
       {
         "rank": 2,
         "name": "Microsoft",
         "score": 99.4,
         "delta": 0,
-        "trend": "flat",
-        "note": null
+        "trend": "up",
+        "note": "Enterprise AI orchestration"
       },
       {
         "rank": 3,
         "name": "Schneider Electric",
         "score": 99,
         "delta": 0,
-        "trend": "flat",
-        "note": null
+        "trend": "up",
+        "note": "Electrical infrastructure"
       },
       {
         "rank": 4,
         "name": "Amazon",
         "score": 98.8,
         "delta": 0,
-        "trend": "flat",
-        "note": null
+        "trend": "up",
+        "note": "Cloud and intelligent commerce"
       },
       {
         "rank": 5,
         "name": "ASML",
         "score": 98.2,
         "delta": 0,
-        "trend": "flat",
-        "note": null
+        "trend": "up",
+        "note": "Advanced lithography"
       },
       {
         "rank": 6,
         "name": "Nvidia",
-        "score": 98.1,
-        "delta": 0.3,
-        "trend": "up",
-        "note": "Upgraded 0.3 (rank 7 to 6); governance discount stays until succession and financing strategy are clear."
+        "score": 98,
+        "delta": 0,
+        "trend": "down",
+        "note": "Computing; institutional risk"
       },
       {
         "rank": 7,
         "name": "Broadcom",
         "score": 97.8,
         "delta": 0,
-        "trend": "flat",
-        "note": null
+        "trend": "up",
+        "note": "Custom silicon and networking"
       },
       {
         "rank": 8,
         "name": "Siemens AG",
         "score": 97.7,
         "delta": 0,
-        "trend": "flat",
-        "note": "FY2026 free cash flow of €12.1bn."
+        "trend": "up",
+        "note": "Industrial intelligence"
       },
       {
         "rank": 9,
         "name": "Siemens Energy",
         "score": 97.6,
         "delta": 0,
-        "trend": "flat",
-        "note": "Pre-tax free cash flow of €8.8bn."
+        "trend": "up",
+        "note": "Electricity infrastructure"
       },
       {
         "rank": 10,
         "name": "Palantir",
         "score": 97.5,
         "delta": 0,
-        "trend": "flat",
-        "note": null
+        "trend": "up",
+        "note": "Operational AI"
       }
     ],
     "laggards": [
@@ -3505,7 +3506,7 @@ window.GVI_DATA = {
         "score": 61.3,
         "delta": 0,
         "trend": "flat",
-        "note": null
+        "note": "Industrial restructuring"
       },
       {
         "rank": 2,
@@ -3513,7 +3514,7 @@ window.GVI_DATA = {
         "score": 63.4,
         "delta": 0,
         "trend": "flat",
-        "note": null
+        "note": "Turnaround execution"
       },
       {
         "rank": 3,
@@ -3521,7 +3522,7 @@ window.GVI_DATA = {
         "score": 65.2,
         "delta": 0,
         "trend": "flat",
-        "note": "Q3 industrial free cash flow of negative €4bn; the harder case."
+        "note": "Capital-intensive transition"
       },
       {
         "rank": 4,
@@ -3529,7 +3530,7 @@ window.GVI_DATA = {
         "score": 66.6,
         "delta": 0,
         "trend": "flat",
-        "note": "Leverage is a source of deceleration."
+        "note": "Integration and leverage"
       },
       {
         "rank": 5,
@@ -3537,7 +3538,7 @@ window.GVI_DATA = {
         "score": 68.1,
         "delta": 0,
         "trend": "flat",
-        "note": null
+        "note": "Commercial productivity"
       },
       {
         "rank": 6,
@@ -3545,7 +3546,7 @@ window.GVI_DATA = {
         "score": 68.9,
         "delta": 0,
         "trend": "flat",
-        "note": "Structural energy competitiveness weighs on the score."
+        "note": "Energy competitiveness"
       },
       {
         "rank": 7,
@@ -3553,7 +3554,7 @@ window.GVI_DATA = {
         "score": 69.8,
         "delta": 0,
         "trend": "flat",
-        "note": null
+        "note": "Technological transition"
       },
       {
         "rank": 8,
@@ -3561,7 +3562,7 @@ window.GVI_DATA = {
         "score": 70.3,
         "delta": 0,
         "trend": "flat",
-        "note": null
+        "note": "Digital execution"
       },
       {
         "rank": 9,
@@ -3569,7 +3570,7 @@ window.GVI_DATA = {
         "score": 70.7,
         "delta": 0,
         "trend": "flat",
-        "note": null
+        "note": "Capital productivity"
       },
       {
         "rank": 10,
@@ -3577,15 +3578,77 @@ window.GVI_DATA = {
         "score": 72,
         "delta": 0,
         "trend": "flat",
-        "note": "Constructive inflection: nine-month FCF €474m vs €186m, leverage 6.13x."
+        "note": "Financial leverage"
       }
     ],
-    "pillars": [],
+    "pillars": [
+      {
+        "pillar": "Advanced manufacturing",
+        "leaders": [
+          "TSMC",
+          "ASML",
+          "Nvidia"
+        ]
+      },
+      {
+        "pillar": "Enterprise orchestration",
+        "leaders": [
+          "Microsoft",
+          "SAP",
+          "Palantir"
+        ]
+      },
+      {
+        "pillar": "Intelligent commerce",
+        "leaders": [
+          "Amazon",
+          "Alphabet",
+          "Walmart",
+          "Shopify"
+        ]
+      },
+      {
+        "pillar": "Trusted transactions",
+        "leaders": [
+          "Visa",
+          "Mastercard"
+        ]
+      },
+      {
+        "pillar": "Cybersecurity",
+        "leaders": [
+          "CrowdStrike",
+          "Palo Alto Networks"
+        ]
+      },
+      {
+        "pillar": "Industrial intelligence",
+        "leaders": [
+          "Siemens",
+          "Schneider Electric"
+        ]
+      },
+      {
+        "pillar": "Computing integration",
+        "leaders": [
+          "Dell",
+          "Broadcom",
+          "SK hynix"
+        ]
+      },
+      {
+        "pillar": "Corporate recovery",
+        "leaders": [
+          "Cellnex",
+          "selected laggards"
+        ]
+      }
+    ],
     "source": {
       "title": "GVI Corporate Benchmark",
-      "url": "/gvi-corporate-benchmark-2026-11-18",
-      "date": "2026-11-18",
-      "slot": "Morning Brief"
+      "url": "/gvi-corporate-benchmark-2026-11-29",
+      "date": "2026-11-29",
+      "slot": "The Close"
     }
   },
   "indices": {

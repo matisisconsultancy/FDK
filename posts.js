@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-11-29",
+    title: "GVI Corporate Benchmark",
+    excerpt: "AI is repricing intermediation; the next winners convert abundant intelligence into trusted transactions and sustainable returns.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1591696205602-2f950c417cb9?auto=format&fit=crop&w=800&q=80",
+    date: "November 29, 2026",
+    read: "4 min read",
+    time: "19:04",
+    kind: "night"
+  },
+  {
     url: "/the-global-take-the-inflection-point",
     title: "*The Global Take: The Inflection Point: *",
     excerpt: "Why the international financial media may be misreading Europe's political future — and what a counter-cycle would mean for European assets.",
