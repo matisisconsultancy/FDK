@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/edition-07-52-cet-3-minute-read",
+    title: "Edition: 07:52 CET: 3-minute Read",
+    excerpt: "Markets rebound, but conviction stays fragile as politics, technology and monetary policy all demand validation.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?auto=format&fit=crop&w=800&q=80",
+    date: "November 30, 2026",
+    read: "5 min read",
+    time: "07:55",
+    kind: "day"
+  },
+  {
     url: "/the-great-repricing-of-certainty",
     title: "The Great Repricing of Certainty",
     excerpt: "Spain's turnout shock, OPEC+'s deferral and the AI financing question all price the same variable: declining institutional predictability.",
