@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-fault-lines-of-capital",
+    title: "The New Fault Lines of Capital",
+    excerpt: "Spain, China and the AI Supercycle point toward a structural redistribution of global capital.",
+    tag: "Morning Brief · Macro",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1500673922987-e212871fec22?auto=format&fit=crop&w=800&q=80",
+    date: "November 30, 2026",
+    read: "4 min read",
+    time: "08:26",
+    kind: "day"
+  },
+  {
     url: "/the-great-productivity-arbitrage-2026-11-30",
     title: "The Great Productivity Arbitrage",
     excerpt: "The AI Supercycle moves from rewarding technological supremacy to testing its financial sustainability.",
