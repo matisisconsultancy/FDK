@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-productivity-arbitrage-2026-11-30",
+    title: "The Great Productivity Arbitrage",
+    excerpt: "The AI Supercycle moves from rewarding technological supremacy to testing its financial sustainability.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=800&q=80",
+    date: "November 30, 2026",
+    read: "4 min read",
+    time: "08:10",
+    kind: "day"
+  },
+  {
     url: "/edition-07-52-cet-3-minute-read",
     title: "Edition: 07:52 CET: 3-minute Read",
     excerpt: "Markets rebound, but conviction stays fragile as politics, technology and monetary policy all demand validation.",
