@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-monetary-realignment",
+    title: "The Great Monetary Realignment",
+    excerpt: "Lagarde ties industrial policy to inflation as euro-area data show disinflation, record manufacturing and productivity without employment growth.",
+    tag: "In Focus · Central Banks & AI",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=80",
+    date: "December 1, 2026",
+    read: "7 min read",
+    time: "12:42",
+    kind: "day"
+  },
+  {
     url: "/the-new-fault-lines-of-capital",
     title: "The New Fault Lines of Capital",
     excerpt: "Spain, China and the AI Supercycle point toward a structural redistribution of global capital.",
