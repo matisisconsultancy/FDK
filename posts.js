@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europes-great-fracture-the-great-productivity-repricing",
+    title: "Europe's Great Fracture: The Great Productivity Repricing",
+    excerpt: "Europe is recovering — but not recovering together. As euro-area inflation eases and manufacturing accelerates, France's industrial contraction and fiscal strain show how industrial divergence can harden into sovereign divergence.",
+    tag: "In Focus · Macro",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80",
+    date: "December 1, 2026",
+    read: "7 min read",
+    time: "17:36",
+    kind: "day"
+  },
+  {
     url: "/the-great-monetary-realignment",
     title: "The Great Monetary Realignment",
     excerpt: "Lagarde ties industrial policy to inflation as euro-area data show disinflation, record manufacturing and productivity without employment growth.",
