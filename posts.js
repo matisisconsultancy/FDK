@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-fracturing-of-the-ai-premium",
+    title: "The Fracturing of the AI Premium",
+    excerpt: "A measurable financial divide is opening inside the AI Supercycle as credit, supply chains and energy systems fragment.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?auto=format&fit=crop&w=800&q=80",
+    date: "December 2, 2026",
+    read: "4 min read",
+    time: "12:15",
+    kind: "day"
+  },
+  {
     url: "/europes-great-fracture-the-great-productivity-repricing",
     title: "Europe's Great Fracture: The Great Productivity Repricing",
     excerpt: "Europe is recovering — but not recovering together. As euro-area inflation eases and manufacturing accelerates, France's industrial contraction and fiscal strain show how industrial divergence can harden into sovereign divergence.",
