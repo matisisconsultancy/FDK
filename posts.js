@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/one-by-velocity-intelligence-portfolio-2026-12-02",
+    title: "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
+    excerpt: "Germany recovers, France contracts and the US extends the frontier into orbit and the lab, as the GVI holds at a provisional 108.00.",
+    tag: "GVI · Industrial",
+    slot: "GVI",
+    image: "https://images.unsplash.com/photo-1486299267070-83823f5448dd?auto=format&fit=crop&w=800&q=80",
+    date: "December 2, 2026",
+    read: "5 min read",
+    time: "12:22",
+    kind: "day"
+  },
+  {
     url: "/the-fracturing-of-the-ai-premium",
     title: "The Fracturing of the AI Premium",
     excerpt: "A measurable financial divide is opening inside the AI Supercycle as credit, supply chains and energy systems fragment.",

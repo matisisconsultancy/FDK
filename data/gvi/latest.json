@@ -4,7 +4,7 @@
     "tagline": "The Velocity Edge · by FDK",
     "scale": "0–100",
     "source": "FDK Velocity Intelligence Platform",
-    "updated": "2026-11-29",
+    "updated": "2026-12-02",
     "notesIngested": [
       "the-ai-trade-is-repricing-the-worlds-cost-of-capital",
       "the-ai-supercycle-meets-the-full-equation",
@@ -174,7 +174,8 @@
       "the-new-geography-of-economic-power",
       "the-great-contest-for-returns",
       "one-by-velocity-intelligence-portfolio",
-      "gvi-corporate-benchmark-2026-11-29"
+      "gvi-corporate-benchmark-2026-11-29",
+      "one-by-velocity-intelligence-portfolio-2026-12-02"
     ]
   },
   "daily": {
@@ -185,23 +186,23 @@
       "deltaPct": null,
       "trend": "up",
       "trend30d": null,
-      "asOf": "2026-11-29",
+      "asOf": "2026-12-02",
       "improving": null,
       "declining": null,
-      "coverage": 15,
+      "coverage": null,
       "source": {
         "title": "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
-        "url": "/one-by-velocity-intelligence-portfolio",
-        "date": "2026-11-29",
+        "url": "/one-by-velocity-intelligence-portfolio-2026-12-02",
+        "date": "2026-12-02",
         "slot": "GVI"
       }
     },
     "countries": {
-      "asOf": "2026-11-29",
+      "asOf": "2026-12-02",
       "source": {
         "title": "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
-        "url": "/one-by-velocity-intelligence-portfolio",
-        "date": "2026-11-29",
+        "url": "/one-by-velocity-intelligence-portfolio-2026-12-02",
+        "date": "2026-12-02",
         "slot": "GVI"
       },
       "rows": [
@@ -211,8 +212,8 @@
           "name": "United States",
           "score": 94,
           "delta": 0,
-          "trend": "flat",
-          "tag": "Positive signal",
+          "trend": "up",
+          "tag": "Technological acceleration",
           "spark": [
             94,
             94,
@@ -253,7 +254,7 @@
           "score": 91.2,
           "delta": 0,
           "trend": "flat",
-          "tag": "Mixed",
+          "tag": "Mixed industrial momentum",
           "spark": [
             91.2,
             91.2,
@@ -293,8 +294,8 @@
           "name": "South Korea",
           "score": 88.8,
           "delta": 0,
-          "trend": "flat",
-          "tag": "Positive",
+          "trend": "up",
+          "tag": "Positive structural momentum",
           "spark": [
             88.8,
             88.8,
@@ -335,7 +336,7 @@
           "score": 84.9,
           "delta": 0,
           "trend": "flat",
-          "tag": "Unchanged",
+          "tag": "Industrial upside; currency risk",
           "spark": [
             84.9,
             84.9,
@@ -375,8 +376,8 @@
           "name": "Germany",
           "score": 83.4,
           "delta": 0,
-          "trend": "flat",
-          "tag": "Negative",
+          "trend": "up",
+          "tag": "Industrial acceleration",
           "spark": [
             83.4,
             83.4,
@@ -416,8 +417,8 @@
           "name": "United Kingdom",
           "score": 82.2,
           "delta": 0,
-          "trend": "flat",
-          "tag": "Unchanged",
+          "trend": "up",
+          "tag": "Improving industrial momentum",
           "spark": [
             82.2,
             82.2,
@@ -457,8 +458,8 @@
           "name": "France",
           "score": 81.2,
           "delta": 0,
-          "trend": "flat",
-          "tag": "Negative",
+          "trend": "down",
+          "tag": "Deepening deceleration",
           "spark": [
             81.2,
             81.2,
@@ -498,9 +499,10 @@
           "name": "Switzerland",
           "score": 80.7,
           "delta": 0,
-          "trend": "flat",
-          "tag": "Unchanged",
+          "trend": "up",
+          "tag": "Improving consumption signal",
           "spark": [
+            80.7,
             80.7,
             80.7,
             80.7,
@@ -513,9 +515,10 @@
           "name": "Netherlands",
           "score": 80.6,
           "delta": 0,
-          "trend": "flat",
-          "tag": "Positive",
+          "trend": "up",
+          "tag": "Industrial acceleration",
           "spark": [
+            80.6,
             80.6,
             80.6,
             80.6,
@@ -529,8 +532,9 @@
           "score": 79.2,
           "delta": 0,
           "trend": "flat",
-          "tag": "Positive",
+          "tag": "Strong but moderating",
           "spark": [
+            79.2,
             79.2,
             79.2,
             79.2,
@@ -544,8 +548,9 @@
           "score": 77.8,
           "delta": 0,
           "trend": "flat",
-          "tag": "Unchanged",
+          "tag": "Previous assessment retained",
           "spark": [
+            77.8,
             77.8,
             77.8,
             77.8,
@@ -558,9 +563,10 @@
           "name": "Norway",
           "score": 77.1,
           "delta": 0,
-          "trend": "flat",
-          "tag": "Positive",
+          "trend": "up",
+          "tag": "Positive structural; unchanged",
           "spark": [
+            77.1,
             77.1,
             77.1,
             77.1,
@@ -574,8 +580,9 @@
           "score": 75,
           "delta": 0,
           "trend": "flat",
-          "tag": "Event risk",
+          "tag": "Expansion with demand risks",
           "spark": [
+            75,
             75,
             75,
             75,
@@ -589,8 +596,9 @@
           "score": 72.4,
           "delta": 0,
           "trend": "flat",
-          "tag": "Positive",
+          "tag": "Expansion moderating",
           "spark": [
+            72.4,
             72.4,
             72.4,
             72.4,
@@ -604,7 +612,7 @@
           "score": 71.6,
           "delta": 0,
           "trend": "flat",
-          "tag": "Negative",
+          "tag": "Industrial stabilization; cost pressure",
           "spark": [
             71.6,
             71.6,
@@ -3256,56 +3264,56 @@
     }
   },
   "today": {
-    "date": "2026-11-29",
-    "edition": "GVI · Macro",
+    "date": "2026-12-02",
+    "edition": "GVI · Industrial",
     "thesis": "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
-    "subtitle": "The AI Supercycle is moving from accumulating intelligence infrastructure toward commercializing intelligence — and national competitiveness will increasingly depend on the speed of that conversion.",
-    "standfirst": "Not who owns the most intelligence, but who converts it into value most rapidly.",
+    "subtitle": "The AI supercycle is redrawing the geography of industrial competitiveness, capital formation and scientific discovery — and Europe is fracturing along the fault line.",
+    "standfirst": "The next competitive frontier is not simply artificial intelligence — it is the industrialization of scientific discovery itself.",
     "velocityReading": null,
     "strip": [
       {
-        "label": "GVI headline (provisional)",
-        "value": "108.0",
-        "delta": 0,
+        "label": "GVI (provisional)",
+        "value": "108.00",
+        "delta": null,
         "trend": "flat"
       },
       {
-        "label": "US Black Friday online sales",
-        "value": "$13.1bn",
-        "delta": "+11% YoY",
+        "label": "German manufacturing PMI",
+        "value": "55.1",
+        "delta": "+0.9",
         "trend": "up"
       },
       {
-        "label": "US lead over China",
-        "value": "2.8 pts",
-        "delta": null,
-        "trend": "flat"
+        "label": "French manufacturing PMI",
+        "value": "47.6",
+        "delta": "−1.9",
+        "trend": "down"
       },
       {
-        "label": "Top-to-bottom spread",
-        "value": "22.4 pts",
-        "delta": null,
-        "trend": "flat"
+        "label": "Eurozone inflation (Nov flash)",
+        "value": "3.7%",
+        "delta": "−30bps",
+        "trend": "down"
       },
       {
-        "label": "China industrial profits (Jan–Oct)",
-        "value": "+16%",
+        "label": "Eurozone energy inflation",
+        "value": "18.1%",
         "delta": null,
-        "trend": "up"
+        "trend": "flat"
       }
     ],
     "source": {
       "title": "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
-      "url": "/one-by-velocity-intelligence-portfolio",
-      "date": "2026-11-29",
+      "url": "/one-by-velocity-intelligence-portfolio-2026-12-02",
+      "date": "2026-12-02",
       "slot": "GVI"
     },
     "notes": [
       {
         "title": "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
-        "url": "/one-by-velocity-intelligence-portfolio",
+        "url": "/one-by-velocity-intelligence-portfolio-2026-12-02",
         "slot": "GVI",
-        "headline": "GVI holds at a provisional 108.0 with no country changes; the US leads at 94.0, ahead of China 91.2 and South Korea 88.8, as record US Black Friday sales point to AI moving from compute to commercial power."
+        "headline": "The GVI holds at a provisional 108.00 with no ranking changes validated, as Germany's PMI rises to 55.1 while France falls to 47.6."
       }
     ]
   },
