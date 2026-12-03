@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-global-capital-allocation-the-intelligence-premium",
+    title: "The Inflection Point: the Big Take: Global Capital Allocation the Intelligence Premium",
+    excerpt: "The AI Supercycle is rewriting the price of capital and splitting technological promise from commercial monetization.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1460574283810-2aab119d8511?auto=format&fit=crop&w=800&q=80",
+    date: "December 3, 2026",
+    read: "5 min read",
+    time: "09:12",
+    kind: "day"
+  },
+  {
     url: "/one-by-velocity-intelligence-portfolio-2026-12-02",
     title: "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
     excerpt: "Germany recovers, France contracts and the US extends the frontier into orbit and the lab, as the GVI holds at a provisional 108.00.",
