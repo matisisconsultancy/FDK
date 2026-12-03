@@ -112,8 +112,12 @@ function repairTitle(file) {
       const l = lines[j].trim();
       if (l.split(/\s+/).length <= 12 && !/[.!?]$/.test(l) && !/[·•|]/.test(l)) { newTitle = l; from = j + 1; }
     }
-  } else {
-    // a capitals headline cut after its first line: the rest opens the body
+  } else if (caps(title) && !title.includes(":")) {
+    // a capitals headline cut after its first line: the rest opens the body.
+    // ONLY when the TITLE itself is an all-caps fragment (an old-bot raw
+    // headline) — never a normal mixed-case title that merely happens to be
+    // followed by an all-caps subtitle line in the body (e.g. a note titled
+    // "The Inflection Point: ..." whose body opens "THE INTELLIGENCE PREMIUM").
     const k = nonEmpty(0);
     const cont = (lines[k] || "").trim();
     if (cont && caps(cont) && cont.split(/\s+/).length <= 3 && !/[.!?:;]$/.test(cont) && !/[·•|]/.test(cont) &&
