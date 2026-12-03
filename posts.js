@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-banking-union-global-capital-markets",
+    title: "European Banking Union: Global Capital Markets",
+    excerpt: "The AGCM's conditional clearance of Intesa–MPS marks the shift from the politics of ownership to the economics of capital allocation.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&q=80",
+    date: "December 3, 2026",
+    read: "8 min read",
+    time: "13:46",
+    kind: "day"
+  },
+  {
     url: "/the-inflection-point-the-big-take-global-capital-allocation",
     title: "The Inflection Point: The Big Take: Global Capital Allocation",
     excerpt: "The AI Supercycle is rewriting the price of capital and splitting technological promise from commercial monetization.",
