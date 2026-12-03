@@ -135,6 +135,8 @@ var TXT = {
   collecting: { it: "📝 <b>Ricevuto.</b> Se il testo è spezzato in più messaggi, mandali pure: li unisco in <b>una</b> sola nota.\nScrivi <b>FINE</b> per pubblicare subito.",
                 en: "📝 <b>Got it.</b> If the text is split across messages, keep sending: I'll merge them into <b>one</b> note.\nType <b>FINE</b> to publish now." },
   flushEmpty: { it: "ℹ️ Non c'è nulla in attesa da pubblicare.", en: "ℹ️ There's nothing waiting to publish." },
+  tooShort:   { it: "ℹ️ Questo sembra un messaggio, non una nota (troppo corto): non l'ho pubblicato. Inviami il testo completo dell'edizione.",
+                en: "ℹ️ This looks like a message, not a note (too short): I didn't publish it. Send the full edition text." },
   bufLost:    { it: function (e) { return "✖ Non sono riuscito a pubblicare la nota in sospeso: " + e + "\nRimanda il testo."; },
                 en: function (e) { return "✖ I couldn't publish the pending note: " + e + "\nPlease resend the text."; } },
 };
@@ -304,6 +306,23 @@ function processPendingConfirms_() {
       var why = rejectedReason_(e.draft);
       if (why !== null) { tgSend_(e.chatId, L("rejected")(escapeHtml_(e.title || e.slug), escapeHtml_(why))); continue; }
     }
+    // The site can publish a note under a slightly different slug than the one
+    // the bot announced: a recurring title gets a date appended, and the
+    // formatter/repair can extend the slug. The exact URL then 404s forever and
+    // the author only ever sees the 25-min timeout. After a short grace, look
+    // the note up in the live posts.js (newest first) by its announced slug as
+    // a prefix, and confirm with the slug that is actually online.
+    if (e.type === "publish" && !live && e.slug && (now - (e.since || now)) > 2 * 60 * 1000) {
+      var realSlug = findLiveSlug_(e.slug);
+      if (realSlug && realSlug !== e.slug) {
+        var realUrl = CONFIG.SITE_BASE + "/" + realSlug + "/";
+        if (urlIsLive_(realUrl)) {
+          tgSend_(e.chatId, L("online")(escapeHtml_(e.title || realSlug)));
+          tgSend_(e.chatId, buildShare_(e.title || realSlug, realUrl, e.edition || ""));
+          continue;
+        }
+      }
+    }
     if (e.type === "delete" && !live) {
       tgSend_(e.chatId, L("deleted")(escapeHtml_(e.slug)));
       continue;
@@ -363,6 +382,24 @@ function urlIsLive_(url) {
     var res = UrlFetchApp.fetch(url, { method: "get", muteHttpExceptions: true, followRedirects: true });
     return res.getResponseCode() === 200;
   } catch (e) { return false; }
+}
+
+// Find the slug a note was actually published under, when it differs from the
+// one the bot announced (date appended to a recurring title, or a slug the
+// formatter/repair extended). posts.js is newest-first, so the first entry
+// whose slug equals baseSlug or starts with "baseSlug-" is the fresh note.
+function findLiveSlug_(baseSlug) {
+  try {
+    var res = UrlFetchApp.fetch(CONFIG.SITE_BASE + "/posts.js", { method: "get", muteHttpExceptions: true });
+    if (res.getResponseCode() !== 200) return null;
+    var txt = res.getContentText();
+    var re = /url:\s*"\/([^"]+)"/g, m;
+    while ((m = re.exec(txt)) !== null) {
+      var s = m[1].replace(/\/+$/, "");
+      if (s === baseSlug || s.indexOf(baseSlug + "-") === 0) return s;
+    }
+    return null;
+  } catch (e) { return null; }
 }
 
 // Handle one Telegram message: commands, allow-list, then publish + reply.
@@ -486,6 +523,15 @@ function publishArticle_(msg) {
   var got = extractContent_(msg);       // { text, title, source }
   var raw = (got.text || "").trim();
   if (!raw) { tgSend_(chatId, L("noText") + helpText_()); return; }
+
+  // A real edition runs hundreds of words. A short line ("È pubblicato o no?",
+  // "grazie", a stray reply) is a message, not a note — never publish it, or it
+  // becomes a junk draft the site then rejects. Documents are exempt (a short
+  // caption can accompany a long file).
+  if (!msg.document && (raw.match(/[A-Za-zÀ-ÿ0-9’'-]+/g) || []).length < 40) {
+    tgSend_(chatId, L("tooShort"));
+    return;
+  }
 
   // A masthead line ("The Velocity Edge — In Focus | August 4, 2026 | FDK")
   // NEVER becomes the title: we only lift the DATE and the EDITION from it.
