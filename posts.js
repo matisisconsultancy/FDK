@@ -7,15 +7,15 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
-    url: "/the-inflection-point-the-big-take-global-capital-allocation-the-intelligence-premium",
-    title: "The Inflection Point: the Big Take: Global Capital Allocation the Intelligence Premium",
+    url: "/the-inflection-point-the-big-take-global-capital-allocation",
+    title: "The Inflection Point: The Big Take: Global Capital Allocation",
     excerpt: "The AI Supercycle is rewriting the price of capital and splitting technological promise from commercial monetization.",
     tag: "Morning Brief · Capital",
     slot: "Morning Brief",
     image: "https://images.unsplash.com/photo-1460574283810-2aab119d8511?auto=format&fit=crop&w=800&q=80",
     date: "December 3, 2026",
     read: "5 min read",
-    time: "09:12",
+    time: "13:36",
     kind: "day"
   },
   {
@@ -7951,6 +7951,7 @@ window.FDK_POSTS = [
     kind: "night"
   }
 ];
+
 
 
 

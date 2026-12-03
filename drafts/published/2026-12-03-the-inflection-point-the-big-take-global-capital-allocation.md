@@ -1,6 +1,6 @@
 ---
-title: The Inflection Point: the Big Take: Global Capital Allocation the Intelligence Premium
-slug: the-inflection-point-the-big-take-global-capital-allocation-the-intelligence-premium
+title: The Inflection Point: The Big Take: Global Capital Allocation
+slug: the-inflection-point-the-big-take-global-capital-allocation
 date: December 3, 2026
 slot: Morning Brief
 tag: Capital
