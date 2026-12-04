@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europes-great-fracture-2026-12-04",
+    title: "Europe’s Great Fracture",
+    excerpt: "The ECB quantifies the cost of delayed AI adoption as French spreads widen, Italy strikes and gas reserves run below seasonal norms.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1423666639041-f56000c27a9a?auto=format&fit=crop&w=800&q=80",
+    date: "December 4, 2026",
+    read: "8 min read",
+    time: "19:20",
+    kind: "day"
+  },
+  {
     url: "/european-banking-union-global-capital-markets",
     title: "European Banking Union: Global Capital Markets",
     excerpt: "The AGCM's conditional clearance of Intesa–MPS marks the shift from the politics of ownership to the economics of capital allocation.",
