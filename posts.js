@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-collateral-reset",
+    title: "The Great Collateral Reset",
+    excerpt: "The AI Supercycle is becoming the defining capital-allocation challenge of the Next Economy.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80",
+    date: "December 5, 2026",
+    read: "4 min read",
+    time: "20:08",
+    kind: "night"
+  },
+  {
     url: "/europe-next",
     title: "Europe Next",
     excerpt: "Launching EUROPE NEXT — anticipating the structural transformation of Europe before markets reflect it.",
