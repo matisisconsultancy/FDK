@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-trust-premium",
+    title: "The Trust Premium",
+    excerpt: "The AI Supercycle's third phase is testing the credibility of the institutions entrusted with allocating capital.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80",
+    date: "December 5, 2026",
+    read: "5 min read",
+    time: "08:30",
+    kind: "day"
+  },
+  {
     url: "/europes-great-fracture-2026-12-04",
     title: "Europe’s Great Fracture",
     excerpt: "The ECB quantifies the cost of delayed AI adoption as French spreads widen, Italy strikes and gas reserves run below seasonal norms.",
