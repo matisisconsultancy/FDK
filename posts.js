@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next",
+    title: "Europe Next",
+    excerpt: "Launching EUROPE NEXT — anticipating the structural transformation of Europe before markets reflect it.",
+    tag: "The Close · Europe",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1459257831348-f0cdd359235f?auto=format&fit=crop&w=800&q=80",
+    date: "December 5, 2026",
+    read: "4 min read",
+    time: "19:23",
+    kind: "night"
+  },
+  {
     url: "/european-banking-union-global-capital-markets-2026-12-05",
     title: "European Banking Union: Global Capital Markets",
     excerpt: "Three transactions, three institutional responses, three sources of financial risk — and a widening gap between continental scale and national fragmentation.",
