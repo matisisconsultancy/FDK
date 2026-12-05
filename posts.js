@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-banking-union-global-capital-markets-2026-12-05",
+    title: "European Banking Union: Global Capital Markets",
+    excerpt: "Three transactions, three institutional responses, three sources of financial risk — and a widening gap between continental scale and national fragmentation.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1434626881859-194d67b2b86f?auto=format&fit=crop&w=800&q=80",
+    date: "December 5, 2026",
+    read: "8 min read",
+    time: "09:16",
+    kind: "day"
+  },
+  {
     url: "/the-trust-premium",
     title: "The Trust Premium",
     excerpt: "The AI Supercycle's third phase is testing the credibility of the institutions entrusted with allocating capital.",
