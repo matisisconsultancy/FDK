@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-repricing-of-resilience",
+    title: "The Great Repricing of Resilience",
+    excerpt: "Why net economic returns, not raw intelligence spend, may decide the AI Supercycle's winners.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=800&q=80",
+    date: "December 6, 2026",
+    read: "2 min read",
+    time: "08:56",
+    kind: "day"
+  },
+  {
     url: "/edition-the-inflection-point",
     title: "Edition: The Inflection Point",
     excerpt: "The next discontinuity in global markets may be set not by scarce capital or AI, but by the growing scarcity of time.",
