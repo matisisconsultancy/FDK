@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-price-of-dependence-2026-12-06",
+    title: "The Price of Dependence",
+    excerpt: "Why the next wealth transfer may reward those who control the dependencies on which intelligence relies.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80",
+    date: "December 6, 2026",
+    read: "3 min read",
+    time: "13:25",
+    kind: "day"
+  },
+  {
     url: "/the-monetary-price-of-intelligence-premium-preview",
     title: "The Monetary Price of Intelligence Premium Preview",
     excerpt: "AI may drive the next great capital reallocation more than central banks do.",
