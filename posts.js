@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/francesco-de-leo-kaufmann-2026-12-06",
+    title: "· Francesco De Leo Kaufmann",
+    excerpt: "Turning Latin America's mines, farms, factories and payment networks into exportable AI companies.",
+    tag: "The Close · AI",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=800&q=80",
+    date: "December 6, 2026",
+    read: "5 min read",
+    time: "22:02",
+    kind: "night"
+  },
+  {
     url: "/francesco-de-leo-kaufmann",
     title: "· Francesco De Leo Kaufmann",
     excerpt: "How industrial expertise across Brazil, Argentina, Mexico and Chile can turn AI pilots into recurring export revenue.",
