@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/premium-research-preview",
+    title: "Premium Research Preview",
+    excerpt: "Monday, December 7 marks a double inflection point for European banking consolidation.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=800&q=80",
+    date: "December 6, 2026",
+    read: "2 min read",
+    time: "11:46",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take",
     title: "Global Velocity Index: The Big Take",
     excerpt: "The 2027 capital rotation moves from financing AI to monetizing it — and the institutional edge is recognizing the repricing before consensus does.",
