@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-monetary-price-of-intelligence-premium-preview",
+    title: "The Monetary Price of Intelligence Premium Preview",
+    excerpt: "AI may drive the next great capital reallocation more than central banks do.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1535320903710-d993d3d77d29?auto=format&fit=crop&w=800&q=80",
+    date: "December 6, 2026",
+    read: "2 min read",
+    time: "13:15",
+    kind: "day"
+  },
+  {
     url: "/premium-research-preview",
     title: "Premium Research Preview",
     excerpt: "Monday, December 7 marks a double inflection point for European banking consolidation.",
