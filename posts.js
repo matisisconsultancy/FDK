@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/edition-the-inflection-point",
+    title: "Edition: The Inflection Point",
+    excerpt: "The next discontinuity in global markets may be set not by scarce capital or AI, but by the growing scarcity of time.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
+    date: "December 6, 2026",
+    read: "4 min read",
+    time: "08:48",
+    kind: "day"
+  },
+  {
     url: "/the-great-contest-for-capital",
     title: "The Great Contest for Capital",
     excerpt: "Three supercycles now compete for the same global capital, and the decisive variable is shifting from the speed of acceleration to its financial productivity.",
