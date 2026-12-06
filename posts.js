@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "The 2027 capital rotation moves from financing AI to monetizing it — and the institutional edge is recognizing the repricing before consensus does.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    date: "December 6, 2026",
+    read: "4 min read",
+    time: "09:15",
+    kind: "day"
+  },
+  {
     url: "/the-great-repricing-of-resilience",
     title: "The Great Repricing of Resilience",
     excerpt: "Why net economic returns, not raw intelligence spend, may decide the AI Supercycle's winners.",

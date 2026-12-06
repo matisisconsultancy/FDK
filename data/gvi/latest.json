@@ -4,7 +4,7 @@
     "tagline": "The Velocity Edge · by FDK",
     "scale": "0–100",
     "source": "FDK Velocity Intelligence Platform",
-    "updated": "2026-12-02",
+    "updated": "2026-12-06",
     "notesIngested": [
       "the-ai-trade-is-repricing-the-worlds-cost-of-capital",
       "the-ai-supercycle-meets-the-full-equation",
@@ -175,7 +175,8 @@
       "the-great-contest-for-returns",
       "one-by-velocity-intelligence-portfolio",
       "gvi-corporate-benchmark-2026-11-29",
-      "one-by-velocity-intelligence-portfolio-2026-12-02"
+      "one-by-velocity-intelligence-portfolio-2026-12-02",
+      "global-velocity-index-the-big-take"
     ]
   },
   "daily": {
@@ -3264,56 +3265,56 @@
     }
   },
   "today": {
-    "date": "2026-12-02",
-    "edition": "GVI · Industrial",
-    "thesis": "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
-    "subtitle": "The AI supercycle is redrawing the geography of industrial competitiveness, capital formation and scientific discovery — and Europe is fracturing along the fault line.",
-    "standfirst": "The next competitive frontier is not simply artificial intelligence — it is the industrialization of scientific discovery itself.",
+    "date": "2026-12-06",
+    "edition": "Morning Brief",
+    "thesis": "Global Velocity Index: The Big Take",
+    "subtitle": "The defining capital rotation of 2027: from financing intelligence to monetizing intelligence, from speculative growth to sustainable free cash flow, from capital intensity to capital productivity.",
+    "standfirst": "The greatest portfolio risk in 2027 may not be insufficient exposure to artificial intelligence. It may be exposure to the wrong side of its economics.",
     "velocityReading": null,
     "strip": [
       {
-        "label": "GVI (provisional)",
-        "value": "108.00",
+        "label": "Economies monitored",
+        "value": "15",
         "delta": null,
         "trend": "flat"
       },
       {
-        "label": "German manufacturing PMI",
-        "value": "55.1",
-        "delta": "+0.9",
-        "trend": "up"
+        "label": "Analytical pillars",
+        "value": "5",
+        "delta": null,
+        "trend": "flat"
       },
       {
-        "label": "French manufacturing PMI",
-        "value": "47.6",
-        "delta": "−1.9",
-        "trend": "down"
+        "label": "Portfolio consequences",
+        "value": "5",
+        "delta": null,
+        "trend": "flat"
       },
       {
-        "label": "Eurozone inflation (Nov flash)",
-        "value": "3.7%",
-        "delta": "−30bps",
-        "trend": "down"
+        "label": "Structural inflection points",
+        "value": "3",
+        "delta": null,
+        "trend": "flat"
       },
       {
-        "label": "Eurozone energy inflation",
-        "value": "18.1%",
+        "label": "Institutional decisions",
+        "value": "6",
         "delta": null,
         "trend": "flat"
       }
     ],
     "source": {
-      "title": "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
-      "url": "/one-by-velocity-intelligence-portfolio-2026-12-02",
-      "date": "2026-12-02",
-      "slot": "GVI"
+      "title": "Global Velocity Index: The Big Take",
+      "url": "/global-velocity-index-the-big-take",
+      "date": "2026-12-06",
+      "slot": "Morning Brief"
     },
     "notes": [
       {
-        "title": "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
-        "url": "/one-by-velocity-intelligence-portfolio-2026-12-02",
-        "slot": "GVI",
-        "headline": "The GVI holds at a provisional 108.00 with no ranking changes validated, as Germany's PMI rises to 55.1 while France falls to 47.6."
+        "title": "Global Velocity Index: The Big Take",
+        "url": "/global-velocity-index-the-big-take",
+        "slot": "Morning Brief",
+        "headline": "The 2027 capital rotation moves from financing AI to monetizing it, with five portfolio consequences and three structural inflection points."
       }
     ]
   },
