@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/2027-the-year-ahead",
+    title: "2027: The Year Ahead",
+    excerpt: "A preview of 2027 — The Year Ahead, our flagship assessment of the forces reshaping global economic power.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&w=800&q=80",
+    date: "December 6, 2026",
+    read: "5 min read",
+    time: "17:26",
+    kind: "day"
+  },
+  {
     url: "/the-price-of-dependence-2026-12-06",
     title: "The Price of Dependence",
     excerpt: "Why the next wealth transfer may reward those who control the dependencies on which intelligence relies.",
