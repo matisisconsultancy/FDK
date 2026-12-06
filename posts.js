@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/francesco-de-leo-kaufmann",
+    title: "· Francesco De Leo Kaufmann",
+    excerpt: "How industrial expertise across Brazil, Argentina, Mexico and Chile can turn AI pilots into recurring export revenue.",
+    tag: "The Close · AI",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?auto=format&fit=crop&w=800&q=80",
+    date: "December 6, 2026",
+    read: "4 min read",
+    time: "21:54",
+    kind: "night"
+  },
+  {
     url: "/2027-the-year-ahead",
     title: "2027: The Year Ahead",
     excerpt: "A preview of 2027 — The Year Ahead, our flagship assessment of the forces reshaping global economic power.",
