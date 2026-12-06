@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-contest-for-capital",
+    title: "The Great Contest for Capital",
+    excerpt: "Three supercycles now compete for the same global capital, and the decisive variable is shifting from the speed of acceleration to its financial productivity.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1515378960530-7c0da6231fb1?auto=format&fit=crop&w=800&q=80",
+    date: "December 6, 2026",
+    read: "5 min read",
+    time: "08:36",
+    kind: "day"
+  },
+  {
     url: "/the-great-collateral-reset",
     title: "The Great Collateral Reset",
     excerpt: "The AI Supercycle is becoming the defining capital-allocation challenge of the Next Economy.",
