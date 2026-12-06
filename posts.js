@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-06",
+    title: "Europe Next",
+    excerpt: "Markets are giving Europe more time, not more economic capacity — the task is converting financial relief into industrial transformation.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1516357231954-91487b459602?auto=format&fit=crop&w=800&q=80",
+    date: "December 6, 2026",
+    read: "8 min read",
+    time: "22:33",
+    kind: "day"
+  },
+  {
     url: "/francesco-de-leo-kaufmann-2026-12-06",
     title: "· Francesco De Leo Kaufmann",
     excerpt: "Turning Latin America's mines, farms, factories and payment networks into exportable AI companies.",
