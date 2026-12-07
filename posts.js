@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-monetary-repricing-premium-preview",
+    title: "The Great Monetary Repricing Premium Preview",
+    excerpt: "How artificial intelligence could rewrite the economics of capital and redefine the financial hierarchy of nations.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1550565118-3a14e8d0386f?auto=format&fit=crop&w=800&q=80",
+    date: "December 7, 2026",
+    read: "3 min read",
+    time: "12:33",
+    kind: "day"
+  },
+  {
     url: "/the-great-valuation-reset-preview",
     title: "The Great Valuation Reset Preview",
     excerpt: "Rising capital costs, AI credit stress and earnings uncertainty may drive the next great rotation of global capital.",
