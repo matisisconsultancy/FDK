@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/greater-reliance-on-state-capital",
+    title: "Greater Reliance on State Capital",
+    excerpt: "Taiwan tightens enforcement and Bloomberg Intelligence forecasts widening U.S. frontier lead — as technological convergence fails to guarantee financial convergence.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=800&q=80",
+    date: "December 7, 2026",
+    read: "5 min read",
+    time: "18:43",
+    kind: "night"
+  },
+  {
     url: "/the-inflection-point-the-big-take-2026-12-07",
     title: "The Inflection Point: The Big Take",
     excerpt: "Governments are racing to accumulate strategic productive assets precisely as financial markets turn selective about the capital to finance them.",
