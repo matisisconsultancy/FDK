@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-2026-12-07",
+    title: "The Inflection Point: The Big Take",
+    excerpt: "Governments are racing to accumulate strategic productive assets precisely as financial markets turn selective about the capital to finance them.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1524749292158-7540c2494485?auto=format&fit=crop&w=800&q=80",
+    date: "December 7, 2026",
+    read: "5 min read",
+    time: "18:33",
+    kind: "day"
+  },
+  {
     url: "/the-great-monetary-repricing-premium-preview",
     title: "The Great Monetary Repricing Premium Preview",
     excerpt: "How artificial intelligence could rewrite the economics of capital and redefine the financial hierarchy of nations.",
