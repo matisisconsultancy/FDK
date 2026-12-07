@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-decoupling-of-value",
+    title: "The Great Decoupling of Value",
+    excerpt: "As the cost of intelligence falls, its economic value migrates downstream toward the industrial assets that deploy it.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80",
+    date: "December 7, 2026",
+    read: "7 min read",
+    time: "19:00",
+    kind: "day"
+  },
+  {
     url: "/europes-great-fracture-the-sovereign-paradox",
     title: "Europe’s Great Fracture the Sovereign Paradox",
     excerpt: "Sovereign spreads narrow and gas eases, but depleted reserves and weak growth expose a deeper gap between financial repair and industrial renewal.",
