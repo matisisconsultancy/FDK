@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-valuation-reset-preview",
+    title: "The Great Valuation Reset Preview",
+    excerpt: "Rising capital costs, AI credit stress and earnings uncertainty may drive the next great rotation of global capital.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80",
+    date: "December 7, 2026",
+    read: "4 min read",
+    time: "08:19",
+    kind: "day"
+  },
+  {
     url: "/capital-never-sleeps",
     title: "Capital Never Sleeps",
     excerpt: "Nasdaq's 23/5 launch opens a new regime of financial velocity as the AI supercycle faces its credibility test.",
