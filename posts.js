@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take-2026-12-07",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "Capital productivity, not capital expenditure, will increasingly decide which economies sustain technological leadership.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80",
+    date: "December 7, 2026",
+    read: "4 min read",
+    time: "19:27",
+    kind: "night"
+  },
+  {
     url: "/the-great-decoupling-of-value",
     title: "The Great Decoupling of Value",
     excerpt: "As the cost of intelligence falls, its economic value migrates downstream toward the industrial assets that deploy it.",

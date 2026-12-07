@@ -4,7 +4,7 @@
     "tagline": "The Velocity Edge · by FDK",
     "scale": "0–100",
     "source": "FDK Velocity Intelligence Platform",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "notesIngested": [
       "the-ai-trade-is-repricing-the-worlds-cost-of-capital",
       "the-ai-supercycle-meets-the-full-equation",
@@ -176,35 +176,36 @@
       "one-by-velocity-intelligence-portfolio",
       "gvi-corporate-benchmark-2026-11-29",
       "one-by-velocity-intelligence-portfolio-2026-12-02",
-      "global-velocity-index-the-big-take"
+      "global-velocity-index-the-big-take",
+      "global-velocity-index-the-big-take-2026-12-07"
     ]
   },
   "daily": {
     "index": {
       "label": "Global Velocity Index",
       "score": 108,
-      "delta": 0,
+      "delta": null,
       "deltaPct": null,
       "trend": "up",
       "trend30d": null,
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-07",
       "improving": null,
       "declining": null,
-      "coverage": null,
+      "coverage": 15,
       "source": {
-        "title": "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
-        "url": "/one-by-velocity-intelligence-portfolio-2026-12-02",
-        "date": "2026-12-02",
-        "slot": "GVI"
+        "title": "Global Velocity Index: The Big Take",
+        "url": "/global-velocity-index-the-big-take-2026-12-07",
+        "date": "2026-12-07",
+        "slot": "The Close"
       }
     },
     "countries": {
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-07",
       "source": {
-        "title": "ONE by: VELOCITY INTELLIGENCE PORTFOLIO",
-        "url": "/one-by-velocity-intelligence-portfolio-2026-12-02",
-        "date": "2026-12-02",
-        "slot": "GVI"
+        "title": "Global Velocity Index: The Big Take",
+        "url": "/global-velocity-index-the-big-take-2026-12-07",
+        "date": "2026-12-07",
+        "slot": "The Close"
       },
       "rows": [
         {
@@ -213,8 +214,8 @@
           "name": "United States",
           "score": 94,
           "delta": 0,
-          "trend": "up",
-          "tag": "Technological acceleration",
+          "trend": "flat",
+          "tag": "Mixed, financing pressure",
           "spark": [
             94,
             94,
@@ -255,7 +256,7 @@
           "score": 91.2,
           "delta": 0,
           "trend": "flat",
-          "tag": "Mixed industrial momentum",
+          "tag": "Positive, capacity constraints",
           "spark": [
             91.2,
             91.2,
@@ -295,8 +296,8 @@
           "name": "South Korea",
           "score": 88.8,
           "delta": 0,
-          "trend": "up",
-          "tag": "Positive structural momentum",
+          "trend": "flat",
+          "tag": "Accelerating",
           "spark": [
             88.8,
             88.8,
@@ -337,7 +338,7 @@
           "score": 84.9,
           "delta": 0,
           "trend": "flat",
-          "tag": "Industrial upside; currency risk",
+          "tag": "Positive",
           "spark": [
             84.9,
             84.9,
@@ -377,8 +378,8 @@
           "name": "Germany",
           "score": 83.4,
           "delta": 0,
-          "trend": "up",
-          "tag": "Industrial acceleration",
+          "trend": "flat",
+          "tag": "Selective acceleration",
           "spark": [
             83.4,
             83.4,
@@ -418,8 +419,8 @@
           "name": "United Kingdom",
           "score": 82.2,
           "delta": 0,
-          "trend": "up",
-          "tag": "Improving industrial momentum",
+          "trend": "flat",
+          "tag": "Strengthening",
           "spark": [
             82.2,
             82.2,
@@ -459,8 +460,8 @@
           "name": "France",
           "score": 81.2,
           "delta": 0,
-          "trend": "down",
-          "tag": "Deepening deceleration",
+          "trend": "flat",
+          "tag": "Mixed, improving AI adoption",
           "spark": [
             81.2,
             81.2,
@@ -500,9 +501,10 @@
           "name": "Switzerland",
           "score": 80.7,
           "delta": 0,
-          "trend": "up",
-          "tag": "Improving consumption signal",
+          "trend": "flat",
+          "tag": "Stable watch",
           "spark": [
+            80.7,
             80.7,
             80.7,
             80.7,
@@ -516,9 +518,10 @@
           "name": "Netherlands",
           "score": 80.6,
           "delta": 0,
-          "trend": "up",
-          "tag": "Industrial acceleration",
+          "trend": "flat",
+          "tag": "Positive structural exposure",
           "spark": [
+            80.6,
             80.6,
             80.6,
             80.6,
@@ -533,8 +536,9 @@
           "score": 79.2,
           "delta": 0,
           "trend": "flat",
-          "tag": "Strong but moderating",
+          "tag": "Stable-positive watch",
           "spark": [
+            79.2,
             79.2,
             79.2,
             79.2,
@@ -549,8 +553,9 @@
           "score": 77.8,
           "delta": 0,
           "trend": "flat",
-          "tag": "Previous assessment retained",
+          "tag": "Stable watch",
           "spark": [
+            77.8,
             77.8,
             77.8,
             77.8,
@@ -564,9 +569,10 @@
           "name": "Norway",
           "score": 77.1,
           "delta": 0,
-          "trend": "up",
-          "tag": "Positive structural; unchanged",
+          "trend": "flat",
+          "tag": "Stable-positive watch",
           "spark": [
+            77.1,
             77.1,
             77.1,
             77.1,
@@ -581,8 +587,9 @@
           "score": 75,
           "delta": 0,
           "trend": "flat",
-          "tag": "Expansion with demand risks",
+          "tag": "Positive structural exposure",
           "spark": [
+            75,
             75,
             75,
             75,
@@ -597,8 +604,9 @@
           "score": 72.4,
           "delta": 0,
           "trend": "flat",
-          "tag": "Expansion moderating",
+          "tag": "Subdued watch",
           "spark": [
+            72.4,
             72.4,
             72.4,
             72.4,
@@ -613,7 +621,7 @@
           "score": 71.6,
           "delta": 0,
           "trend": "flat",
-          "tag": "Industrial stabilization; cost pressure",
+          "tag": "Selective industrial opportunity",
           "spark": [
             71.6,
             71.6,
@@ -3265,56 +3273,56 @@
     }
   },
   "today": {
-    "date": "2026-12-06",
-    "edition": "Morning Brief",
+    "date": "2026-12-07",
+    "edition": "The Close",
     "thesis": "Global Velocity Index: The Big Take",
-    "subtitle": "The defining capital rotation of 2027: from financing intelligence to monetizing intelligence, from speculative growth to sustainable free cash flow, from capital intensity to capital productivity.",
-    "standfirst": "The greatest portfolio risk in 2027 may not be insufficient exposure to artificial intelligence. It may be exposure to the wrong side of its economics.",
+    "subtitle": "The next phase of the AI Supercycle will separate economies that develop intelligence from those that industrialize it and those that capture its economic returns.",
+    "standfirst": "The emerging competitive divide is not between countries investing in AI and those failing to — it is between countries capable of completing the economic cycle of conversion and those that risk accumulating technological assets without generating sufficient economic returns.",
     "velocityReading": null,
     "strip": [
       {
-        "label": "Economies monitored",
-        "value": "15",
+        "label": "GVI headline (provisional)",
+        "value": "108.00",
         "delta": null,
         "trend": "flat"
       },
       {
-        "label": "Analytical pillars",
-        "value": "5",
+        "label": "UK quantum funding",
+        "value": "£140M+",
         "delta": null,
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "label": "Portfolio consequences",
-        "value": "5",
-        "delta": null,
-        "trend": "flat"
+        "label": "South Korean chip exports",
+        "value": "$62.98B",
+        "delta": "+264.9% YoY",
+        "trend": "up"
       },
       {
-        "label": "Structural inflection points",
-        "value": "3",
+        "label": "AI data-centre bond spreads",
+        "value": "+118 bps",
         "delta": null,
-        "trend": "flat"
+        "trend": "up"
       },
       {
-        "label": "Institutional decisions",
-        "value": "6",
+        "label": "US nonfarm payrolls",
+        "value": "−6,000",
         "delta": null,
-        "trend": "flat"
+        "trend": "down"
       }
     ],
     "source": {
       "title": "Global Velocity Index: The Big Take",
-      "url": "/global-velocity-index-the-big-take",
-      "date": "2026-12-06",
-      "slot": "Morning Brief"
+      "url": "/global-velocity-index-the-big-take-2026-12-07",
+      "date": "2026-12-07",
+      "slot": "The Close"
     },
     "notes": [
       {
         "title": "Global Velocity Index: The Big Take",
-        "url": "/global-velocity-index-the-big-take",
-        "slot": "Morning Brief",
-        "headline": "The 2027 capital rotation moves from financing AI to monetizing it, with five portfolio consequences and three structural inflection points."
+        "url": "/global-velocity-index-the-big-take-2026-12-07",
+        "slot": "The Close",
+        "headline": "United States 94.0, China 91.2 and South Korea 88.8 lead the provisional carried-forward country table, with the 108.00 headline unrevised."
       }
     ]
   },
