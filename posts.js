@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/capital-never-sleeps",
+    title: "Capital Never Sleeps",
+    excerpt: "Nasdaq's 23/5 launch opens a new regime of financial velocity as the AI supercycle faces its credibility test.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80",
+    date: "December 7, 2026",
+    read: "5 min read",
+    time: "08:10",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-06",
     title: "Europe Next",
     excerpt: "Markets are giving Europe more time, not more economic capacity — the task is converting financial relief into industrial transformation.",
