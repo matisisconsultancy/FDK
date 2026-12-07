@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europes-great-fracture-the-sovereign-paradox",
+    title: "Europe’s Great Fracture the Sovereign Paradox",
+    excerpt: "Sovereign spreads narrow and gas eases, but depleted reserves and weak growth expose a deeper gap between financial repair and industrial renewal.",
+    tag: "In Focus · Macro",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    date: "December 7, 2026",
+    read: "8 min read",
+    time: "18:51",
+    kind: "day"
+  },
+  {
     url: "/greater-reliance-on-state-capital",
     title: "Greater Reliance on State Capital",
     excerpt: "Taiwan tightens enforcement and Bloomberg Intelligence forecasts widening U.S. frontier lead — as technological convergence fails to guarantee financial convergence.",
