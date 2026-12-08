@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-capital-migration",
+    title: "The Great Capital Migration",
+    excerpt: "Three developments point to a redistribution of economic power across industrial capacity, intelligence infrastructure and customer access.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1518544866330-4e716499f800?auto=format&fit=crop&w=800&q=80",
+    date: "December 8, 2026",
+    read: "5 min read",
+    time: "17:22",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take-2026-12-07",
     title: "Global Velocity Index: The Big Take",
     excerpt: "Capital productivity, not capital expenditure, will increasingly decide which economies sustain technological leadership.",
