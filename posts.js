@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-2026-12-08",
+    title: "The Inflection Point: The Big Take",
+    excerpt: "Intelligence is redrawing the global map of industrial power, capital and sovereign competitiveness.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1473445730015-841f29a9490b?auto=format&fit=crop&w=800&q=80",
+    date: "December 8, 2026",
+    read: "4 min read",
+    time: "19:07",
+    kind: "day"
+  },
+  {
     url: "/european-banking-union-global-capital-markets-2026-12-08",
     title: "European Banking Union: Global Capital Markets",
     excerpt: "UniCredit crosses the ownership threshold in Commerzbank as the Italian banking Risiko turns on shareholder economics and Integration Velocity.",
