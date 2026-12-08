@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take-2026-12-08",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "The next great capital rotation will not be out of AI, but within its economics.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=80",
+    date: "December 8, 2026",
+    read: "5 min read",
+    time: "17:30",
+    kind: "day"
+  },
+  {
     url: "/the-great-capital-migration",
     title: "The Great Capital Migration",
     excerpt: "Three developments point to a redistribution of economic power across industrial capacity, intelligence infrastructure and customer access.",
