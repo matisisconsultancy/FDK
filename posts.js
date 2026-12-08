@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-banking-union-global-capital-markets-2026-12-08",
+    title: "European Banking Union: Global Capital Markets",
+    excerpt: "UniCredit crosses the ownership threshold in Commerzbank as the Italian banking Risiko turns on shareholder economics and Integration Velocity.",
+    tag: "In Focus · Banking",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1536329583941-14287ec6fc4e?auto=format&fit=crop&w=800&q=80",
+    date: "December 8, 2026",
+    read: "7 min read",
+    time: "17:39",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take-2026-12-08",
     title: "Global Velocity Index: The Big Take",
     excerpt: "The next great capital rotation will not be out of AI, but within its economics.",
