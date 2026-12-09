@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-banking-union-global-capital-markets-2026-12-09",
+    title: "European Banking Union: Global Capital Markets",
+    excerpt: "Intesa's conditional €900m increase for MPS, UniCredit's German governance battle and the emerging economics of strategic control.",
+    tag: "In Focus · Banking",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1493962853295-0fd70327578a?auto=format&fit=crop&w=800&q=80",
+    date: "December 9, 2026",
+    read: "7 min read",
+    time: "11:16",
+    kind: "day"
+  },
+  {
     url: "/the-next-economy-research-centre-2026-12-09",
     title: "THE NeXT ECONOMY RESEARCH CENTRE",
     excerpt: "As the AI infrastructure boom matures, the next trillion dollars of enterprise value may emerge where markets still apply yesterday's logic.",
