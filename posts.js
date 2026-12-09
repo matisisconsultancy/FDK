@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/preview-the-big-take",
+    title: "Preview: The Big Take",
+    excerpt: "The next major revaluation of European industrial assets may already be underway.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=800&q=80",
+    date: "December 9, 2026",
+    read: "2 min read",
+    time: "12:43",
+    kind: "day"
+  },
+  {
     url: "/european-banking-union-global-capital-markets-2026-12-09",
     title: "European Banking Union: Global Capital Markets",
     excerpt: "Intesa's conditional €900m increase for MPS, UniCredit's German governance battle and the emerging economics of strategic control.",
