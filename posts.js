@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/calendar-december-2026-3",
+    title: "Calendar: December 2026 +3",
+    excerpt: "Why the next great capital rotation may occur within the AI Supercycle, not away from it.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1431576901776-e539bd916ba2?auto=format&fit=crop&w=800&q=80",
+    date: "December 9, 2026",
+    read: "5 min read",
+    time: "09:07",
+    kind: "day"
+  },
+  {
     url: "/the-price-of-economic-power",
     title: "The Price of Economic Power",
     excerpt: "As central banks reprice capital, the AI supercycle turns toward the battle for physical and strategic infrastructure.",
