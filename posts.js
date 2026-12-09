@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-next-economy-research-centre-2026-12-09",
+    title: "THE NeXT ECONOMY RESEARCH CENTRE",
+    excerpt: "As the AI infrastructure boom matures, the next trillion dollars of enterprise value may emerge where markets still apply yesterday's logic.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80",
+    date: "December 9, 2026",
+    read: "2 min read",
+    time: "09:48",
+    kind: "day"
+  },
+  {
     url: "/0-electrical-and-thermal-infrastructure-emerging-competition",
     title: "0 ↑ Electrical and Thermal Infrastructure Emerging Competition",
     excerpt: "The FDK GVI benchmark argues the next corporate fortunes accrue to those who industrialize intelligence, not merely produce it.",
