@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/0-electrical-and-thermal-infrastructure-emerging-competition",
+    title: "0 ↑ Electrical and Thermal Infrastructure Emerging Competition",
+    excerpt: "The FDK GVI benchmark argues the next corporate fortunes accrue to those who industrialize intelligence, not merely produce it.",
+    tag: "Morning Brief · Industrial AI",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1488972685288-c3fd157d7c7a?auto=format&fit=crop&w=800&q=80",
+    date: "December 9, 2026",
+    read: "5 min read",
+    time: "09:12",
+    kind: "day"
+  },
+  {
     url: "/calendar-december-2026-3",
     title: "Calendar: December 2026 +3",
     excerpt: "Why the next great capital rotation may occur within the AI Supercycle, not away from it.",
