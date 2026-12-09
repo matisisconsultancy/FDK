@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-2026-12-09",
+    title: "The Inflection Point: The Big Take",
+    excerpt: "Samsung, Broadcom and the Federal Reserve mark the moment the AI Supercycle enters the physical economy.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=80",
+    date: "December 9, 2026",
+    read: "5 min read",
+    time: "13:16",
+    kind: "day"
+  },
+  {
     url: "/preview-the-big-take",
     title: "Preview: The Big Take",
     excerpt: "The next major revaluation of European industrial assets may already be underway.",
