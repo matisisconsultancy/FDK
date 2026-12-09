@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-price-of-economic-power",
+    title: "The Price of Economic Power",
+    excerpt: "As central banks reprice capital, the AI supercycle turns toward the battle for physical and strategic infrastructure.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=800&q=80",
+    date: "December 9, 2026",
+    read: "5 min read",
+    time: "08:53",
+    kind: "day"
+  },
+  {
     url: "/the-inflection-point-the-big-take-2026-12-08",
     title: "The Inflection Point: The Big Take",
     excerpt: "Intelligence is redrawing the global map of industrial power, capital and sovereign competitiveness.",
