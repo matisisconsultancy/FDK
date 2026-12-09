@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-europes-great-fracture",
+    title: "Europe Next Europe’s Great Fracture",
+    excerpt: "France buys parliamentary survival with fiscal concessions while German trade softens and EU gas storage nears 60%.",
+    tag: "In Focus · Macro",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=80",
+    date: "December 9, 2026",
+    read: "8 min read",
+    time: "15:45",
+    kind: "day"
+  },
+  {
     url: "/the-inflection-point-the-big-take-2026-12-09",
     title: "The Inflection Point: The Big Take",
     excerpt: "Samsung, Broadcom and the Federal Reserve mark the moment the AI Supercycle enters the physical economy.",
