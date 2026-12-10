@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-banking-union-global-capital-markets-2026-12-10",
+    title: "European Banking Union: Global Capital Markets",
+    excerpt: "Three Alpha Engines — Distribution Power, Intelligence Productivity and Continental Scale — could define the next generation of European financial compounders.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+    date: "December 10, 2026",
+    read: "8 min read",
+    time: "14:02",
+    kind: "day"
+  },
+  {
     url: "/the-monetary-doctrine-of-the-ai-age-premium-preview",
     title: "The Monetary Doctrine of the AI Age Premium Preview",
     excerpt: "Our 2027 call rotates from speculative AI exposure into cash-flow compounders, industrial productivity leaders and indispensable infrastructure.",
