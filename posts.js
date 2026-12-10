@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-point-of-no-return",
+    title: "The Point of No Return",
+    excerpt: "The next AI winners will be selected by financial endurance and productive returns — not technological ambition alone.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1487014679447-9f8336841d58?auto=format&fit=crop&w=800&q=80",
+    date: "December 10, 2026",
+    read: "5 min read",
+    time: "19:58",
+    kind: "night"
+  },
+  {
     url: "/europe-next-the-big-take",
     title: "Europe Next: The Big Take",
     excerpt: "Two 2027 decisions, not another funding announcement, will show whether Europe turns its single market into a magnet for global AI capital.",
