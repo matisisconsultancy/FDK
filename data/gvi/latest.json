@@ -180,7 +180,8 @@
       "global-velocity-index-the-big-take-2026-12-07",
       "global-velocity-index-the-big-take-2026-12-08",
       "the-next-economy-research-centre-2026-12-09",
-      "global-velocity-index-the-big-take-2026-12-10"
+      "global-velocity-index-the-big-take-2026-12-10",
+      "signal-2-central-banks-the-monetary-paradox-of-ai"
     ]
   },
   "daily": {
@@ -3340,6 +3341,12 @@
         "url": "/global-velocity-index-the-big-take-2026-12-10",
         "slot": "Morning Brief",
         "headline": "Technological acceleration continues while financial conditions tighten: the Fed hikes to 4.00–4.25%, NVIDIA discloses $118B of guarantee exposure and the GVI headline of 108.00 stays a provisional carry-forward."
+      },
+      {
+        "title": "Signal 2: Central Banks: The Monetary Paradox of AI",
+        "url": "/signal-2-central-banks-the-monetary-paradox-of-ai",
+        "slot": "GVI",
+        "headline": "Fed raises rates to 4–4.25%, Broadcom AI revenue surges 245% and Europe agrees on the digital euro, pointing to a Great Capital Filter as the working scenario."
       }
     ]
   },

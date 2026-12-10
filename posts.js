@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/signal-2-central-banks-the-monetary-paradox-of-ai",
+    title: "Signal 2: Central Banks: The Monetary Paradox of AI",
+    excerpt: "Four developments in twelve hours reveal the investment regime of 2027 — intelligence abundant, capital selective, trust decisive.",
+    tag: "GVI · Capital",
+    slot: "GVI",
+    image: "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80",
+    date: "December 10, 2026",
+    read: "5 min read",
+    time: "12:57",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-10",
     title: "Europe Next",
     excerpt: "What Europe can get right by learning from Spain's push for leadership in the industrial phase of the AI Supercycle.",
