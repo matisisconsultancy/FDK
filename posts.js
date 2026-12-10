@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-monetary-doctrine-of-the-ai-age-premium-preview",
+    title: "The Monetary Doctrine of the AI Age Premium Preview",
+    excerpt: "Our 2027 call rotates from speculative AI exposure into cash-flow compounders, industrial productivity leaders and indispensable infrastructure.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80",
+    date: "December 10, 2026",
+    read: "5 min read",
+    time: "13:45",
+    kind: "day"
+  },
+  {
     url: "/the-great-ai-capital-divide-2026-12-10",
     title: "The Great AI Capital Divide",
     excerpt: "DeepSeek's IPO ambition and Broadcom's AI outlook mark the next financial battleground of the AI Supercycle.",
