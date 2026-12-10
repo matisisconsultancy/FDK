@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take-2026-12-10",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "The next great capital rotation may be triggered not by a shortage of AI demand, but by a shortage of economically sustainable financing.",
+    tag: "Morning Brief · AI Supercycle",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1496564203457-11bb12075d90?auto=format&fit=crop&w=800&q=80",
+    date: "December 10, 2026",
+    read: "5 min read",
+    time: "06:27",
+    kind: "day"
+  },
+  {
     url: "/8-siemens-energy-97-6-0-0-electricity-infrastructure-backlog-execution",
     title: "8 Siemens Energy 97.6 0.0 ↑ Electricity Infrastructure Backlog Execution",
     excerpt: "Broadcom's acceleration and Nvidia's $118bn in guarantees expose a new financial inflection in the AI Supercycle.",
