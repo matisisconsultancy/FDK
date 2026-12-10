@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/8-siemens-energy-97-6-0-0-electricity-infrastructure-backlog-execution",
+    title: "8 Siemens Energy 97.6 0.0 ↑ Electricity Infrastructure Backlog Execution",
+    excerpt: "Broadcom's acceleration and Nvidia's $118bn in guarantees expose a new financial inflection in the AI Supercycle.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=800&q=80",
+    date: "December 10, 2026",
+    read: "4 min read",
+    time: "06:23",
+    kind: "day"
+  },
+  {
     url: "/europe-next-europes-great-fracture",
     title: "Europe Next Europe’s Great Fracture",
     excerpt: "France buys parliamentary survival with fiscal concessions while German trade softens and EU gas storage nears 60%.",
