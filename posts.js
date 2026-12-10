@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-the-big-take",
+    title: "Europe Next: The Big Take",
+    excerpt: "Two 2027 decisions, not another funding announcement, will show whether Europe turns its single market into a magnet for global AI capital.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1486718448742-163732cd1544?auto=format&fit=crop&w=800&q=80",
+    date: "December 10, 2026",
+    read: "5 min read",
+    time: "19:47",
+    kind: "night"
+  },
+  {
     url: "/the-inflection-point-the-big-take-2026-12-10",
     title: "The Inflection Point: The Big Take",
     excerpt: "Broadcom's growth, Nscale's $45B financing gap and the Fed's monetary reset reveal the next investment hierarchy.",
