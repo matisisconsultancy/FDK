@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-10",
+    title: "Europe Next",
+    excerpt: "What Europe can get right by learning from Spain's push for leadership in the industrial phase of the AI Supercycle.",
+    tag: "Morning Brief · AI",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=800&q=80",
+    date: "December 10, 2026",
+    read: "5 min read",
+    time: "08:27",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take-2026-12-10",
     title: "Global Velocity Index: The Big Take",
     excerpt: "The next great capital rotation may be triggered not by a shortage of AI demand, but by a shortage of economically sustainable financing.",
