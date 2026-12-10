@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-2026-12-10",
+    title: "The Inflection Point: The Big Take",
+    excerpt: "Broadcom's growth, Nscale's $45B financing gap and the Fed's monetary reset reveal the next investment hierarchy.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+    date: "December 10, 2026",
+    read: "5 min read",
+    time: "14:19",
+    kind: "day"
+  },
+  {
     url: "/european-banking-union-global-capital-markets-2026-12-10",
     title: "European Banking Union: Global Capital Markets",
     excerpt: "Three Alpha Engines — Distribution Power, Intelligence Productivity and Continental Scale — could define the next generation of European financial compounders.",
