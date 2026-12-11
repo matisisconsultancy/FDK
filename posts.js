@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-11",
+    title: "GVI Corporate Benchmark",
+    excerpt: "Growth is accelerating, but AI returns are diverging toward the corporations best positioned to retain economic value.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=800&q=80",
+    date: "December 11, 2026",
+    read: "5 min read",
+    time: "09:12",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take-2026-12-11",
     title: "Global Velocity Index: The Big Take",
     excerpt: "Europe opens a new front for growth capital while Asian chip strength coexists with record investor selectivity.",
