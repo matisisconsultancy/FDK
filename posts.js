@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-2026-12-11",
+    title: "The Inflection Point: The Big Take",
+    excerpt: "Three capital-allocation shifts on December 11 preview the investment landscape of 2027.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1464938050520-ef2270bb8ce8?auto=format&fit=crop&w=800&q=80",
+    date: "December 11, 2026",
+    read: "5 min read",
+    time: "18:40",
+    kind: "day"
+  },
+  {
     url: "/the-great-monetary-asymmetry",
     title: "The Great Monetary Asymmetry",
     excerpt: "Monetary divergence is no longer about rate paths — it is about different sources of growth, inflation and demand for capital.",
