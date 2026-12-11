@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-monetary-doctrine-of-the-ai-age",
+    title: "The Monetary Doctrine of the AI Age",
+    excerpt: "The 2027 call — add to companies that self-finance growth, cut refinancing dependence, and shorten duration.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80",
+    date: "December 11, 2026",
+    read: "4 min read",
+    time: "08:38",
+    kind: "day"
+  },
+  {
     url: "/the-point-of-no-return",
     title: "The Point of No Return",
     excerpt: "The next AI winners will be selected by financial endurance and productive returns — not technological ambition alone.",
