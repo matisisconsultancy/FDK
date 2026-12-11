@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-monetary-asymmetry",
+    title: "The Great Monetary Asymmetry",
+    excerpt: "Monetary divergence is no longer about rate paths — it is about different sources of growth, inflation and demand for capital.",
+    tag: "The Close · Macro",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1460518451285-97b6aa326961?auto=format&fit=crop&w=800&q=80",
+    date: "December 11, 2026",
+    read: "4 min read",
+    time: "18:34",
+    kind: "night"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-11",
     title: "GVI Corporate Benchmark",
     excerpt: "Growth is accelerating, but AI returns are diverging toward the corporations best positioned to retain economic value.",
