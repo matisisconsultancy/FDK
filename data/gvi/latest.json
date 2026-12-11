@@ -4,7 +4,7 @@
     "tagline": "The Velocity Edge · by FDK",
     "scale": "0–100",
     "source": "FDK Velocity Intelligence Platform",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "notesIngested": [
       "the-ai-trade-is-repricing-the-worlds-cost-of-capital",
       "the-ai-supercycle-meets-the-full-equation",
@@ -181,7 +181,8 @@
       "global-velocity-index-the-big-take-2026-12-08",
       "the-next-economy-research-centre-2026-12-09",
       "global-velocity-index-the-big-take-2026-12-10",
-      "signal-2-central-banks-the-monetary-paradox-of-ai"
+      "signal-2-central-banks-the-monetary-paradox-of-ai",
+      "global-velocity-index-the-big-take-2026-12-11"
     ]
   },
   "daily": {
@@ -192,23 +193,23 @@
       "deltaPct": null,
       "trend": "up",
       "trend30d": null,
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-11",
       "improving": null,
       "declining": null,
-      "coverage": 15,
+      "coverage": null,
       "source": {
         "title": "Global Velocity Index: The Big Take",
-        "url": "/global-velocity-index-the-big-take-2026-12-10",
-        "date": "2026-12-10",
+        "url": "/global-velocity-index-the-big-take-2026-12-11",
+        "date": "2026-12-11",
         "slot": "Morning Brief"
       }
     },
     "countries": {
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-11",
       "source": {
         "title": "Global Velocity Index: The Big Take",
-        "url": "/global-velocity-index-the-big-take-2026-12-10",
-        "date": "2026-12-10",
+        "url": "/global-velocity-index-the-big-take-2026-12-11",
+        "date": "2026-12-11",
         "slot": "Morning Brief"
       },
       "rows": [
@@ -219,7 +220,7 @@
           "score": 94,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Mixed — innovation acceleration, monetary tightening",
+          "tag": "Mixed — scientific acceleration, restrictive financing",
           "spark": [
             94,
             94,
@@ -260,7 +261,7 @@
           "score": 91.2,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Mixed — industrial strength, trade fragmentation risk",
+          "tag": "↑ Supportive 2027 industrial and AI policy agenda",
           "spark": [
             91.2,
             91.2,
@@ -300,8 +301,8 @@
           "name": "South Korea",
           "score": 88.8,
           "delta": "N/V",
-          "trend": "up",
-          "tag": "Industrial investment acceleration",
+          "trend": "flat",
+          "tag": "Mixed — semiconductor integration, foreign capital withdrawals",
           "spark": [
             88.8,
             88.8,
@@ -341,8 +342,8 @@
           "name": "Japan",
           "score": 84.9,
           "delta": "N/V",
-          "trend": "up",
-          "tag": "Strong advanced manufacturing demand",
+          "trend": "flat",
+          "tag": "↑ Semiconductor ecosystem integration",
           "spark": [
             84.9,
             84.9,
@@ -382,8 +383,8 @@
           "name": "Germany",
           "score": 83.4,
           "delta": "N/V",
-          "trend": "down",
-          "tag": "Export weakness and industrial conversion risk",
+          "trend": "flat",
+          "tag": "Mixed — easing headline inflation, industrial weakness",
           "spark": [
             83.4,
             83.4,
@@ -424,7 +425,7 @@
           "score": 82.2,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Positive prior innovation signal; no new revision",
+          "tag": "No new material country-specific revision",
           "spark": [
             82.2,
             82.2,
@@ -465,7 +466,7 @@
           "score": 81.2,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Mixed — European industrial and financial transition",
+          "tag": "Positive European technology-financing spillover",
           "spark": [
             81.2,
             81.2,
@@ -506,8 +507,9 @@
           "score": 80.7,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Monetary policy watch",
+          "tag": "Positive relative financing conditions",
           "spark": [
+            80.7,
             80.7,
             80.7,
             80.7,
@@ -525,8 +527,9 @@
           "score": 80.6,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Positive semiconductor exposure; trade risks",
+          "tag": "Positive advanced-computing investment exposure",
           "spark": [
+            80.6,
             80.6,
             80.6,
             80.6,
@@ -544,8 +547,9 @@
           "score": 79.2,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "No new material country-specific evidence",
+          "tag": "No new material country-specific revision",
           "spark": [
+            79.2,
             79.2,
             79.2,
             79.2,
@@ -563,8 +567,9 @@
           "score": 77.8,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "No new material country-specific evidence",
+          "tag": "No new material country-specific revision",
           "spark": [
+            77.8,
             77.8,
             77.8,
             77.8,
@@ -582,8 +587,9 @@
           "score": 77.1,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "No new material country-specific evidence",
+          "tag": "↑ Easing headline inflation; underlying pressure persists",
           "spark": [
+            77.1,
             77.1,
             77.1,
             77.1,
@@ -601,8 +607,9 @@
           "score": 75,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "European investment and financing watch",
+          "tag": "↑ Growth-capital ecosystem; policy uncertainty",
           "spark": [
+            75,
             75,
             75,
             75,
@@ -620,8 +627,9 @@
           "score": 72.4,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "German industrial spillover risk",
+          "tag": "European financing opportunity; industrial risks persist",
           "spark": [
+            72.4,
             72.4,
             72.4,
             72.4,
@@ -639,7 +647,7 @@
           "score": 71.6,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Industrial demand and financing pressures",
+          "tag": "European industrial technology financing opportunity",
           "spark": [
             71.6,
             71.6,
@@ -3291,36 +3299,36 @@
     }
   },
   "today": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "edition": "Morning Brief",
     "thesis": "Global Velocity Index: The Big Take",
-    "subtitle": "The AI Supercycle enters a new financial regime — technological demand keeps accelerating while the cost of capital rises and the architecture financing intelligence comes under unprecedented scrutiny.",
-    "standfirst": "The productivity dividend must exceed the financial cost of acceleration.",
+    "subtitle": "The geography of technological leadership is beginning to diverge from the geography of financial returns, as Europe opens a new front for growth capital and Asian semiconductor strength coexists with record investor selectivity.",
+    "standfirst": "Technology creates the opportunity. Productivity creates the wealth. Capital allocation determines where it compounds.",
     "velocityReading": null,
     "strip": [
       {
-        "label": "Fed funds rate",
-        "value": "4.00–4.25%",
-        "delta": "+25bps",
+        "label": "EIB financing package",
+        "value": "€12.5B",
+        "delta": null,
         "trend": "up"
       },
       {
-        "label": "Broadcom FY2027 AI forecast",
-        "value": "$125B",
-        "delta": "+8.7%",
+        "label": "TSMC Nov revenue YoY",
+        "value": "+63.5%",
+        "delta": null,
         "trend": "up"
       },
       {
-        "label": "NVIDIA max guarantee exposure",
-        "value": "$118B",
+        "label": "Taiwan & S. Korea foreign equity flows",
+        "value": "−$42.83B",
+        "delta": null,
+        "trend": "down"
+      },
+      {
+        "label": "US core inflation YoY",
+        "value": "2.9%",
         "delta": null,
         "trend": "flat"
-      },
-      {
-        "label": "South Korea accelerated projects",
-        "value": "₩16.4T",
-        "delta": null,
-        "trend": "up"
       },
       {
         "label": "GVI headline (provisional)",
@@ -3331,22 +3339,16 @@
     ],
     "source": {
       "title": "Global Velocity Index: The Big Take",
-      "url": "/global-velocity-index-the-big-take-2026-12-10",
-      "date": "2026-12-10",
+      "url": "/global-velocity-index-the-big-take-2026-12-11",
+      "date": "2026-12-11",
       "slot": "Morning Brief"
     },
     "notes": [
       {
         "title": "Global Velocity Index: The Big Take",
-        "url": "/global-velocity-index-the-big-take-2026-12-10",
+        "url": "/global-velocity-index-the-big-take-2026-12-11",
         "slot": "Morning Brief",
-        "headline": "Technological acceleration continues while financial conditions tighten: the Fed hikes to 4.00–4.25%, NVIDIA discloses $118B of guarantee exposure and the GVI headline of 108.00 stays a provisional carry-forward."
-      },
-      {
-        "title": "Signal 2: Central Banks: The Monetary Paradox of AI",
-        "url": "/signal-2-central-banks-the-monetary-paradox-of-ai",
-        "slot": "GVI",
-        "headline": "Fed raises rates to 4–4.25%, Broadcom AI revenue surges 245% and Europe agrees on the digital euro, pointing to a Great Capital Filter as the working scenario."
+        "headline": "United States 94.0, China 91.2 and South Korea 88.8 lead the carried-forward provisional country scores as Europe opens a new growth-capital front."
       }
     ]
   },

@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take-2026-12-11",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "Europe opens a new front for growth capital while Asian chip strength coexists with record investor selectivity.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80",
+    date: "December 11, 2026",
+    read: "5 min read",
+    time: "08:52",
+    kind: "day"
+  },
+  {
     url: "/the-monetary-doctrine-of-the-ai-age",
     title: "The Monetary Doctrine of the AI Age",
     excerpt: "The 2027 call — add to companies that self-finance growth, cut refinancing dependence, and shorten duration.",
