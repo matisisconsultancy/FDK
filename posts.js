@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-geography-of-capital-conversion",
+    title: "The New Geography of Capital Conversion",
+    excerpt: "Singapore holds global leadership as Taipei rises and Texas falls — the week intelligence met the constraints of power, capital and execution.",
+    tag: "GVI · Global Cities",
+    slot: "GVI",
+    image: "https://images.unsplash.com/photo-1486946255434-2466348c2166?auto=format&fit=crop&w=800&q=80",
+    date: "December 12, 2026",
+    read: "5 min read",
+    time: "12:09",
+    kind: "day"
+  },
+  {
     url: "/european-banking-union-global-capital-markets-2026-12-12",
     title: "European Banking Union: Global Capital Markets",
     excerpt: "UniCredit crosses 50% of Commerzbank as the market corrects, reframing European banking around capital productivity.",

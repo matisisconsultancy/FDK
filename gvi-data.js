@@ -189,510 +189,636 @@ window.GVI_DATA = {
       "global-velocity-index-the-big-take-2026-12-11",
       "gvi-corporate-benchmark-2026-12-11",
       "gvi-corporate-benchmark-2026-12-12",
-      "global-velocity-index-the-big-take-2026-12-12"
+      "global-velocity-index-the-big-take-2026-12-12",
+      "the-new-geography-of-capital-conversion"
     ]
   },
   "daily": {
     "index": {
       "label": "Global Velocity Index",
-      "score": 108,
-      "delta": "N/V",
+      "score": null,
+      "delta": null,
       "deltaPct": null,
       "trend": "up",
       "trend30d": null,
       "asOf": "2026-12-12",
       "improving": null,
       "declining": null,
-      "coverage": 15,
+      "coverage": 50,
       "source": {
-        "title": "Global Velocity Index: The Big Take",
-        "url": "/global-velocity-index-the-big-take-2026-12-12",
+        "title": "The New Geography of Capital Conversion",
+        "url": "/the-new-geography-of-capital-conversion",
         "date": "2026-12-12",
-        "slot": "Morning Brief"
+        "slot": "GVI"
       }
     },
     "countries": {
       "asOf": "2026-12-12",
       "source": {
-        "title": "Global Velocity Index: The Big Take",
-        "url": "/global-velocity-index-the-big-take-2026-12-12",
+        "title": "The New Geography of Capital Conversion",
+        "url": "/the-new-geography-of-capital-conversion",
         "date": "2026-12-12",
-        "slot": "Morning Brief"
+        "slot": "GVI"
       },
       "rows": [
         {
           "rank": 1,
-          "flag": "🇺🇸",
-          "name": "United States",
-          "score": 94,
+          "flag": "🇸🇬",
+          "name": "Singapore",
+          "score": 93.07,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Mixed — frontier innovation versus credit deterioration",
+          "tag": "Retains global leadership",
           "spark": [
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94,
-            94
+            93.07
           ]
         },
         {
           "rank": 2,
-          "flag": "🇨🇳",
-          "name": "China",
-          "score": 91.2,
+          "flag": "",
+          "name": "Seoul",
+          "score": 92.15,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Positive policy signal; technology-access constraints",
+          "tag": null,
           "spark": [
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2,
-            91.2
+            92.15
           ]
         },
         {
           "rank": 3,
-          "flag": "🇰🇷",
-          "name": "South Korea",
-          "score": 88.8,
-          "delta": "N/V",
-          "trend": "flat",
-          "tag": "Negative financial-market momentum",
+          "flag": "",
+          "name": "New York",
+          "score": 91.46,
+          "delta": -0.09,
+          "trend": "down",
+          "tag": null,
           "spark": [
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8,
-            88.8
+            91.46
           ]
         },
         {
           "rank": 4,
-          "flag": "🇯🇵",
-          "name": "Japan",
-          "score": 84.9,
-          "delta": "N/V",
-          "trend": "flat",
-          "tag": "Scientific innovation; financial-market pressure",
+          "flag": "",
+          "name": "London",
+          "score": 91.22,
+          "delta": -0.09,
+          "trend": "down",
+          "tag": null,
           "spark": [
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9,
-            84.9
+            91.22
           ]
         },
         {
           "rank": 5,
-          "flag": "🇩🇪",
-          "name": "Germany",
-          "score": 83.4,
-          "delta": "N/V",
-          "trend": "flat",
-          "tag": "Industrial weakness; European capital inflow opportunity",
+          "flag": "",
+          "name": "Tokyo",
+          "score": 90.03,
+          "delta": 0.12,
+          "trend": "up",
+          "tag": "Returns above 90",
           "spark": [
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4,
-            83.4
+            90.03
           ]
         },
         {
           "rank": 6,
-          "flag": "🇬🇧",
-          "name": "United Kingdom",
-          "score": 82.2,
-          "delta": "N/V",
-          "trend": "flat",
-          "tag": "Mixed — scientific leadership versus stagnant monthly GDP",
+          "flag": "",
+          "name": "San Francisco",
+          "score": 89.44,
+          "delta": -0.15,
+          "trend": "down",
+          "tag": null,
           "spark": [
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2,
-            82.2
+            89.44
           ]
         },
         {
           "rank": 7,
-          "flag": "🇫🇷",
-          "name": "France",
-          "score": 81.2,
+          "flag": "",
+          "name": "Zurich",
+          "score": 89.07,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Positive disinflation signal",
+          "tag": null,
           "spark": [
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2,
-            81.2
+            89.07
           ]
         },
         {
           "rank": 8,
-          "flag": "🇨🇭",
-          "name": "Switzerland",
-          "score": 80.7,
-          "delta": "N/V",
-          "trend": "flat",
-          "tag": "No new material national observation admitted",
+          "flag": "",
+          "name": "Boston",
+          "score": 88.7,
+          "delta": -0.06,
+          "trend": "down",
+          "tag": null,
           "spark": [
-            80.7,
-            80.7,
-            80.7,
-            80.7,
-            80.7,
-            80.7,
-            80.7,
-            80.7,
-            80.7,
-            80.7
+            88.7
           ]
         },
         {
           "rank": 9,
-          "flag": "🇳🇱",
-          "name": "Netherlands",
-          "score": 80.6,
-          "delta": "N/V",
-          "trend": "flat",
-          "tag": "Semiconductor export-control exposure under review",
+          "flag": "",
+          "name": "Hong Kong",
+          "score": 88.39,
+          "delta": 0.06,
+          "trend": "up",
+          "tag": null,
           "spark": [
-            80.6,
-            80.6,
-            80.6,
-            80.6,
-            80.6,
-            80.6,
-            80.6,
-            80.6,
-            80.6,
-            80.6
+            88.39
           ]
         },
         {
           "rank": 10,
-          "flag": "🇸🇪",
-          "name": "Sweden",
-          "score": 79.2,
-          "delta": "N/V",
-          "trend": "flat",
-          "tag": "European financing spillover watch",
+          "flag": "",
+          "name": "Paris",
+          "score": 88.28,
+          "delta": 0.03,
+          "trend": "up",
+          "tag": null,
           "spark": [
-            79.2,
-            79.2,
-            79.2,
-            79.2,
-            79.2,
-            79.2,
-            79.2,
-            79.2,
-            79.2,
-            79.2
+            88.28
           ]
         },
         {
           "rank": 11,
-          "flag": "🇩🇰",
-          "name": "Denmark",
-          "score": 77.8,
-          "delta": "N/V",
-          "trend": "flat",
-          "tag": "No new material national observation admitted",
+          "flag": "",
+          "name": "Taipei",
+          "score": 88.14,
+          "delta": 0.18,
+          "trend": "up",
+          "tag": "Strongest weekly adjustment",
           "spark": [
-            77.8,
-            77.8,
-            77.8,
-            77.8,
-            77.8,
-            77.8,
-            77.8,
-            77.8,
-            77.8,
-            77.8
+            88.14
           ]
         },
         {
           "rank": 12,
-          "flag": "🇳🇴",
-          "name": "Norway",
-          "score": 77.1,
+          "flag": "",
+          "name": "Copenhagen",
+          "score": 87.5,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Energy-market and monetary-policy watch",
+          "tag": null,
           "spark": [
-            77.1,
-            77.1,
-            77.1,
-            77.1,
-            77.1,
-            77.1,
-            77.1,
-            77.1,
-            77.1,
-            77.1
+            87.5
           ]
         },
         {
           "rank": 13,
-          "flag": "🇪🇸",
-          "name": "Spain",
-          "score": 75,
+          "flag": "",
+          "name": "Amsterdam",
+          "score": 87.39,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Positive European capital formation environment",
+          "tag": null,
           "spark": [
-            75,
-            75,
-            75,
-            75,
-            75,
-            75,
-            75,
-            75,
-            75,
-            75
+            87.39
           ]
         },
         {
           "rank": 14,
-          "flag": "🇦🇹",
-          "name": "Austria",
-          "score": 72.4,
+          "flag": "",
+          "name": "Stockholm",
+          "score": 86.59,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Industrial spillover and European financing watch",
+          "tag": null,
           "spark": [
-            72.4,
-            72.4,
-            72.4,
-            72.4,
-            72.4,
-            72.4,
-            72.4,
-            72.4,
-            72.4,
-            72.4
+            86.59
           ]
         },
         {
           "rank": 15,
-          "flag": "🇮🇹",
-          "name": "Italy",
-          "score": 71.6,
+          "flag": "",
+          "name": "Munich",
+          "score": 86.1,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Mixed — industrial recovery versus labour-market weakness",
+          "tag": null,
           "spark": [
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6,
-            71.6
+            86.1
+          ]
+        },
+        {
+          "rank": 16,
+          "flag": "",
+          "name": "Helsinki",
+          "score": 85.83,
+          "delta": 0.09,
+          "trend": "up",
+          "tag": "Rank ▲1, overtakes Seattle",
+          "spark": [
+            85.83
+          ]
+        },
+        {
+          "rank": 17,
+          "flag": "",
+          "name": "Seattle",
+          "score": 85.8,
+          "delta": -0.12,
+          "trend": "down",
+          "tag": "Rank ▼1",
+          "spark": [
+            85.8
+          ]
+        },
+        {
+          "rank": 18,
+          "flag": "",
+          "name": "Toronto",
+          "score": 85.29,
+          "delta": -0.03,
+          "trend": "down",
+          "tag": null,
+          "spark": [
+            85.29
+          ]
+        },
+        {
+          "rank": 19,
+          "flag": "",
+          "name": "Beijing",
+          "score": 84.51,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            84.51
+          ]
+        },
+        {
+          "rank": 20,
+          "flag": "",
+          "name": "Madrid",
+          "score": 84.25,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": "Holds twentieth",
+          "spark": [
+            84.25
+          ]
+        },
+        {
+          "rank": 21,
+          "flag": "",
+          "name": "Shanghai",
+          "score": 84.2,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            84.2
+          ]
+        },
+        {
+          "rank": 22,
+          "flag": "",
+          "name": "Shenzhen",
+          "score": 84.09,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            84.09
+          ]
+        },
+        {
+          "rank": 23,
+          "flag": "",
+          "name": "Vienna",
+          "score": 82.75,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            82.75
+          ]
+        },
+        {
+          "rank": 24,
+          "flag": "",
+          "name": "Washington, D.C.",
+          "score": 82.62,
+          "delta": -0.06,
+          "trend": "down",
+          "tag": "Rank ▲1, overtakes San Jose",
+          "spark": [
+            82.62
+          ]
+        },
+        {
+          "rank": 25,
+          "flag": "",
+          "name": "San Jose",
+          "score": 82.56,
+          "delta": -0.15,
+          "trend": "down",
+          "tag": "Rank ▼1",
+          "spark": [
+            82.56
+          ]
+        },
+        {
+          "rank": 26,
+          "flag": "",
+          "name": "Sydney",
+          "score": 82.51,
+          "delta": -0.03,
+          "trend": "down",
+          "tag": null,
+          "spark": [
+            82.51
+          ]
+        },
+        {
+          "rank": 27,
+          "flag": "",
+          "name": "Osaka–Kyoto",
+          "score": 81.3,
+          "delta": 0.06,
+          "trend": "up",
+          "tag": null,
+          "spark": [
+            81.3
+          ]
+        },
+        {
+          "rank": 28,
+          "flag": "",
+          "name": "Berlin",
+          "score": 81.29,
+          "delta": 0.06,
+          "trend": "up",
+          "tag": null,
+          "spark": [
+            81.29
+          ]
+        },
+        {
+          "rank": 29,
+          "flag": "",
+          "name": "Dublin",
+          "score": 81.12,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            81.12
+          ]
+        },
+        {
+          "rank": 30,
+          "flag": "",
+          "name": "Austin",
+          "score": 80.72,
+          "delta": -0.24,
+          "trend": "down",
+          "tag": "Among the hardest falls",
+          "spark": [
+            80.72
+          ]
+        },
+        {
+          "rank": 31,
+          "flag": "",
+          "name": "Los Angeles",
+          "score": 80.46,
+          "delta": -0.06,
+          "trend": "down",
+          "tag": null,
+          "spark": [
+            80.46
+          ]
+        },
+        {
+          "rank": 32,
+          "flag": "",
+          "name": "Chicago",
+          "score": 80.28,
+          "delta": -0.06,
+          "trend": "down",
+          "tag": null,
+          "spark": [
+            80.28
+          ]
+        },
+        {
+          "rank": 33,
+          "flag": "",
+          "name": "Dubai",
+          "score": 80.25,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            80.25
+          ]
+        },
+        {
+          "rank": 34,
+          "flag": "",
+          "name": "Vancouver",
+          "score": 79.95,
+          "delta": 0.03,
+          "trend": "up",
+          "tag": null,
+          "spark": [
+            79.95
+          ]
+        },
+        {
+          "rank": 35,
+          "flag": "",
+          "name": "Warsaw",
+          "score": 78.82,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": "Rank ▲1, advances past Melbourne",
+          "spark": [
+            78.82
+          ]
+        },
+        {
+          "rank": 36,
+          "flag": "",
+          "name": "Melbourne",
+          "score": 78.81,
+          "delta": -0.03,
+          "trend": "down",
+          "tag": "Rank ▼1",
+          "spark": [
+            78.81
+          ]
+        },
+        {
+          "rank": 37,
+          "flag": "",
+          "name": "Barcelona",
+          "score": 78.72,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            78.72
+          ]
+        },
+        {
+          "rank": 38,
+          "flag": "",
+          "name": "Frankfurt",
+          "score": 78.5,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            78.5
+          ]
+        },
+        {
+          "rank": 39,
+          "flag": "",
+          "name": "Istanbul",
+          "score": 77.8,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            77.8
+          ]
+        },
+        {
+          "rank": 40,
+          "flag": "",
+          "name": "Milan",
+          "score": 77.76,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            77.76
+          ]
+        },
+        {
+          "rank": 41,
+          "flag": "",
+          "name": "Montreal",
+          "score": 77.51,
+          "delta": 0.03,
+          "trend": "up",
+          "tag": null,
+          "spark": [
+            77.51
+          ]
+        },
+        {
+          "rank": 42,
+          "flag": "",
+          "name": "Eindhoven",
+          "score": 77.1,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            77.1
+          ]
+        },
+        {
+          "rank": 43,
+          "flag": "",
+          "name": "Abu Dhabi",
+          "score": 77.04,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            77.04
+          ]
+        },
+        {
+          "rank": 44,
+          "flag": "",
+          "name": "Riyadh",
+          "score": 76.64,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            76.64
+          ]
+        },
+        {
+          "rank": 45,
+          "flag": "",
+          "name": "Kuala Lumpur",
+          "score": 76.05,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            76.05
+          ]
+        },
+        {
+          "rank": 46,
+          "flag": "",
+          "name": "Bengaluru",
+          "score": 75.94,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            75.94
+          ]
+        },
+        {
+          "rank": 47,
+          "flag": "",
+          "name": "Geneva",
+          "score": 75.21,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            75.21
+          ]
+        },
+        {
+          "rank": 48,
+          "flag": "",
+          "name": "Prague",
+          "score": 74.05,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            74.05
+          ]
+        },
+        {
+          "rank": 49,
+          "flag": "",
+          "name": "Brussels",
+          "score": 73.55,
+          "delta": "N/V",
+          "trend": "flat",
+          "tag": null,
+          "spark": [
+            73.55
+          ]
+        },
+        {
+          "rank": 50,
+          "flag": "",
+          "name": "Dallas",
+          "score": 72.12,
+          "delta": -0.24,
+          "trend": "down",
+          "tag": "Among the hardest falls",
+          "spark": [
+            72.12
           ]
         }
       ]
@@ -3369,6 +3495,12 @@ window.GVI_DATA = {
         "url": "/global-velocity-index-the-big-take-2026-12-12",
         "slot": "Morning Brief",
         "headline": "US 94.0, China 91.2 and South Korea 88.8 lead the provisional country scores, while US high-yield spreads widen to 377 bps."
+      },
+      {
+        "title": "The New Geography of Capital Conversion",
+        "url": "/the-new-geography-of-capital-conversion",
+        "slot": "GVI",
+        "headline": "Singapore 93.07, Seoul 92.15 and New York 91.46 lead as Taipei rises and Austin and Dallas fall"
       }
     ]
   },
