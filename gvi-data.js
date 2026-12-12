@@ -188,34 +188,35 @@ window.GVI_DATA = {
       "signal-2-central-banks-the-monetary-paradox-of-ai",
       "global-velocity-index-the-big-take-2026-12-11",
       "gvi-corporate-benchmark-2026-12-11",
-      "gvi-corporate-benchmark-2026-12-12"
+      "gvi-corporate-benchmark-2026-12-12",
+      "global-velocity-index-the-big-take-2026-12-12"
     ]
   },
   "daily": {
     "index": {
       "label": "Global Velocity Index",
       "score": 108,
-      "delta": null,
+      "delta": "N/V",
       "deltaPct": null,
       "trend": "up",
       "trend30d": null,
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-12",
       "improving": null,
       "declining": null,
-      "coverage": null,
+      "coverage": 15,
       "source": {
         "title": "Global Velocity Index: The Big Take",
-        "url": "/global-velocity-index-the-big-take-2026-12-11",
-        "date": "2026-12-11",
+        "url": "/global-velocity-index-the-big-take-2026-12-12",
+        "date": "2026-12-12",
         "slot": "Morning Brief"
       }
     },
     "countries": {
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-12",
       "source": {
         "title": "Global Velocity Index: The Big Take",
-        "url": "/global-velocity-index-the-big-take-2026-12-11",
-        "date": "2026-12-11",
+        "url": "/global-velocity-index-the-big-take-2026-12-12",
+        "date": "2026-12-12",
         "slot": "Morning Brief"
       },
       "rows": [
@@ -226,7 +227,7 @@ window.GVI_DATA = {
           "score": 94,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Mixed — scientific acceleration, restrictive financing",
+          "tag": "Mixed — frontier innovation versus credit deterioration",
           "spark": [
             94,
             94,
@@ -267,7 +268,7 @@ window.GVI_DATA = {
           "score": 91.2,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "↑ Supportive 2027 industrial and AI policy agenda",
+          "tag": "Positive policy signal; technology-access constraints",
           "spark": [
             91.2,
             91.2,
@@ -308,7 +309,7 @@ window.GVI_DATA = {
           "score": 88.8,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Mixed — semiconductor integration, foreign capital withdrawals",
+          "tag": "Negative financial-market momentum",
           "spark": [
             88.8,
             88.8,
@@ -349,7 +350,7 @@ window.GVI_DATA = {
           "score": 84.9,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "↑ Semiconductor ecosystem integration",
+          "tag": "Scientific innovation; financial-market pressure",
           "spark": [
             84.9,
             84.9,
@@ -390,7 +391,7 @@ window.GVI_DATA = {
           "score": 83.4,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Mixed — easing headline inflation, industrial weakness",
+          "tag": "Industrial weakness; European capital inflow opportunity",
           "spark": [
             83.4,
             83.4,
@@ -431,7 +432,7 @@ window.GVI_DATA = {
           "score": 82.2,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "No new material country-specific revision",
+          "tag": "Mixed — scientific leadership versus stagnant monthly GDP",
           "spark": [
             82.2,
             82.2,
@@ -472,7 +473,7 @@ window.GVI_DATA = {
           "score": 81.2,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Positive European technology-financing spillover",
+          "tag": "Positive disinflation signal",
           "spark": [
             81.2,
             81.2,
@@ -513,8 +514,9 @@ window.GVI_DATA = {
           "score": 80.7,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Positive relative financing conditions",
+          "tag": "No new material national observation admitted",
           "spark": [
+            80.7,
             80.7,
             80.7,
             80.7,
@@ -533,8 +535,9 @@ window.GVI_DATA = {
           "score": 80.6,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "Positive advanced-computing investment exposure",
+          "tag": "Semiconductor export-control exposure under review",
           "spark": [
+            80.6,
             80.6,
             80.6,
             80.6,
@@ -553,8 +556,9 @@ window.GVI_DATA = {
           "score": 79.2,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "No new material country-specific revision",
+          "tag": "European financing spillover watch",
           "spark": [
+            79.2,
             79.2,
             79.2,
             79.2,
@@ -573,8 +577,9 @@ window.GVI_DATA = {
           "score": 77.8,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "No new material country-specific revision",
+          "tag": "No new material national observation admitted",
           "spark": [
+            77.8,
             77.8,
             77.8,
             77.8,
@@ -593,8 +598,9 @@ window.GVI_DATA = {
           "score": 77.1,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "↑ Easing headline inflation; underlying pressure persists",
+          "tag": "Energy-market and monetary-policy watch",
           "spark": [
+            77.1,
             77.1,
             77.1,
             77.1,
@@ -613,8 +619,9 @@ window.GVI_DATA = {
           "score": 75,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "↑ Growth-capital ecosystem; policy uncertainty",
+          "tag": "Positive European capital formation environment",
           "spark": [
+            75,
             75,
             75,
             75,
@@ -633,8 +640,9 @@ window.GVI_DATA = {
           "score": 72.4,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "European financing opportunity; industrial risks persist",
+          "tag": "Industrial spillover and European financing watch",
           "spark": [
+            72.4,
             72.4,
             72.4,
             72.4,
@@ -653,7 +661,7 @@ window.GVI_DATA = {
           "score": 71.6,
           "delta": "N/V",
           "trend": "flat",
-          "tag": "European industrial technology financing opportunity",
+          "tag": "Mixed — industrial recovery versus labour-market weakness",
           "spark": [
             71.6,
             71.6,
@@ -3355,6 +3363,12 @@ window.GVI_DATA = {
         "url": "/gvi-corporate-benchmark-2026-12-12",
         "slot": "Morning Brief",
         "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead; all twenty GVI scores are retained from December 11."
+      },
+      {
+        "title": "Global Velocity Index: The Big Take",
+        "url": "/global-velocity-index-the-big-take-2026-12-12",
+        "slot": "Morning Brief",
+        "headline": "US 94.0, China 91.2 and South Korea 88.8 lead the provisional country scores, while US high-yield spreads widen to 377 bps."
       }
     ]
   },

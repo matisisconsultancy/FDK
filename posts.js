@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take-2026-12-12",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "The AI Supercycle shifts from a race for computing supremacy to a contest for financial sustainability.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=80",
+    date: "December 12, 2026",
+    read: "5 min read",
+    time: "08:13",
+    kind: "day"
+  },
+  {
     url: "/the-migration-of-global-capital",
     title: "The Migration of Global Capital",
     excerpt: "Europe's inflows, widening credit spreads and NVIDIA's balance sheet point to a different investment regime for 2027.",
