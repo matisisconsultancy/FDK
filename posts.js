@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-12",
+    title: "GVI Corporate Benchmark",
+    excerpt: "Three alpha shifts for 2027 — architecture independence, physical intelligence and financial sovereignty — as markets reprice who keeps the returns.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1470115636492-6d2b56f9146d?auto=format&fit=crop&w=800&q=80",
+    date: "December 12, 2026",
+    read: "5 min read",
+    time: "08:02",
+    kind: "day"
+  },
+  {
     url: "/the-economics-of-strategic-control",
     title: "The Economics of Strategic Control",
     excerpt: "Three capital shifts are redrawing who controls AI, who finances it and who captures its returns.",

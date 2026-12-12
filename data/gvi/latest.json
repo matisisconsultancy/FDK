@@ -4,7 +4,7 @@
     "tagline": "The Velocity Edge · by FDK",
     "scale": "0–100",
     "source": "FDK Velocity Intelligence Platform",
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "notesIngested": [
       "the-ai-trade-is-repricing-the-worlds-cost-of-capital",
       "the-ai-supercycle-meets-the-full-equation",
@@ -183,7 +183,8 @@
       "global-velocity-index-the-big-take-2026-12-10",
       "signal-2-central-banks-the-monetary-paradox-of-ai",
       "global-velocity-index-the-big-take-2026-12-11",
-      "gvi-corporate-benchmark-2026-12-11"
+      "gvi-corporate-benchmark-2026-12-11",
+      "gvi-corporate-benchmark-2026-12-12"
     ]
   },
   "daily": {
@@ -3300,62 +3301,56 @@
     }
   },
   "today": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "edition": "Morning Brief",
-    "thesis": "Global Velocity Index: The Big Take",
-    "subtitle": "The geography of technological leadership is beginning to diverge from the geography of financial returns, as Europe opens a new front for growth capital and Asian semiconductor strength coexists with record investor selectivity.",
-    "standfirst": "Technology creates the opportunity. Productivity creates the wealth. Capital allocation determines where it compounds.",
+    "thesis": "GVI Corporate Benchmark",
+    "subtitle": "Friday's semiconductor rebound masks a deeper split — the AI rotation is now within the ecosystem, separating firms that capture economic rents from those assuming the financial risks to create them.",
+    "standfirst": "Technological scarcity creates pricing power; financial sovereignty lets it endure.",
     "velocityReading": null,
     "strip": [
       {
-        "label": "EIB financing package",
-        "value": "€12.5B",
+        "label": "Semiconductor stocks, Friday",
+        "value": "+4.2%",
         "delta": null,
         "trend": "up"
       },
       {
-        "label": "TSMC Nov revenue YoY",
-        "value": "+63.5%",
-        "delta": null,
-        "trend": "up"
-      },
-      {
-        "label": "Taiwan & S. Korea foreign equity flows",
-        "value": "−$42.83B",
+        "label": "Nvidia weekly share price",
+        "value": "−8%+",
         "delta": null,
         "trend": "down"
       },
       {
-        "label": "US core inflation YoY",
-        "value": "2.9%",
+        "label": "Samsung Modexus acquisition",
+        "value": "$14.5bn",
         "delta": null,
         "trend": "flat"
       },
       {
-        "label": "GVI headline (provisional)",
-        "value": "108.00",
+        "label": "Fed target range",
+        "value": "4–4.25%",
+        "delta": null,
+        "trend": "up"
+      },
+      {
+        "label": "Leaders composite",
+        "value": "98.32",
         "delta": null,
         "trend": "flat"
       }
     ],
     "source": {
-      "title": "Global Velocity Index: The Big Take",
-      "url": "/global-velocity-index-the-big-take-2026-12-11",
-      "date": "2026-12-11",
+      "title": "GVI Corporate Benchmark",
+      "url": "/gvi-corporate-benchmark-2026-12-12",
+      "date": "2026-12-12",
       "slot": "Morning Brief"
     },
     "notes": [
       {
-        "title": "Global Velocity Index: The Big Take",
-        "url": "/global-velocity-index-the-big-take-2026-12-11",
-        "slot": "Morning Brief",
-        "headline": "United States 94.0, China 91.2 and South Korea 88.8 lead the carried-forward provisional country scores as Europe opens a new growth-capital front."
-      },
-      {
         "title": "GVI Corporate Benchmark",
-        "url": "/gvi-corporate-benchmark-2026-12-11",
+        "url": "/gvi-corporate-benchmark-2026-12-12",
         "slot": "Morning Brief",
-        "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead; Volkswagen 61.3 and Nissan 63.4 trail, with no score changes on the day."
+        "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead; all twenty GVI scores are retained from December 11."
       }
     ]
   },
@@ -3461,7 +3456,7 @@
     ]
   },
   "corporateBenchmark": {
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "title": "GVI Corporate Benchmark",
     "leaders": [
       {
@@ -3469,80 +3464,80 @@
         "name": "TSMC",
         "score": 99.8,
         "delta": 0,
-        "trend": "up",
-        "note": "Advanced manufacturing"
+        "trend": "flat",
+        "note": "Architecture-independent anchor; November revenue NT$561.91bn, up 63.5% annually"
       },
       {
         "rank": 2,
         "name": "Microsoft",
         "score": 99.4,
         "delta": 0,
-        "trend": "up",
-        "note": "Enterprise intelligence"
+        "trend": "flat",
+        "note": "Financial sovereignty: resilient cash generation and disciplined capital allocation"
       },
       {
         "rank": 3,
         "name": "Schneider Electric",
         "score": 99,
         "delta": 0,
-        "trend": "up",
-        "note": "Electrical infrastructure"
+        "trend": "flat",
+        "note": "Architecture independence; could benefit from Samsung's move into cooling"
       },
       {
         "rank": 4,
         "name": "Amazon",
         "score": 98.9,
         "delta": 0,
-        "trend": "up",
-        "note": "Computing sovereignty"
+        "trend": "flat",
+        "note": null
       },
       {
         "rank": 5,
         "name": "ASML",
         "score": 98.2,
         "delta": 0,
-        "trend": "up",
-        "note": "Advanced lithography"
+        "trend": "flat",
+        "note": "Architecture independence (lithography)"
       },
       {
         "rank": 6,
         "name": "Broadcom",
         "score": 97.8,
         "delta": 0,
-        "trend": "up",
-        "note": "Custom computing"
+        "trend": "flat",
+        "note": null
       },
       {
         "rank": 7,
         "name": "Siemens AG",
         "score": 97.7,
         "delta": 0,
-        "trend": "up",
-        "note": "Industrial AI"
+        "trend": "flat",
+        "note": "Physical intelligence in industry"
       },
       {
         "rank": 8,
         "name": "Siemens Energy",
         "score": 97.6,
         "delta": 0,
-        "trend": "up",
-        "note": "Electricity infrastructure"
+        "trend": "flat",
+        "note": null
       },
       {
         "rank": 9,
         "name": "Palantir",
         "score": 97.5,
         "delta": 0,
-        "trend": "up",
-        "note": "Operational intelligence"
+        "trend": "flat",
+        "note": null
       },
       {
         "rank": 10,
         "name": "Nvidia",
         "score": 97.3,
         "delta": 0,
-        "trend": "down",
-        "note": "Institutional and financial risk"
+        "trend": "flat",
+        "note": "Selective-rental model shifts it toward utilization, depreciation and asset exposure"
       }
     ],
     "laggards": [
@@ -3551,8 +3546,8 @@
         "name": "Volkswagen",
         "score": 61.3,
         "delta": 0,
-        "trend": "down",
-        "note": "Industrial restructuring"
+        "trend": "flat",
+        "note": null
       },
       {
         "rank": 2,
@@ -3560,23 +3555,23 @@
         "score": 63.4,
         "delta": 0,
         "trend": "flat",
-        "note": "Operating recovery"
+        "note": "~$1.4bn US investment; strategic direction revised to moderately positive, score unchanged"
       },
       {
         "rank": 3,
         "name": "Stellantis",
         "score": 65.2,
         "delta": 0,
-        "trend": "down",
-        "note": "Capital-intensive transformation"
+        "trend": "flat",
+        "note": null
       },
       {
         "rank": 4,
         "name": "Paramount Skydance",
         "score": 66.6,
         "delta": 0,
-        "trend": "down",
-        "note": "Integration and leverage"
+        "trend": "flat",
+        "note": null
       },
       {
         "rank": 5,
@@ -3584,7 +3579,7 @@
         "score": 68.1,
         "delta": 0,
         "trend": "flat",
-        "note": "Intelligent commerce"
+        "note": null
       },
       {
         "rank": 6,
@@ -3592,7 +3587,7 @@
         "score": 68.9,
         "delta": 0,
         "trend": "flat",
-        "note": "Industrial productivity"
+        "note": null
       },
       {
         "rank": 7,
@@ -3600,7 +3595,7 @@
         "score": 69.8,
         "delta": 0,
         "trend": "flat",
-        "note": "Technology integration"
+        "note": null
       },
       {
         "rank": 8,
@@ -3608,44 +3603,46 @@
         "score": 70.3,
         "delta": 0,
         "trend": "flat",
-        "note": "Intelligent financial services"
+        "note": null
       },
       {
         "rank": 9,
         "name": "Porsche AG",
         "score": 70.7,
         "delta": 0,
-        "trend": "down",
-        "note": "Profitability recovery"
+        "trend": "flat",
+        "note": null
       },
       {
         "rank": 10,
         "name": "Cellnex",
         "score": 72,
         "delta": 0,
-        "trend": "up",
-        "note": "Improving cash conversion"
+        "trend": "flat",
+        "note": null
       }
     ],
     "pillars": [
       {
-        "pillar": "Shift 01 — Architecture-independent enablers",
+        "pillar": "Architecture independence",
         "leaders": [
           "TSMC",
-          "ASML"
+          "ASML",
+          "Ciena",
+          "Schneider Electric"
         ]
       },
       {
-        "pillar": "Shift 02 — Physical-economy deployment",
+        "pillar": "Physical intelligence",
         "leaders": [
           "Siemens",
-          "Schneider Electric",
+          "ABB",
           "Micron",
-          "ABB"
+          "Samsung"
         ]
       },
       {
-        "pillar": "Shift 03 — Financial sovereignty",
+        "pillar": "Financial sovereignty",
         "leaders": [
           "Microsoft",
           "Alphabet"
@@ -3654,8 +3651,8 @@
     ],
     "source": {
       "title": "GVI Corporate Benchmark",
-      "url": "/gvi-corporate-benchmark-2026-12-11",
-      "date": "2026-12-11",
+      "url": "/gvi-corporate-benchmark-2026-12-12",
+      "date": "2026-12-12",
       "slot": "Morning Brief"
     }
   },
