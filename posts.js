@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-essay-series-the-big-take",
+    title: "The Essay Series: The Big Take",
+    excerpt: "Being right about the AI revolution is not the same as being right about who captures its economic returns.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&q=80",
+    date: "December 12, 2026",
+    read: "5 min read",
+    time: "21:58",
+    kind: "night"
+  },
+  {
     url: "/the-cost-of-the-future-2026-12-12",
     title: "The Cost of the Future",
     excerpt: "The 2027 call — financial resilience, scrutiny on externally financed growth, and productive industrial assets capturing AI value.",
