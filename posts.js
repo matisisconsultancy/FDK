@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-cost-of-the-future-2026-12-12",
+    title: "The Cost of the Future",
+    excerpt: "The 2027 call — financial resilience, scrutiny on externally financed growth, and productive industrial assets capturing AI value.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1460574283810-2aab119d8511?auto=format&fit=crop&w=800&q=80",
+    date: "December 12, 2026",
+    read: "5 min read",
+    time: "20:41",
+    kind: "night"
+  },
+  {
     url: "/the-inflection-point-the-big-take-2026-12-12",
     title: "The Inflection Point: The Big Take",
     excerpt: "Financial bankability, environmental sustainability and societal legitimacy are becoming inseparable determinants of competitive advantage in AI infrastructure.",
