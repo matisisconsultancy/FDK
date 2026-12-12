@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-12",
+    title: "Europe Next",
+    excerpt: "Why energy security, capital productivity and industrial intelligence will decide Europe's winners in 2027.",
+    tag: "In Focus · Macro",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?auto=format&fit=crop&w=800&q=80",
+    date: "December 12, 2026",
+    read: "8 min read",
+    time: "15:49",
+    kind: "day"
+  },
+  {
     url: "/the-big-take-the-inflection-point",
     title: "The Big Take: The Inflection Point",
     excerpt: "The cost of financing the AI supercycle is becoming as consequential as the technology itself.",
