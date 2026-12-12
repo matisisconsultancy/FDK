@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-migration-of-global-capital",
+    title: "The Migration of Global Capital",
+    excerpt: "Europe's inflows, widening credit spreads and NVIDIA's balance sheet point to a different investment regime for 2027.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80",
+    date: "December 12, 2026",
+    read: "4 min read",
+    time: "08:08",
+    kind: "day"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-12",
     title: "GVI Corporate Benchmark",
     excerpt: "Three alpha shifts for 2027 — architecture independence, physical intelligence and financial sovereignty — as markets reprice who keeps the returns.",
