@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-2026-12-12",
+    title: "The Inflection Point: The Big Take",
+    excerpt: "Financial bankability, environmental sustainability and societal legitimacy are becoming inseparable determinants of competitive advantage in AI infrastructure.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1486299267070-83823f5448dd?auto=format&fit=crop&w=800&q=80",
+    date: "December 12, 2026",
+    read: "4 min read",
+    time: "20:27",
+    kind: "night"
+  },
+  {
     url: "/europe-next-2026-12-12",
     title: "Europe Next",
     excerpt: "Why energy security, capital productivity and industrial intelligence will decide Europe's winners in 2027.",
