@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-big-take-the-inflection-point",
+    title: "The Big Take: The Inflection Point",
+    excerpt: "The cost of financing the AI supercycle is becoming as consequential as the technology itself.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1473091534298-04dcbce3278c?auto=format&fit=crop&w=800&q=80",
+    date: "December 12, 2026",
+    read: "5 min read",
+    time: "12:37",
+    kind: "day"
+  },
+  {
     url: "/the-new-geography-of-capital-conversion",
     title: "The New Geography of Capital Conversion",
     excerpt: "Singapore holds global leadership as Taipei rises and Texas falls — the week intelligence met the constraints of power, capital and execution.",
