@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-economics-of-strategic-control",
+    title: "The Economics of Strategic Control",
+    excerpt: "Three capital shifts are redrawing who controls AI, who finances it and who captures its returns.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=800&q=80",
+    date: "December 12, 2026",
+    read: "5 min read",
+    time: "07:56",
+    kind: "day"
+  },
+  {
     url: "/the-inflection-point-the-big-take-2026-12-11",
     title: "The Inflection Point: The Big Take",
     excerpt: "Three capital-allocation shifts on December 11 preview the investment landscape of 2027.",
