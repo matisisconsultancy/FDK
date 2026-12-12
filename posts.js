@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-banking-union-global-capital-markets-2026-12-12",
+    title: "European Banking Union: Global Capital Markets",
+    excerpt: "UniCredit crosses 50% of Commerzbank as the market corrects, reframing European banking around capital productivity.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1529429617124-95b109e86bb8?auto=format&fit=crop&w=800&q=80",
+    date: "December 12, 2026",
+    read: "5 min read",
+    time: "11:08",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take-2026-12-12",
     title: "Global Velocity Index: The Big Take",
     excerpt: "The AI Supercycle shifts from a race for computing supremacy to a contest for financial sustainability.",
