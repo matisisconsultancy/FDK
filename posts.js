@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/microns-december-17-results-will-provide-an-important-reading-on-advanced-memory-demand-cmc-markets",
+    title: "Micron’s December 17 Results Will Provide an Important Reading on Advanced-memory Demand. CMC Markets",
+    excerpt: "The geography of financial capital is beginning to diverge from the emerging geography of productive opportunity.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1423666639041-f56000c27a9a?auto=format&fit=crop&w=800&q=80",
+    date: "December 13, 2026",
+    read: "5 min read",
+    time: "08:58",
+    kind: "day"
+  },
+  {
     url: "/the-essay-series-the-big-take",
     title: "The Essay Series: The Big Take",
     excerpt: "Being right about the AI revolution is not the same as being right about who captures its economic returns.",
