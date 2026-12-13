@@ -1,0 +1,23 @@
+---
+title: Global Velocity Index: The Big Take
+slug: global-velocity-index-the-big-take-2026-12-13
+date: December 13, 2026
+slot: Morning Brief
+format: ai
+---
+
+December 13, 2026 | Global Institutional Intelligence
+
+THE REPRICING OF ECONOMIC POWER
+
+The next global capital rotation will be driven by the redistribution of earnings, cash flows and capital productivity across industries, corporations and nations.
+
+The Investment Thesis
+
+The AI Supercycle is approaching a decisive financial inflection point. Technological leadership, industrial competitiveness and equity-market leadership are no longer necessarily converging.
+
+The next valuation premium will increasingly depend on the ability to convert intelligence into sustainable economic returns.
+
+For institutional investors, the fundamental challenge of 2027 is to identify where economic power is accumulating faster than market expectations — and where prevailing valuations overestimate the capacity to capture future cash flows.
+
+Technology reshapes competitive advantage. Cash flows reshape valuations. Capital rotation reshapes the global hierarchy of wealth.
