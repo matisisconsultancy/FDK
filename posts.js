@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-conversion-gap",
+    title: "The Great Conversion Gap",
+    excerpt: "The next redistribution of AI value may fall to those who convert intelligence into productivity, not those who merely produce it.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1434626881859-194d67b2b86f?auto=format&fit=crop&w=800&q=80",
+    date: "December 13, 2026",
+    read: "4 min read",
+    time: "09:08",
+    kind: "day"
+  },
+  {
     url: "/european-banking-union-global-capital-markets-2026-12-13",
     title: "European Banking Union: Global Capital Markets",
     excerpt: "UniCredit's rating breakthrough, Banco BPM's battle for independence and the emerging repricing of European financial power.",
