@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-second-industrial-genesis",
+    title: "The Second Industrial Genesis",
+    excerpt: "Why the decisive question is not who produces intelligence, but who converts it into productive capital and durable cash flows.",
+    tag: "The Close · Machine Intelligence",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=800&q=80",
+    date: "December 13, 2026",
+    read: "5 min read",
+    time: "19:51",
+    kind: "night"
+  },
+  {
     url: "/the-capitalization-of-intelligence",
     title: "The Capitalization of Intelligence",
     excerpt: "Vera Rubin signals a shift from accelerated computing to accelerated execution — and a new economics of intelligent capital.",
