@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-capitalization-of-intelligence",
+    title: "The Capitalization of Intelligence",
+    excerpt: "Vera Rubin signals a shift from accelerated computing to accelerated execution — and a new economics of intelligent capital.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
+    date: "December 13, 2026",
+    read: "4 min read",
+    time: "19:00",
+    kind: "night"
+  },
+  {
     url: "/after-the-token",
     title: "After the Token",
     excerpt: "As intelligence becomes abundant, competitive advantage migrates to the scarce assets that make it economically productive.",
