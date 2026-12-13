@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-13",
+    title: "Europe Next",
+    excerpt: "Sovereign risk, industrial productivity and the financial implications of Europe's economic transformation.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80",
+    date: "December 13, 2026",
+    read: "9 min read",
+    time: "16:48",
+    kind: "day"
+  },
+  {
     url: "/the-inflation-of-intelligence",
     title: "The Inflation of Intelligence",
     excerpt: "The technology expected to make the world more productive is making some of its most essential economic resources more expensive.",
