@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-economics-of-the-next-power-shift",
+    title: "The Economics of the Next Power Shift",
+    excerpt: "As capital rotates from AI concentration toward productive infrastructure and industrial alpha, the financial winners remain to be selected.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    date: "December 13, 2026",
+    read: "5 min read",
+    time: "20:10",
+    kind: "night"
+  },
+  {
     url: "/the-second-industrial-genesis",
     title: "The Second Industrial Genesis",
     excerpt: "Why the decisive question is not who produces intelligence, but who converts it into productive capital and durable cash flows.",
