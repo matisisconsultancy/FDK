@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-banking-union-global-capital-markets-2026-12-13",
+    title: "European Banking Union: Global Capital Markets",
+    excerpt: "UniCredit's rating breakthrough, Banco BPM's battle for independence and the emerging repricing of European financial power.",
+    tag: "In Focus · Banking",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80",
+    date: "December 13, 2026",
+    read: "9 min read",
+    time: "09:04",
+    kind: "day"
+  },
+  {
     url: "/microns-december-17-results-will-provide-an-important-reading-on-advanced-memory-demand-cmc-markets",
     title: "Micron’s December 17 Results Will Provide an Important Reading on Advanced-memory Demand. CMC Markets",
     excerpt: "The geography of financial capital is beginning to diverge from the emerging geography of productive opportunity.",
