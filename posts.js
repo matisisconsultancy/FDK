@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/after-the-token",
+    title: "After the Token",
+    excerpt: "As intelligence becomes abundant, competitive advantage migrates to the scarce assets that make it economically productive.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1515378960530-7c0da6231fb1?auto=format&fit=crop&w=800&q=80",
+    date: "December 13, 2026",
+    read: "5 min read",
+    time: "18:37",
+    kind: "night"
+  },
+  {
     url: "/europe-next-2026-12-13",
     title: "Europe Next",
     excerpt: "Sovereign risk, industrial productivity and the financial implications of Europe's economic transformation.",
