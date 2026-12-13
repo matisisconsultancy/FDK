@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflation-of-intelligence",
+    title: "The Inflation of Intelligence",
+    excerpt: "The technology expected to make the world more productive is making some of its most essential economic resources more expensive.",
+    tag: "Midday Pulse · AI Supercycle",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1459257831348-f0cdd359235f?auto=format&fit=crop&w=800&q=80",
+    date: "December 13, 2026",
+    read: "4 min read",
+    time: "13:16",
+    kind: "day"
+  },
+  {
     url: "/the-great-conversion-gap",
     title: "The Great Conversion Gap",
     excerpt: "The next redistribution of AI value may fall to those who convert intelligence into productivity, not those who merely produce it.",
