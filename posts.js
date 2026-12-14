@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-banking-union-global-capital-markets-2026-12-14",
+    title: "European Banking Union: Global Capital Markets",
+    excerpt: "Three illustrative sensitivities could reshape how institutions allocate across European financials in 2027.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&w=800&q=80",
+    date: "December 14, 2026",
+    read: "7 min read",
+    time: "10:53",
+    kind: "day"
+  },
+  {
     url: "/global-capital-allocation-the-inflection-point-2026-12-14",
     title: "Global Capital Allocation: The Inflection Point",
     excerpt: "How the AI Supercycle is redistributing economic surplus, repricing advantage and redrawing the hierarchy of investment returns.",
