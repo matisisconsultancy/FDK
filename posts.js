@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/growth-is-not-collateral",
+    title: "Growth Is Not Collateral",
+    excerpt: "Markets spent the AI Supercycle valuing the companies building intelligence; the next phase will test the economics of financing it.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=800&q=80",
+    date: "December 14, 2026",
+    read: "5 min read",
+    time: "08:42",
+    kind: "day"
+  },
+  {
     url: "/the-economics-of-the-next-power-shift",
     title: "The Economics of the Next Power Shift",
     excerpt: "As capital rotates from AI concentration toward productive infrastructure and industrial alpha, the financial winners remain to be selected.",
