@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-2026-12-14",
+    title: "The Inflection Point: The Big Take",
+    excerpt: "Three forces are reshaping the economics of AI infrastructure — and Europe's edge now depends on the quality of its capital, not its quantity.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80",
+    date: "December 14, 2026",
+    read: "5 min read",
+    time: "17:46",
+    kind: "day"
+  },
+  {
     url: "/the-calculated-gaps-and-mean-describe-the-historical-table-not-fresh-empirical-country-scores",
     title: "The Calculated Gaps and Mean Describe the Historical Table, Not Fresh Empirical Country Scores.",
     excerpt: "Japan accelerates, Asia reprices and America extends export controls — three faces of the same structural shift.",
