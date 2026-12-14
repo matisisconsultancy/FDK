@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-capital-allocation-the-inflection-point",
+    title: "Global Capital Allocation: The Inflection Point",
+    excerpt: "Beyond the AI infrastructure boom, economic value is migrating from the producers of intelligence to its most productive users.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1535320903710-d993d3d77d29?auto=format&fit=crop&w=800&q=80",
+    date: "December 14, 2026",
+    read: "5 min read",
+    time: "08:57",
+    kind: "day"
+  },
+  {
     url: "/growth-is-not-collateral",
     title: "Growth Is Not Collateral",
     excerpt: "Markets spent the AI Supercycle valuing the companies building intelligence; the next phase will test the economics of financing it.",
