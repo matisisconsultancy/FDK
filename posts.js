@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-capital-allocation-the-inflection-point-2026-12-14",
+    title: "Global Capital Allocation: The Inflection Point",
+    excerpt: "How the AI Supercycle is redistributing economic surplus, repricing advantage and redrawing the hierarchy of investment returns.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80",
+    date: "December 14, 2026",
+    read: "5 min read",
+    time: "09:06",
+    kind: "day"
+  },
+  {
     url: "/global-capital-allocation-the-inflection-point",
     title: "Global Capital Allocation: The Inflection Point",
     excerpt: "Beyond the AI infrastructure boom, economic value is migrating from the producers of intelligence to its most productive users.",
