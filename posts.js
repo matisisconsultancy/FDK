@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-monetary-order",
+    title: "The New Monetary Order",
+    excerpt: "Why the AI Supercycle generates technological deflation and inflationary capital formation at the same time — and what it means for the cost of capital.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?auto=format&fit=crop&w=800&q=80",
+    date: "December 14, 2026",
+    read: "5 min read",
+    time: "14:09",
+    kind: "day"
+  },
+  {
     url: "/european-banking-union-global-capital-markets-2026-12-14",
     title: "European Banking Union: Global Capital Markets",
     excerpt: "Three illustrative sensitivities could reshape how institutions allocate across European financials in 2027.",
