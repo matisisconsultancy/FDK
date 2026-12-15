@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/us-china-gap",
+    title: "US: China Gap",
+    excerpt: "The investment question is shifting from how fast AI can grow to how much capital that growth will consume before it pays.",
+    tag: "Morning Brief · AI Supercycle",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1516357231954-91487b459602?auto=format&fit=crop&w=800&q=80",
+    date: "December 15, 2026",
+    read: "5 min read",
+    time: "06:55",
+    kind: "day"
+  },
+  {
     url: "/the-inflection-point-the-big-take-2026-12-14",
     title: "The Inflection Point: The Big Take",
     excerpt: "Three forces are reshaping the economics of AI infrastructure — and Europe's edge now depends on the quality of its capital, not its quantity.",
