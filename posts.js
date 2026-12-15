@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-next-economy-where-future-wealth-will-be-created",
+    title: "The Next Economy: Where Future Wealth Will Be Created",
+    excerpt: "The FDK GVI Corporate Benchmark on the three structural sources of alpha beyond 2026.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=800&q=80",
+    date: "December 15, 2026",
+    read: "5 min read",
+    time: "09:11",
+    kind: "day"
+  },
+  {
     url: "/the-new-capital-structure-of-intelligence",
     title: "The New Capital Structure of Intelligence",
     excerpt: "Oracle, Cloudflare and ABB reveal an AI economy splitting between revenue recognition and the institutions carrying the financial risk.",
