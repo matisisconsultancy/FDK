@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-15",
+    title: "Europe Next",
+    excerpt: "From sovereign credit to industrial returns, the emerging architecture of European capital allocation in 2027.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80",
+    date: "December 15, 2026",
+    read: "8 min read",
+    time: "15:19",
+    kind: "day"
+  },
+  {
     url: "/the-repricing-of-productive-capital",
     title: "The Repricing of Productive Capital",
     excerpt: "Three dimensions of an emerging asymmetry: UK employment, BIS supervisory thinking and a strengthening dollar.",
