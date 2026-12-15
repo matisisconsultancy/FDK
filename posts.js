@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/this-reinforces-yesterdays-thesis-concerning-the-industrial-division-of-intelligence",
+    title: "This Reinforces Yesterday’s Thesis Concerning the Industrial Division of Intelligence.",
+    excerpt: "DeepSeek returns, Nvidia retreats from China, OpenAI accelerates execution, and Washington widens containment — the global architecture of intelligence is being reconfigured.",
+    tag: "Midday Pulse · AI",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    date: "December 15, 2026",
+    read: "4 min read",
+    time: "12:05",
+    kind: "day"
+  },
+  {
     url: "/the-next-economy-where-future-wealth-will-be-created",
     title: "The Next Economy: Where Future Wealth Will Be Created",
     excerpt: "The FDK GVI Corporate Benchmark on the three structural sources of alpha beyond 2026.",
