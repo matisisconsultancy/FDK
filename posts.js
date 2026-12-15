@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-ai-gigafactory-race",
+    title: "Europe AI Gigafactory Race",
+    excerpt: "How energy economics, computational capacity and capital allocation will redefine Europe's industrial hierarchy.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1518544866330-4e716499f800?auto=format&fit=crop&w=800&q=80",
+    date: "December 15, 2026",
+    read: "4 min read",
+    time: "23:34",
+    kind: "night"
+  },
+  {
     url: "/europe-next-2026-12-15",
     title: "Europe Next",
     excerpt: "From sovereign credit to industrial returns, the emerging architecture of European capital allocation in 2027.",
