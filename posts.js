@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-capital-structure-of-intelligence",
+    title: "The New Capital Structure of Intelligence",
+    excerpt: "Oracle, Cloudflare and ABB reveal an AI economy splitting between revenue recognition and the institutions carrying the financial risk.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1524749292158-7540c2494485?auto=format&fit=crop&w=800&q=80",
+    date: "December 15, 2026",
+    read: "5 min read",
+    time: "08:58",
+    kind: "day"
+  },
+  {
     url: "/the-right-to-compute",
     title: "The Right to Compute",
     excerpt: "Oracle's backlog contraction, China's industrial acceleration and the new US trade architecture reveal an economy where politics redraws addressable markets.",
