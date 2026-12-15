@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-15",
+    title: "GVI Corporate Benchmark",
+    excerpt: "Three structural shifts — Value Creation, Value Capture and Value Compounding — will determine corporate power and investment returns in 2027.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80",
+    date: "December 15, 2026",
+    read: "5 min read",
+    time: "08:10",
+    kind: "day"
+  },
+  {
     url: "/us-china-gap",
     title: "US: China Gap",
     excerpt: "The investment question is shifting from how fast AI can grow to how much capital that growth will consume before it pays.",
