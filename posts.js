@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-right-to-compute",
+    title: "The Right to Compute",
+    excerpt: "Oracle's backlog contraction, China's industrial acceleration and the new US trade architecture reveal an economy where politics redraws addressable markets.",
+    tag: "Morning Brief · Strategic Intelligence",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1550565118-3a14e8d0386f?auto=format&fit=crop&w=800&q=80",
+    date: "December 15, 2026",
+    read: "5 min read",
+    time: "08:48",
+    kind: "day"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-15",
     title: "GVI Corporate Benchmark",
     excerpt: "Three structural shifts — Value Creation, Value Capture and Value Compounding — will determine corporate power and investment returns in 2027.",
