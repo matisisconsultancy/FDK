@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-repricing-of-productive-capital",
+    title: "The Repricing of Productive Capital",
+    excerpt: "Three dimensions of an emerging asymmetry: UK employment, BIS supervisory thinking and a strengthening dollar.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80",
+    date: "December 15, 2026",
+    read: "5 min read",
+    time: "12:24",
+    kind: "day"
+  },
+  {
     url: "/this-reinforces-yesterdays-thesis-concerning-the-industrial-division-of-intelligence",
     title: "This Reinforces Yesterday’s Thesis Concerning the Industrial Division of Intelligence.",
     excerpt: "DeepSeek returns, Nvidia retreats from China, OpenAI accelerates execution, and Washington widens containment — the global architecture of intelligence is being reconfigured.",
