@@ -7,6 +7,30 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-cost-of-economic-leadership",
+    title: "The Cost of Economic Leadership",
+    excerpt: "Oracle's financing experiment, Cloudflare's CPU bet and Wall Street's 2027 repricing mark a shift from financing capacity to financial accountability.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1536329583941-14287ec6fc4e?auto=format&fit=crop&w=800&q=80",
+    date: "December 15, 2026",
+    read: "5 min read",
+    time: "23:40",
+    kind: "night"
+  },
+  {
+    url: "/europe-next-2026-12-15-2",
+    title: "Europe Next",
+    excerpt: "From sovereign credit to industrial returns — the emerging architecture of European capital allocation in 2027.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=80",
+    date: "December 15, 2026",
+    read: "9 min read",
+    time: "23:39",
+    kind: "day"
+  },
+  {
     url: "/europe-ai-gigafactory-race",
     title: "Europe AI Gigafactory Race",
     excerpt: "How energy economics, computational capacity and capital allocation will redefine Europe's industrial hierarchy.",
