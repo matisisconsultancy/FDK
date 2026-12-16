@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-cash-flow-clock",
+    title: "The Cash Flow Clock",
+    excerpt: "The AI Supercycle is not losing industrial momentum — it is losing financial tolerance for delayed returns.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1431576901776-e539bd916ba2?auto=format&fit=crop&w=800&q=80",
+    date: "December 16, 2026",
+    read: "5 min read",
+    time: "08:14",
+    kind: "day"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-16",
     title: "GVI Corporate Benchmark",
     excerpt: "From technological supremacy to capital productivity — the emerging architecture of global investment returns.",
