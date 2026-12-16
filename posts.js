@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/strong-industrial-growth-and-enterprise-adoption",
+    title: "Strong Industrial Growth and Enterprise Adoption",
+    excerpt: "AI accelerates discovery and manufacturing while fragmentation, inflation and weak market confidence raise the cost of deployment.",
+    tag: "Morning Brief · Global Velocity",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1473445730015-841f29a9490b?auto=format&fit=crop&w=800&q=80",
+    date: "December 16, 2026",
+    read: "5 min read",
+    time: "06:23",
+    kind: "day"
+  },
+  {
     url: "/the-cost-of-economic-leadership",
     title: "The Cost of Economic Leadership",
     excerpt: "Oracle's financing experiment, Cloudflare's CPU bet and Wall Street's 2027 repricing mark a shift from financing capacity to financial accountability.",
