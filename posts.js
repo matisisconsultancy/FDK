@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/future-deduction-recovery",
+    title: "Future Deduction Recovery",
+    excerpt: "Europe's banking consolidation enters a new phase, repricing governance, fiscal risk and the economic value of strategic independence.",
+    tag: "Morning Brief · Banking",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1488972685288-c3fd157d7c7a?auto=format&fit=crop&w=800&q=80",
+    date: "December 16, 2026",
+    read: "4 min read",
+    time: "10:57",
+    kind: "day"
+  },
+  {
     url: "/the-cash-flow-clock",
     title: "The Cash Flow Clock",
     excerpt: "The AI Supercycle is not losing industrial momentum — it is losing financial tolerance for delayed returns.",
