@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-cost-of-tomorrows-productivity",
+    title: "The Cost of Tomorrow’s Productivity",
+    excerpt: "STMicro's AWS optical deal, NVIDIA's correction and a looming ECB hike redraw the map of AI value.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80",
+    date: "December 16, 2026",
+    read: "5 min read",
+    time: "13:54",
+    kind: "day"
+  },
+  {
     url: "/future-deduction-recovery",
     title: "Future Deduction Recovery",
     excerpt: "Europe's banking consolidation enters a new phase, repricing governance, fiscal risk and the economic value of strategic independence.",
