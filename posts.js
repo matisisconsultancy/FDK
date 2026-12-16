@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-16",
+    title: "Europe Next",
+    excerpt: "Diverging sovereign valuations, rising social obligations and the next frontier of European capital formation.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1493962853295-0fd70327578a?auto=format&fit=crop&w=800&q=80",
+    date: "December 16, 2026",
+    read: "9 min read",
+    time: "14:09",
+    kind: "day"
+  },
+  {
     url: "/the-cost-of-tomorrows-productivity",
     title: "The Cost of Tomorrow’s Productivity",
     excerpt: "STMicro's AWS optical deal, NVIDIA's correction and a looming ECB hike redraw the map of AI value.",
