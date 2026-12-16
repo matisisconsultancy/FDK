@@ -4,7 +4,7 @@
     "tagline": "The Velocity Edge · by FDK",
     "scale": "0–100",
     "source": "FDK Velocity Intelligence Platform",
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "notesIngested": [
       "the-ai-trade-is-repricing-the-worlds-cost-of-capital",
       "the-ai-supercycle-meets-the-full-equation",
@@ -187,7 +187,8 @@
       "gvi-corporate-benchmark-2026-12-12",
       "global-velocity-index-the-big-take-2026-12-12",
       "the-new-geography-of-capital-conversion",
-      "gvi-corporate-benchmark-2026-12-15"
+      "gvi-corporate-benchmark-2026-12-15",
+      "gvi-corporate-benchmark-2026-12-16"
     ]
   },
   "daily": {
@@ -3436,50 +3437,56 @@
     }
   },
   "today": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "edition": "Morning Brief",
     "thesis": "GVI Corporate Benchmark",
-    "subtitle": "The next rotation may occur within the AI ecosystem, as Value Creation, Value Capture and Value Compounding redefine the economics of intelligence.",
-    "standfirst": "Value Creation drives progress. Value Capture determines returns. Value Compounding establishes power.",
+    "subtitle": "The next phase of the AI Supercycle will increasingly differentiate corporations by financial architecture, not technology alone — the divide between selling, financing and transforming intelligence into economic profit.",
+    "standfirst": "From technological supremacy to capital productivity — the emerging architecture of global investment returns.",
     "velocityReading": null,
     "strip": [
       {
-        "label": "Leaders composite",
+        "label": "Leaders avg",
         "value": "98.32",
         "delta": null,
         "trend": "flat"
       },
       {
-        "label": "Laggards composite",
+        "label": "Laggards avg",
         "value": "67.63",
         "delta": null,
         "trend": "flat"
       },
       {
-        "label": "Corporate Velocity Divide",
+        "label": "Velocity divide",
         "value": "30.69 pts",
         "delta": null,
         "trend": "flat"
       },
       {
-        "label": "Economic profit on $100bn (20% return vs 9% WACC)",
-        "value": "+$11bn",
+        "label": "Oracle Q2 FCF",
+        "value": "−$24.4bn",
+        "delta": null,
+        "trend": "down"
+      },
+      {
+        "label": "Broadcom Q4 FCF",
+        "value": "$13.3bn",
         "delta": null,
         "trend": "up"
       }
     ],
     "source": {
       "title": "GVI Corporate Benchmark",
-      "url": "/gvi-corporate-benchmark-2026-12-15",
-      "date": "2026-12-15",
+      "url": "/gvi-corporate-benchmark-2026-12-16",
+      "date": "2026-12-16",
       "slot": "Morning Brief"
     },
     "notes": [
       {
         "title": "GVI Corporate Benchmark",
-        "url": "/gvi-corporate-benchmark-2026-12-15",
+        "url": "/gvi-corporate-benchmark-2026-12-16",
         "slot": "Morning Brief",
-        "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead; Volkswagen 61.3 anchors the laggards, a 30.69-point divide."
+        "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead; Volkswagen 61.3 is lowest, with a 30.69-point velocity divide"
       }
     ]
   },
@@ -3585,7 +3592,7 @@
     ]
   },
   "corporateBenchmark": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "title": "GVI Corporate Benchmark",
     "leaders": [
       {
@@ -3594,7 +3601,7 @@
         "score": 99.8,
         "delta": 0,
         "trend": "up",
-        "note": "Advanced manufacturing"
+        "note": "November revenue +63.5% YoY"
       },
       {
         "rank": 2,
@@ -3602,7 +3609,7 @@
         "score": 99.4,
         "delta": 0,
         "trend": "up",
-        "note": "Enterprise intelligence"
+        "note": null
       },
       {
         "rank": 3,
@@ -3610,15 +3617,15 @@
         "score": 99,
         "delta": 0,
         "trend": "up",
-        "note": "Electrical infrastructure"
+        "note": null
       },
       {
         "rank": 4,
         "name": "Amazon",
         "score": 98.9,
         "delta": 0,
-        "trend": "up",
-        "note": "Proprietary computing"
+        "trend": "flat",
+        "note": null
       },
       {
         "rank": 5,
@@ -3626,7 +3633,7 @@
         "score": 98.2,
         "delta": 0,
         "trend": "up",
-        "note": "Advanced lithography"
+        "note": null
       },
       {
         "rank": 6,
@@ -3634,7 +3641,7 @@
         "score": 97.8,
         "delta": 0,
         "trend": "up",
-        "note": "Custom computing"
+        "note": "Qualitative accelerator; Q4 FCF +$13.3bn, 38% of revenue"
       },
       {
         "rank": 7,
@@ -3642,7 +3649,7 @@
         "score": 97.7,
         "delta": 0,
         "trend": "up",
-        "note": "Industrial AI"
+        "note": "Reference architecture for 100 MW AI data centers with NVIDIA and STULZ"
       },
       {
         "rank": 8,
@@ -3650,7 +3657,7 @@
         "score": 97.6,
         "delta": 0,
         "trend": "up",
-        "note": "Electricity infrastructure"
+        "note": null
       },
       {
         "rank": 9,
@@ -3658,15 +3665,15 @@
         "score": 97.5,
         "delta": 0,
         "trend": "up",
-        "note": "Operational intelligence"
+        "note": null
       },
       {
         "rank": 10,
-        "name": "Nvidia",
+        "name": "NVIDIA",
         "score": 97.3,
         "delta": 0,
         "trend": "down",
-        "note": "Accelerated computing; negative direction under review"
+        "note": "Principal financial warning; collection period up from 51 to 64 days"
       }
     ],
     "laggards": [
@@ -3676,7 +3683,7 @@
         "score": 61.3,
         "delta": 0,
         "trend": "down",
-        "note": "Industrial restructuring"
+        "note": "2026 outlook of ~1% operating return on sales; bargaining resumes Jan 7, 2027"
       },
       {
         "rank": 2,
@@ -3684,7 +3691,7 @@
         "score": 63.4,
         "delta": 0,
         "trend": "up",
-        "note": "Manufacturing localization"
+        "note": null
       },
       {
         "rank": 3,
@@ -3692,7 +3699,7 @@
         "score": 65.2,
         "delta": 0,
         "trend": "down",
-        "note": "Industrial transformation"
+        "note": "Temporary production suspensions planned at nine North American plants in Q1 2027"
       },
       {
         "rank": 4,
@@ -3700,7 +3707,7 @@
         "score": 66.6,
         "delta": 0,
         "trend": "down",
-        "note": "Integration"
+        "note": null
       },
       {
         "rank": 5,
@@ -3708,7 +3715,7 @@
         "score": 68.1,
         "delta": 0,
         "trend": "flat",
-        "note": "Intelligent commerce"
+        "note": null
       },
       {
         "rank": 6,
@@ -3716,7 +3723,7 @@
         "score": 68.9,
         "delta": 0,
         "trend": "flat",
-        "note": "Industrial productivity"
+        "note": null
       },
       {
         "rank": 7,
@@ -3724,7 +3731,7 @@
         "score": 69.8,
         "delta": 0,
         "trend": "flat",
-        "note": "Technology integration"
+        "note": null
       },
       {
         "rank": 8,
@@ -3732,15 +3739,15 @@
         "score": 70.3,
         "delta": 0,
         "trend": "flat",
-        "note": "Intelligent financial services"
+        "note": null
       },
       {
         "rank": 9,
         "name": "Porsche AG",
         "score": 70.7,
         "delta": 0,
-        "trend": "down",
-        "note": "Product repositioning"
+        "trend": "flat",
+        "note": null
       },
       {
         "rank": 10,
@@ -3748,14 +3755,14 @@
         "score": 72,
         "delta": 0,
         "trend": "up",
-        "note": "Cash conversion"
+        "note": null
       }
     ],
     "pillars": [],
     "source": {
       "title": "GVI Corporate Benchmark",
-      "url": "/gvi-corporate-benchmark-2026-12-15",
-      "date": "2026-12-15",
+      "url": "/gvi-corporate-benchmark-2026-12-16",
+      "date": "2026-12-16",
       "slot": "Morning Brief"
     }
   },

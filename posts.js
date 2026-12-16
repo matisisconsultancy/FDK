@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-16",
+    title: "GVI Corporate Benchmark",
+    excerpt: "From technological supremacy to capital productivity — the emerging architecture of global investment returns.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=800&q=80",
+    date: "December 16, 2026",
+    read: "5 min read",
+    time: "06:32",
+    kind: "day"
+  },
+  {
     url: "/strong-industrial-growth-and-enterprise-adoption",
     title: "Strong Industrial Growth and Enterprise Adoption",
     excerpt: "AI accelerates discovery and manufacturing while fragmentation, inflation and weak market confidence raise the cost of deployment.",
