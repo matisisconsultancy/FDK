@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-17",
+    title: "GVI Corporate Benchmark",
+    excerpt: "TSMC, Micron, Apple and STMicroelectronics are redrawing the map of corporate power as semiconductor sovereignty, connectivity and capital productivity become the new sources of alpha.",
+    tag: "Morning Brief · Semiconductors",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=80",
+    date: "December 17, 2026",
+    read: "4 min read",
+    time: "06:26",
+    kind: "day"
+  },
+  {
     url: "/france-germany-and-the-united-kingdom-face-deteriorating-near-term-enterprise-momentum",
     title: "France, Germany and the United Kingdom Face Deteriorating Near-term Enterprise Momentum.",
     excerpt: "Markets begin to separate demand-backed industrial capacity from financing-sustained AI infrastructure.",

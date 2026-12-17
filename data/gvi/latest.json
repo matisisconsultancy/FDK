@@ -4,7 +4,7 @@
     "tagline": "The Velocity Edge · by FDK",
     "scale": "0–100",
     "source": "FDK Velocity Intelligence Platform",
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "notesIngested": [
       "the-ai-trade-is-repricing-the-worlds-cost-of-capital",
       "the-ai-supercycle-meets-the-full-equation",
@@ -188,7 +188,8 @@
       "global-velocity-index-the-big-take-2026-12-12",
       "the-new-geography-of-capital-conversion",
       "gvi-corporate-benchmark-2026-12-15",
-      "gvi-corporate-benchmark-2026-12-16"
+      "gvi-corporate-benchmark-2026-12-16",
+      "gvi-corporate-benchmark-2026-12-17"
     ]
   },
   "daily": {
@@ -3437,21 +3438,21 @@
     }
   },
   "today": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "edition": "Morning Brief",
     "thesis": "GVI Corporate Benchmark",
-    "subtitle": "The next phase of the AI Supercycle will increasingly differentiate corporations by financial architecture, not technology alone — the divide between selling, financing and transforming intelligence into economic profit.",
-    "standfirst": "From technological supremacy to capital productivity — the emerging architecture of global investment returns.",
+    "subtitle": "The AI Supercycle is entering a new phase — competition over the ownership, geographic distribution and financial productivity of the assets on which intelligence depends.",
+    "standfirst": "Capital formation establishes productive capacity. Capital productivity establishes economic value.",
     "velocityReading": null,
     "strip": [
       {
-        "label": "Leaders avg",
+        "label": "Leaders average",
         "value": "98.32",
         "delta": null,
         "trend": "flat"
       },
       {
-        "label": "Laggards avg",
+        "label": "Laggards average",
         "value": "67.63",
         "delta": null,
         "trend": "flat"
@@ -3463,30 +3464,30 @@
         "trend": "flat"
       },
       {
-        "label": "Oracle Q2 FCF",
-        "value": "−$24.4bn",
+        "label": "TSMC Texas investment",
+        "value": "$22.6bn",
         "delta": null,
-        "trend": "down"
+        "trend": "up"
       },
       {
-        "label": "Broadcom Q4 FCF",
-        "value": "$13.3bn",
+        "label": "US 10-year yield",
+        "value": "4.90%",
         "delta": null,
         "trend": "up"
       }
     ],
     "source": {
       "title": "GVI Corporate Benchmark",
-      "url": "/gvi-corporate-benchmark-2026-12-16",
-      "date": "2026-12-16",
+      "url": "/gvi-corporate-benchmark-2026-12-17",
+      "date": "2026-12-17",
       "slot": "Morning Brief"
     },
     "notes": [
       {
         "title": "GVI Corporate Benchmark",
-        "url": "/gvi-corporate-benchmark-2026-12-16",
+        "url": "/gvi-corporate-benchmark-2026-12-17",
         "slot": "Morning Brief",
-        "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead; Volkswagen 61.3 is lowest, with a 30.69-point velocity divide"
+        "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead the benchmark; Volkswagen 61.3, Nissan 63.4 and Stellantis 65.2 trail."
       }
     ]
   },
@@ -3592,7 +3593,7 @@
     ]
   },
   "corporateBenchmark": {
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "title": "GVI Corporate Benchmark",
     "leaders": [
       {
@@ -3601,7 +3602,7 @@
         "score": 99.8,
         "delta": 0,
         "trend": "up",
-        "note": "November revenue +63.5% YoY"
+        "note": "Today's principal accelerator; $22.6bn Texas investment"
       },
       {
         "rank": 2,
@@ -3624,7 +3625,7 @@
         "name": "Amazon",
         "score": 98.9,
         "delta": 0,
-        "trend": "flat",
+        "trend": "up",
         "note": null
       },
       {
@@ -3641,7 +3642,7 @@
         "score": 97.8,
         "delta": 0,
         "trend": "up",
-        "note": "Qualitative accelerator; Q4 FCF +$13.3bn, 38% of revenue"
+        "note": null
       },
       {
         "rank": 7,
@@ -3649,7 +3650,7 @@
         "score": 97.7,
         "delta": 0,
         "trend": "up",
-        "note": "Reference architecture for 100 MW AI data centers with NVIDIA and STULZ"
+        "note": null
       },
       {
         "rank": 8,
@@ -3672,8 +3673,8 @@
         "name": "NVIDIA",
         "score": 97.3,
         "delta": 0,
-        "trend": "down",
-        "note": "Principal financial warning; collection period up from 51 to 64 days"
+        "trend": "flat",
+        "note": null
       }
     ],
     "laggards": [
@@ -3682,8 +3683,8 @@
         "name": "Volkswagen",
         "score": 61.3,
         "delta": 0,
-        "trend": "down",
-        "note": "2026 outlook of ~1% operating return on sales; bargaining resumes Jan 7, 2027"
+        "trend": "flat",
+        "note": null
       },
       {
         "rank": 2,
@@ -3699,7 +3700,7 @@
         "score": 65.2,
         "delta": 0,
         "trend": "down",
-        "note": "Temporary production suspensions planned at nine North American plants in Q1 2027"
+        "note": "Shares fell 9% to €2.58 amid reported supplier payment delays"
       },
       {
         "rank": 4,
@@ -3761,8 +3762,8 @@
     "pillars": [],
     "source": {
       "title": "GVI Corporate Benchmark",
-      "url": "/gvi-corporate-benchmark-2026-12-16",
-      "date": "2026-12-16",
+      "url": "/gvi-corporate-benchmark-2026-12-17",
+      "date": "2026-12-17",
       "slot": "Morning Brief"
     }
   },
