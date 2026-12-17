@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/when-intelligence-becomes-a-monetary-risk",
+    title: "When Intelligence Becomes a Monetary Risk",
+    excerpt: "The AI Supercycle enters the monetary transmission mechanism as the Fed, Bank of Canada and Taiwan confront its inflationary and financial consequences.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=800&q=80",
+    date: "December 17, 2026",
+    read: "4 min read",
+    time: "12:47",
+    kind: "day"
+  },
+  {
     url: "/the-economics-of-an-undivided-frontier",
     title: "The Economics of an Undivided Frontier",
     excerpt: "America leads accelerated computing by roughly 10.7x, yet China is mobilizing the capital and industry to challenge its dependence.",
