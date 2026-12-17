@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/in-focus-european-financial-consolidation",
+    title: "**In Focus European Financial Consolidation**",
+    excerpt: "Continental scale, fiscal sovereignty and the emerging hierarchy of European banking.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80",
+    date: "December 17, 2026",
+    read: "3 min read",
+    time: "13:00",
+    kind: "day"
+  },
+  {
     url: "/when-intelligence-becomes-a-monetary-risk",
     title: "When Intelligence Becomes a Monetary Risk",
     excerpt: "The AI Supercycle enters the monetary transmission mechanism as the Fed, Bank of Canada and Taiwan confront its inflationary and financial consequences.",
