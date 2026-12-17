@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-preview",
+    title: "EUROPE NEXT: Preview",
+    excerpt: "Markets have erased 91% of Stellantis' equity value — and may be pricing the obsolescence of Europe's industrial model.",
+    tag: "Morning Brief · Industrial Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=800&q=80",
+    date: "December 17, 2026",
+    read: "3 min read",
+    time: "08:09",
+    kind: "day"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-17",
     title: "GVI Corporate Benchmark",
     excerpt: "TSMC, Micron, Apple and STMicroelectronics are redrawing the map of corporate power as semiconductor sovereignty, connectivity and capital productivity become the new sources of alpha.",
