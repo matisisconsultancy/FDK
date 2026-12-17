@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-geopolitics-of-capital-formation",
+    title: "The Geopolitics of Capital Formation",
+    excerpt: "Micron and TSMC commit $47.6B to US capacity as the ECB tightens and Treasury yields near 5%.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1486718448742-163732cd1544?auto=format&fit=crop&w=800&q=80",
+    date: "December 17, 2026",
+    read: "5 min read",
+    time: "21:02",
+    kind: "night"
+  },
+  {
     url: "/the-battle-for-europes-intelligence-dividend",
     title: "The Battle for Europe’s Intelligence Dividend",
     excerpt: "France builds, Germany governs, Sweden questions and debt markets demand discipline — four developments reveal Europe's real AI test.",
