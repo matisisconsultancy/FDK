@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-17",
+    title: "Europe Next",
+    excerpt: "Sovereign differentiation, monetary credibility and the competition for productive capital define Europe heading into 2027.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+    date: "December 17, 2026",
+    read: "9 min read",
+    time: "16:09",
+    kind: "day"
+  },
+  {
     url: "/in-focus-european-financial-consolidation",
     title: "**In Focus European Financial Consolidation**",
     excerpt: "Continental scale, fiscal sovereignty and the emerging hierarchy of European banking.",
