@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-economics-of-strategic-scarcity",
+    title: "The Economics of Strategic Scarcity",
+    excerpt: "The technological opportunity is expanding precisely as the financial conditions needed to exploit it turn restrictive.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=800&q=80",
+    date: "December 17, 2026",
+    read: "5 min read",
+    time: "06:15",
+    kind: "night"
+  },
+  {
     url: "/europe-next-2026-12-16",
     title: "Europe Next",
     excerpt: "Diverging sovereign valuations, rising social obligations and the next frontier of European capital formation.",
