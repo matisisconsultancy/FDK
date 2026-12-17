@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-price-of-redundancy",
+    title: "The Price of Redundancy",
+    excerpt: "Industrial commitments are accelerating just as central banks make capital more expensive — the collision will redefine corporate returns.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1496564203457-11bb12075d90?auto=format&fit=crop&w=800&q=80",
+    date: "December 17, 2026",
+    read: "5 min read",
+    time: "08:37",
+    kind: "day"
+  },
+  {
     url: "/europe-next-preview",
     title: "EUROPE NEXT: Preview",
     excerpt: "Markets have erased 91% of Stellantis' equity value — and may be pricing the obsolescence of Europe's industrial model.",
