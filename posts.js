@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-battle-for-europes-intelligence-dividend",
+    title: "The Battle for Europe’s Intelligence Dividend",
+    excerpt: "France builds, Germany governs, Sweden questions and debt markets demand discipline — four developments reveal Europe's real AI test.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+    date: "December 17, 2026",
+    read: "4 min read",
+    time: "19:53",
+    kind: "night"
+  },
+  {
     url: "/europe-next-2026-12-17",
     title: "Europe Next",
     excerpt: "Sovereign differentiation, monetary credibility and the competition for productive capital define Europe heading into 2027.",
