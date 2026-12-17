@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/france-germany-and-the-united-kingdom-face-deteriorating-near-term-enterprise-momentum",
+    title: "France, Germany and the United Kingdom Face Deteriorating Near-term Enterprise Momentum.",
+    excerpt: "Markets begin to separate demand-backed industrial capacity from financing-sustained AI infrastructure.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=80",
+    date: "December 17, 2026",
+    read: "5 min read",
+    time: "06:20",
+    kind: "day"
+  },
+  {
     url: "/the-economics-of-strategic-scarcity",
     title: "The Economics of Strategic Scarcity",
     excerpt: "The technological opportunity is expanding precisely as the financial conditions needed to exploit it turn restrictive.",
