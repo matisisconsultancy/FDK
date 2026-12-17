@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-preview-2026-12-17",
+    title: "EUROPE NEXT: Preview",
+    excerpt: "Stellantis has lost 91% of its equity value in under three years — and markets may be repricing European industry itself.",
+    tag: "Morning Brief · Industrial Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=800&q=80",
+    date: "December 17, 2026",
+    read: "3 min read",
+    time: "08:42",
+    kind: "day"
+  },
+  {
     url: "/the-price-of-redundancy",
     title: "The Price of Redundancy",
     excerpt: "Industrial commitments are accelerating just as central banks make capital more expensive — the collision will redefine corporate returns.",
