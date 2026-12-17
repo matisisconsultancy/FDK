@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-economics-of-an-undivided-frontier",
+    title: "The Economics of an Undivided Frontier",
+    excerpt: "America leads accelerated computing by roughly 10.7x, yet China is mobilizing the capital and industry to challenge its dependence.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80",
+    date: "December 17, 2026",
+    read: "5 min read",
+    time: "12:33",
+    kind: "day"
+  },
+  {
     url: "/europe-next-preview-2026-12-17",
     title: "EUROPE NEXT: Preview",
     excerpt: "Stellantis has lost 91% of its equity value in under three years — and markets may be repricing European industry itself.",
