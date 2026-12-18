@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-2026-12-18",
+    title: "The Inflection Point: The Big Take",
+    excerpt: "The next great divide is between businesses that compound economic value and those whose valuations need extraordinary growth to continue indefinitely.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=800&q=80",
+    date: "December 18, 2026",
+    read: "5 min read",
+    time: "13:09",
+    kind: "day"
+  },
+  {
     url: "/the-monetary-price-of-the-future",
     title: "The Monetary Price of the Future",
     excerpt: "Central banks move in opposite directions as AI-related debt penetrates the global financial system.",
