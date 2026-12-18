@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/8-strong-enterprise-transformation",
+    title: "8 Strong Enterprise Transformation",
+    excerpt: "Micron's record margins, China's memory bottleneck and renewed central-bank tightening redraw the map of global earnings dispersion.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1487014679447-9f8336841d58?auto=format&fit=crop&w=800&q=80",
+    date: "December 18, 2026",
+    read: "5 min read",
+    time: "09:38",
+    kind: "day"
+  },
+  {
     url: "/the-geopolitics-of-capital-formation",
     title: "The Geopolitics of Capital Formation",
     excerpt: "Micron and TSMC commit $47.6B to US capacity as the ECB tightens and Treasury yields near 5%.",
