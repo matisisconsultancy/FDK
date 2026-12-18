@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/preview-2026-12-18",
+    title: "Preview",
+    excerpt: "Our 2027 market verdict — the defining capital rotation will occur within AI, not away from it.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80",
+    date: "December 18, 2026",
+    read: "4 min read",
+    time: "09:59",
+    kind: "day"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-18",
     title: "GVI Corporate Benchmark",
     excerpt: "Micron's results and Stellantis' decline mark two diverging corporate trajectories as the AI Supercycle rewards control of complementary bottlenecks.",
