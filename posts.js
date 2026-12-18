@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-geography-of-financial-power",
+    title: "The Geography of Financial Power",
+    excerpt: "Europe's banking consolidation enters a more selective valuation cycle as the ECB tightens and Rome raises the fiscal burden.",
+    tag: "Morning Brief · Banking",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=800&q=80",
+    date: "December 18, 2026",
+    read: "5 min read",
+    time: "10:06",
+    kind: "day"
+  },
+  {
     url: "/preview-2026-12-18",
     title: "Preview",
     excerpt: "Our 2027 market verdict — the defining capital rotation will occur within AI, not away from it.",
