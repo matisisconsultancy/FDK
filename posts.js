@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/potential-reduction-in-commercial-demand-risk",
+    title: "Potential Reduction in Commercial Demand Risk",
+    excerpt: "Europe's gigafactory race moves beyond announcements towards the assembly of bankable assets.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=80",
+    date: "December 18, 2026",
+    read: "4 min read",
+    time: "19:44",
+    kind: "night"
+  },
+  {
     url: "/europe-next-2026-12-18-2",
     title: "Europe Next",
     excerpt: "Monetary tightening, French stagnation and widening sovereign spreads test whether Europe can fund both its social model and the AI Supercycle.",
