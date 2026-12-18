@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-industrialization-of-the-ai-divide",
+    title: "The Industrialization of the AI Divide",
+    excerpt: "Three developments reframe the 2027 contest around industrial capacity, not algorithms.",
+    tag: "Midday Pulse · Semiconductors",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1460518451285-97b6aa326961?auto=format&fit=crop&w=800&q=80",
+    date: "December 18, 2026",
+    read: "4 min read",
+    time: "12:34",
+    kind: "day"
+  },
+  {
     url: "/the-geography-of-financial-power",
     title: "The Geography of Financial Power",
     excerpt: "Europe's banking consolidation enters a more selective valuation cycle as the ECB tightens and Rome raises the fiscal burden.",
