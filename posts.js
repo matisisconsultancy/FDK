@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-monetary-price-of-the-future",
+    title: "The Monetary Price of the Future",
+    excerpt: "Central banks move in opposite directions as AI-related debt penetrates the global financial system.",
+    tag: "Midday Pulse · Monetary",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1464938050520-ef2270bb8ce8?auto=format&fit=crop&w=800&q=80",
+    date: "December 18, 2026",
+    read: "5 min read",
+    time: "12:40",
+    kind: "day"
+  },
+  {
     url: "/the-industrialization-of-the-ai-divide",
     title: "The Industrialization of the AI Divide",
     excerpt: "Three developments reframe the 2027 contest around industrial capacity, not algorithms.",
