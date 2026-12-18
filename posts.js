@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-18",
+    title: "Europe Next",
+    excerpt: "Monetary tightening, sovereign stress and social strain test whether Europe can sustain its old model while financing the next.",
+    tag: "In Focus · Macro",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1470115636492-6d2b56f9146d?auto=format&fit=crop&w=800&q=80",
+    date: "December 18, 2026",
+    read: "8 min read",
+    time: "14:07",
+    kind: "day"
+  },
+  {
     url: "/the-inflection-point-the-big-take-2026-12-18",
     title: "The Inflection Point: The Big Take",
     excerpt: "The next great divide is between businesses that compound economic value and those whose valuations need extraordinary growth to continue indefinitely.",
