@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-18-2",
+    title: "Europe Next",
+    excerpt: "Monetary tightening, French stagnation and widening sovereign spreads test whether Europe can fund both its social model and the AI Supercycle.",
+    tag: "In Focus · Macro",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80",
+    date: "December 18, 2026",
+    read: "9 min read",
+    time: "14:13",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-18",
     title: "Europe Next",
     excerpt: "Monetary tightening, sovereign stress and social strain test whether Europe can sustain its old model while financing the next.",
