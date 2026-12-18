@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/microns-first-quarter-fiscal-2027-results-exceeded-expectations-yet-its-share-price-declined-sharply",
+    title: "Micron’s First-quarter Fiscal 2027 Results Exceeded Expectations, Yet Its Share Price Declined Sharply.",
+    excerpt: "Micron's record quarter, Japan's 31-year-high policy rate and surging European inflows signal a market pricing durability over scale.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1529429617124-95b109e86bb8?auto=format&fit=crop&w=800&q=80",
+    date: "December 18, 2026",
+    read: "5 min read",
+    time: "19:58",
+    kind: "night"
+  },
+  {
     url: "/potential-reduction-in-commercial-demand-risk",
     title: "Potential Reduction in Commercial Demand Risk",
     excerpt: "Europe's gigafactory race moves beyond announcements towards the assembly of bankable assets.",
