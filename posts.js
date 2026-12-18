@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-18",
+    title: "GVI Corporate Benchmark",
+    excerpt: "Micron's results and Stellantis' decline mark two diverging corporate trajectories as the AI Supercycle rewards control of complementary bottlenecks.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80",
+    date: "December 18, 2026",
+    read: "5 min read",
+    time: "09:51",
+    kind: "day"
+  },
+  {
     url: "/8-strong-enterprise-transformation",
     title: "8 Strong Enterprise Transformation",
     excerpt: "Micron's record margins, China's memory bottleneck and renewed central-bank tightening redraw the map of global earnings dispersion.",
