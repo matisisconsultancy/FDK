@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/merlin-properties-computing-infrastructure-commercialisation",
+    title: "Merlin Properties: Computing Infrastructure Commercialisation",
+    excerpt: "Three developments — EIB–TIM financing, Spain's Merlin talks and Sweden's Torsboda approval — strengthen the European AI infrastructure case.",
+    tag: "The Close · AI Infrastructure",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1515378960530-7c0da6231fb1?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "5 min read",
+    time: "18:35",
+    kind: "night"
+  },
+  {
     url: "/the-interest-rate-of-intelligence",
     title: "The Interest Rate of Intelligence",
     excerpt: "Williams, Moulin and Mann signal a shift: the world may have to finance AI's inflationary construction before its deflationary deployment pays off.",
