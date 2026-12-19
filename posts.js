@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-next-contest-for-global-capital",
+    title: "The Next Contest for Global Capital",
+    excerpt: "The intelligence economy is creating unprecedented opportunity while the capital and resources to exploit it become increasingly contested.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "5 min read",
+    time: "19:43",
+    kind: "night"
+  },
+  {
     url: "/merlin-properties-computing-infrastructure-commercialisation",
     title: "Merlin Properties: Computing Infrastructure Commercialisation",
     excerpt: "Three developments — EIB–TIM financing, Spain's Merlin talks and Sweden's Torsboda approval — strengthen the European AI infrastructure case.",
