@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-redistribution-of-european-capital",
+    title: "The Great Redistribution of European Capital",
+    excerpt: "Repricing the cost of equity and increasing the productivity of equity — two mechanisms, one portfolio framework for European financials.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1460574283810-2aab119d8511?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "6 min read",
+    time: "11:05",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take-2026-12-19",
     title: "Global Velocity Index: The Big Take",
     excerpt: "The Netherlands captures AI's industrial dividend as Germany absorbs its costs — and the GVI holds at a provisional 108.00.",
