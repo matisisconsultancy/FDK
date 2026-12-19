@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-19-2",
+    title: "Europe Next",
+    excerpt: "France secures its budget but not its balance sheet, as European equities rally while household confidence and energy reserves erode.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1434626881859-194d67b2b86f?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "8 min read",
+    time: "16:57",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-19",
     title: "Europe Next",
     excerpt: "Monetary tightening, French stagnation and widening sovereign spreads expose the financial limits of Europe's model heading into 2027.",
