@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-19",
+    title: "GVI Corporate Benchmark",
+    excerpt: "Productive intelligence, technological indispensability and financial sovereignty are defining the next generation of global corporate leaders.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1473091534298-04dcbce3278c?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "5 min read",
+    time: "08:09",
+    kind: "day"
+  },
+  {
     url: "/beyond-the-visible-horizon",
     title: "Beyond the Visible Horizon",
     excerpt: "The next decade will reward those who understand where technology changes the fundamental economics of an industry, not those who own the most technology.",
