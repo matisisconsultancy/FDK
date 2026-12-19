@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take-2026-12-19",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "The Netherlands captures AI's industrial dividend as Germany absorbs its costs — and the GVI holds at a provisional 108.00.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1486299267070-83823f5448dd?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "5 min read",
+    time: "08:46",
+    kind: "day"
+  },
+  {
     url: "/the-economics-of-control",
     title: "The Economics of Control",
     excerpt: "The next capital rotation may favor firms that convert acceleration into cash flow without losing control.",
