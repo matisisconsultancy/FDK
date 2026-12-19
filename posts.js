@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-equity-rally-has-a-credit-problem",
+    title: "The Equity Rally Has a Credit Problem",
+    excerpt: "Equity confidence is recovering while credit discipline intensifies across the AI build-out.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1423666639041-f56000c27a9a?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "5 min read",
+    time: "12:05",
+    kind: "day"
+  },
+  {
     url: "/the-two-economies-of-intelligence",
     title: "The Two Economies of Intelligence",
     excerpt: "America captures the rents of computing scarcity while China builds a commercial ecosystem around intelligence abundance.",
