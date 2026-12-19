@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-interest-rate-of-intelligence",
+    title: "The Interest Rate of Intelligence",
+    excerpt: "Williams, Moulin and Mann signal a shift: the world may have to finance AI's inflationary construction before its deflationary deployment pays off.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "4 min read",
+    time: "17:09",
+    kind: "day"
+  },
+  {
     url: "/gvi-global-cities-signature-survey-2026-12-19",
     title: "GVI Global Cities: Signature Survey",
     excerpt: "Singapore holds first as the competition shifts from attracting intelligence to financing its productive deployment.",
