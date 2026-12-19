@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-economics-of-control",
+    title: "The Economics of Control",
+    excerpt: "The next capital rotation may favor firms that convert acceleration into cash flow without losing control.",
+    tag: "Morning Brief · Strategic Intelligence",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "5 min read",
+    time: "08:15",
+    kind: "day"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-19",
     title: "GVI Corporate Benchmark",
     excerpt: "Productive intelligence, technological indispensability and financial sovereignty are defining the next generation of global corporate leaders.",
