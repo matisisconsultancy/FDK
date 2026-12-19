@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-two-economies-of-intelligence",
+    title: "The Two Economies of Intelligence",
+    excerpt: "America captures the rents of computing scarcity while China builds a commercial ecosystem around intelligence abundance.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "5 min read",
+    time: "11:53",
+    kind: "day"
+  },
+  {
     url: "/the-great-redistribution-of-european-capital",
     title: "The Great Redistribution of European Capital",
     excerpt: "Repricing the cost of equity and increasing the productivity of equity — two mechanisms, one portfolio framework for European financials.",
