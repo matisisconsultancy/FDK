@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/beyond-the-visible-horizon",
+    title: "Beyond the Visible Horizon",
+    excerpt: "The next decade will reward those who understand where technology changes the fundamental economics of an industry, not those who own the most technology.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1486946255434-2466348c2166?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "4 min read",
+    time: "08:03",
+    kind: "day"
+  },
+  {
     url: "/microns-first-quarter-fiscal-2027-results-exceeded-expectations-yet-its-share-price-declined-sharply",
     title: "Micron’s First-quarter Fiscal 2027 Results Exceeded Expectations, Yet Its Share Price Declined Sharply.",
     excerpt: "Micron's record quarter, Japan's 31-year-high policy rate and surging European inflows signal a market pricing durability over scale.",
