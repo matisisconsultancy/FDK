@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-19",
+    title: "Europe Next",
+    excerpt: "Monetary tightening, French stagnation and widening sovereign spreads expose the financial limits of Europe's model heading into 2027.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "10 min read",
+    time: "16:48",
+    kind: "day"
+  },
+  {
     url: "/the-equity-rally-has-a-credit-problem",
     title: "The Equity Rally Has a Credit Problem",
     excerpt: "Equity confidence is recovering while credit discipline intensifies across the AI build-out.",
