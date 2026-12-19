@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-global-cities-signature-survey-2026-12-19",
+    title: "GVI Global Cities: Signature Survey",
+    excerpt: "Singapore holds first as the competition shifts from attracting intelligence to financing its productive deployment.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1459257831348-f0cdd359235f?auto=format&fit=crop&w=800&q=80",
+    date: "December 19, 2026",
+    read: "5 min read",
+    time: "17:04",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-19-2",
     title: "Europe Next",
     excerpt: "France secures its budget but not its balance sheet, as European equities rally while household confidence and energy reserves erode.",

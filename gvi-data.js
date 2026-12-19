@@ -196,7 +196,8 @@ window.GVI_DATA = {
       "gvi-corporate-benchmark-2026-12-17",
       "gvi-corporate-benchmark-2026-12-18",
       "gvi-corporate-benchmark-2026-12-19",
-      "global-velocity-index-the-big-take-2026-12-19"
+      "global-velocity-index-the-big-take-2026-12-19",
+      "gvi-global-cities-signature-survey-2026-12-19"
     ]
   },
   "daily": {
@@ -3033,6 +3034,12 @@ window.GVI_DATA = {
         "url": "/global-velocity-index-the-big-take-2026-12-19",
         "slot": "Morning Brief",
         "headline": "The Netherlands captures AI's industrial dividend while Germany absorbs its costs, and the GVI holds at a provisional 108.00."
+      },
+      {
+        "title": "GVI Global Cities: Signature Survey",
+        "url": "/gvi-global-cities-signature-survey-2026-12-19",
+        "slot": "Midday Pulse",
+        "headline": "Singapore 93.01, Seoul 92.06 and New York 91.55 lead the weekly GVI Global Cities ranking; San Francisco records the largest drop (−0.15)."
       }
     ]
   },
