@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take-2026-12-20",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "Why semiconductor constraints, fragmentation and energy risk are reshaping global capital allocation for 2027.",
+    tag: "Morning Brief · Semiconductors",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=800&q=80",
+    date: "December 20, 2026",
+    read: "5 min read",
+    time: "08:10",
+    kind: "day"
+  },
+  {
     url: "/the-next-contest-for-global-capital",
     title: "The Next Contest for Global Capital",
     excerpt: "The intelligence economy is creating unprecedented opportunity while the capital and resources to exploit it become increasingly contested.",
