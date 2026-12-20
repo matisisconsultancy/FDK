@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-rising-cost-of-the-future",
+    title: "The Rising Cost of the Future",
+    excerpt: "The next investment cycle will be defined less by technological enthusiasm and more by the ability to generate superior returns on invested capital.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80",
+    date: "December 20, 2026",
+    read: "4 min read",
+    time: "19:47",
+    kind: "night"
+  },
+  {
     url: "/the-new-economics-of-computational-power",
     title: "The New Economics of Computational Power",
     excerpt: "Europe's next AI infrastructure champions may emerge from energy and telecoms, not technology.",
