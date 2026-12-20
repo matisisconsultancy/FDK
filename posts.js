@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-20",
+    title: "GVI Corporate Benchmark",
+    excerpt: "The provisional GVI benchmark holds a 30.69-point gap as human capital regeneration emerges as the fourth decisive variable.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1535320903710-d993d3d77d29?auto=format&fit=crop&w=800&q=80",
+    date: "December 20, 2026",
+    read: "5 min read",
+    time: "08:34",
+    kind: "day"
+  },
+  {
     url: "/the-economics-of-abundance-and-the-scarcity-of-demand",
     title: "The Economics of Abundance and the Scarcity of Demand",
     excerpt: "Markets enter a more discriminating phase of the AI supercycle, where capturing and distributing productivity gains decides the next winners.",

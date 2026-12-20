@@ -198,7 +198,8 @@ window.GVI_DATA = {
       "gvi-corporate-benchmark-2026-12-19",
       "global-velocity-index-the-big-take-2026-12-19",
       "gvi-global-cities-signature-survey-2026-12-19",
-      "global-velocity-index-the-big-take-2026-12-20"
+      "global-velocity-index-the-big-take-2026-12-20",
+      "gvi-corporate-benchmark-2026-12-20"
     ]
   },
   "daily": {
@@ -3029,6 +3030,12 @@ window.GVI_DATA = {
         "url": "/global-velocity-index-the-big-take-2026-12-20",
         "slot": "Morning Brief",
         "headline": "The provisional 108.00 benchmark holds while memory-supply limits, a Brent rebound to $90.01 and Korea's 54.8% semiconductor dependence reshape 2027 capital allocation."
+      },
+      {
+        "title": "GVI Corporate Benchmark",
+        "url": "/gvi-corporate-benchmark-2026-12-20",
+        "slot": "Morning Brief",
+        "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead the provisional benchmark; the 30.69-point gap is unchanged."
       }
     ]
   },
@@ -3134,7 +3141,7 @@ window.GVI_DATA = {
     ]
   },
   "corporateBenchmark": {
-    "asOf": "2026-12-19",
+    "asOf": "2026-12-20",
     "title": "GVI Corporate Benchmark",
     "leaders": [
       {
@@ -3241,7 +3248,7 @@ window.GVI_DATA = {
         "score": 65.2,
         "delta": 0,
         "trend": "flat",
-        "note": "Deteriorating"
+        "note": "Financially pressured"
       },
       {
         "rank": 4,
@@ -3300,37 +3307,11 @@ window.GVI_DATA = {
         "note": "Improving"
       }
     ],
-    "pillars": [
-      {
-        "pillar": "Advanced manufacturing, enterprise intelligence and intelligent electrification",
-        "leaders": [
-          "TSMC",
-          "Microsoft",
-          "Schneider Electric"
-        ]
-      },
-      {
-        "pillar": "Extended productive architecture",
-        "leaders": [
-          "Amazon",
-          "ASML",
-          "Broadcom",
-          "Siemens AG",
-          "Siemens Energy"
-        ]
-      },
-      {
-        "pillar": "Operational intelligence and accelerated computing",
-        "leaders": [
-          "Palantir",
-          "NVIDIA"
-        ]
-      }
-    ],
+    "pillars": [],
     "source": {
       "title": "GVI Corporate Benchmark",
-      "url": "/gvi-corporate-benchmark-2026-12-19",
-      "date": "2026-12-19",
+      "url": "/gvi-corporate-benchmark-2026-12-20",
+      "date": "2026-12-20",
       "slot": "Morning Brief"
     }
   },
