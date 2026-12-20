@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-initiative-seeks-to-extend-taiwans-existing-semiconductor-and-electronics-capabilities-into-robotics-and-physical-ai",
+    title: "The Initiative Seeks to Extend Taiwan’s Existing Semiconductor and Electronics Capabilities Into Robotics and Physical AI.",
+    excerpt: "The closing week of 2026 reveals three structural shifts in where economic power is heading into 2027.",
+    tag: "Morning Brief · Strategy",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80",
+    date: "December 20, 2026",
+    read: "5 min read",
+    time: "09:26",
+    kind: "day"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-20",
     title: "GVI Corporate Benchmark",
     excerpt: "The provisional GVI benchmark holds a 30.69-point gap as human capital regeneration emerges as the fourth decisive variable.",
