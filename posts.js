@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-future-has-a-different-balance-sheet",
+    title: "The Future Has a Different Balance Sheet",
+    excerpt: "The AI supercycle is splitting the world into an accelerating infrastructure economy and a pressured consumer economy — and three sources of alpha will decide 2027's returns.",
+    tag: "Morning Brief · Macro",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    date: "December 20, 2026",
+    read: "4 min read",
+    time: "08:18",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take-2026-12-20",
     title: "Global Velocity Index: The Big Take",
     excerpt: "Why semiconductor constraints, fragmentation and energy risk are reshaping global capital allocation for 2027.",
