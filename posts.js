@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-economics-of-abundance-and-the-scarcity-of-demand",
+    title: "The Economics of Abundance and the Scarcity of Demand",
+    excerpt: "Markets enter a more discriminating phase of the AI supercycle, where capturing and distributing productivity gains decides the next winners.",
+    tag: "Morning Brief · Macro",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=800&q=80",
+    date: "December 20, 2026",
+    read: "5 min read",
+    time: "08:26",
+    kind: "day"
+  },
+  {
     url: "/the-future-has-a-different-balance-sheet",
     title: "The Future Has a Different Balance Sheet",
     excerpt: "The AI supercycle is splitting the world into an accelerating infrastructure economy and a pressured consumer economy — and three sources of alpha will decide 2027's returns.",
