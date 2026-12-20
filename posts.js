@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-20",
+    title: "Europe Next",
+    excerpt: "The widening gap between accumulated obligations and prospective returns is reshaping sovereign valuations and the geography of capital formation.",
+    tag: "In Focus · Europe",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1516357231954-91487b459602?auto=format&fit=crop&w=800&q=80",
+    date: "December 20, 2026",
+    read: "6 min read",
+    time: "14:31",
+    kind: "day"
+  },
+  {
     url: "/when-intelligence-meets-solvency",
     title: "When Intelligence Meets Solvency",
     excerpt: "OpenAI's credit squeeze, Hyundai's $7.4B industrial AI bet and Europe's fiscal warning reveal the next architecture of global wealth creation.",
