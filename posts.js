@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-decentralization-of-intelligence",
+    title: "The Decentralization of Intelligence",
+    excerpt: "Three developments mark a consequential shift in the AI Supercycle toward decentralized industrial deployment.",
+    tag: "Morning Brief · AI",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?auto=format&fit=crop&w=800&q=80",
+    date: "December 20, 2026",
+    read: "5 min read",
+    time: "12:01",
+    kind: "day"
+  },
+  {
     url: "/the-cost-of-financial-power",
     title: "The Cost of Financial Power",
     excerpt: "Deferred deductibility, continental scale and capital productivity define Europe's next banking valuation cycle.",
