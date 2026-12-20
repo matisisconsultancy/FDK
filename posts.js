@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-economics-of-computational-power",
+    title: "The New Economics of Computational Power",
+    excerpt: "Europe's next AI infrastructure champions may emerge from energy and telecoms, not technology.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80",
+    date: "December 20, 2026",
+    read: "5 min read",
+    time: "18:42",
+    kind: "night"
+  },
+  {
     url: "/europe-next-2026-12-20",
     title: "Europe Next",
     excerpt: "The widening gap between accumulated obligations and prospective returns is reshaping sovereign valuations and the geography of capital formation.",
