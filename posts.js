@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-cost-of-financial-power",
+    title: "The Cost of Financial Power",
+    excerpt: "Deferred deductibility, continental scale and capital productivity define Europe's next banking valuation cycle.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&w=800&q=80",
+    date: "December 20, 2026",
+    read: "6 min read",
+    time: "09:47",
+    kind: "day"
+  },
+  {
     url: "/the-initiative-seeks-to-extend-taiwans-existing-semiconductor-and-electronics-capabilities-into-robotics-and-physical-ai",
     title: "The Initiative Seeks to Extend Taiwan’s Existing Semiconductor and Electronics Capabilities Into Robotics and Physical AI.",
     excerpt: "The closing week of 2026 reveals three structural shifts in where economic power is heading into 2027.",
