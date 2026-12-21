@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take-2026-12-21",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "Record chip exports, reopened strategic materials and tighter money reprice industrial leadership against equity valuations.",
+    tag: "Morning Brief · Industrial Power",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1550565118-3a14e8d0386f?auto=format&fit=crop&w=800&q=80",
+    date: "December 21, 2026",
+    read: "5 min read",
+    time: "05:01",
+    kind: "day"
+  },
+  {
     url: "/the-rising-cost-of-the-future",
     title: "The Rising Cost of the Future",
     excerpt: "The next investment cycle will be defined less by technological enthusiasm and more by the ability to generate superior returns on invested capital.",
