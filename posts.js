@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-end-of-monetary-convergence",
+    title: "The End of Monetary Convergence",
+    excerpt: "How the AI investment cycle, competing demands for capital and emerging financial vulnerabilities could reshape global rates and valuations in 2027.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1518544866330-4e716499f800?auto=format&fit=crop&w=800&q=80",
+    date: "December 21, 2026",
+    read: "5 min read",
+    time: "12:31",
+    kind: "day"
+  },
+  {
     url: "/european-financial-consolidation-monday",
     title: "EUROPEAN FINANCIAL CONSOLIDATION Monday",
     excerpt: "The competition for capital, continental scale and sustainable shareholder returns in 2027.",
