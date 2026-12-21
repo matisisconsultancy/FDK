@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-2026-12-21",
+    title: "The Inflection Point: The Big Take",
+    excerpt: "A record $22 trillion bond wave, semiconductor restrictions and sovereign borrowing reframe the Next Economy around the cost of capital.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=80",
+    date: "December 21, 2026",
+    read: "5 min read",
+    time: "15:12",
+    kind: "day"
+  },
+  {
     url: "/the-end-of-monetary-convergence",
     title: "The End of Monetary Convergence",
     excerpt: "How the AI investment cycle, competing demands for capital and emerging financial vulnerabilities could reshape global rates and valuations in 2027.",
