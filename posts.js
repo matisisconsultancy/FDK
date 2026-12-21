@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-world-is-running-a-capital-auction",
+    title: "The World Is Running a Capital Auction",
+    excerpt: "Governments, hyperscalers and industrial firms are converging on the same financial system — and access to capital is becoming competitive advantage.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=800&q=80",
+    date: "December 21, 2026",
+    read: "5 min read",
+    time: "08:13",
+    kind: "day"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-21",
     title: "GVI Corporate Benchmark",
     excerpt: "The next great capital rotation is within AI, not away from it — but regulatory resilience is becoming an integral component of corporate value.",
