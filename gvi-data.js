@@ -200,7 +200,8 @@ window.GVI_DATA = {
       "gvi-global-cities-signature-survey-2026-12-19",
       "global-velocity-index-the-big-take-2026-12-20",
       "gvi-corporate-benchmark-2026-12-20",
-      "global-velocity-index-the-big-take-2026-12-21"
+      "global-velocity-index-the-big-take-2026-12-21",
+      "gvi-corporate-benchmark-2026-12-21"
     ]
   },
   "daily": {
@@ -3042,6 +3043,12 @@ window.GVI_DATA = {
         "url": "/global-velocity-index-the-big-take-2026-12-21",
         "slot": "Morning Brief",
         "headline": "GVI holds at 108.00 provisional; US 94.0, China 91.2 and South Korea 88.8 lead the eleven-country ranked subset."
+      },
+      {
+        "title": "GVI Corporate Benchmark",
+        "url": "/gvi-corporate-benchmark-2026-12-21",
+        "slot": "Morning Brief",
+        "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead; scores held at the provisional baseline while NVIDIA and ASML face rising regulatory risk."
       }
     ]
   },
@@ -3147,7 +3154,7 @@ window.GVI_DATA = {
     ]
   },
   "corporateBenchmark": {
-    "asOf": "2026-12-20",
+    "asOf": "2026-12-21",
     "title": "GVI Corporate Benchmark",
     "leaders": [
       {
@@ -3172,7 +3179,7 @@ window.GVI_DATA = {
         "score": 99,
         "delta": 0,
         "trend": "flat",
-        "note": "Constructive"
+        "note": "Strengthening"
       },
       {
         "rank": 4,
@@ -3180,7 +3187,7 @@ window.GVI_DATA = {
         "score": 98.9,
         "delta": 0,
         "trend": "flat",
-        "note": "Strengthening"
+        "note": "Accelerating infrastructure diversification"
       },
       {
         "rank": 5,
@@ -3188,7 +3195,7 @@ window.GVI_DATA = {
         "score": 98.2,
         "delta": 0,
         "trend": "flat",
-        "note": "Constructive"
+        "note": "Elevated regulatory risk"
       },
       {
         "rank": 6,
@@ -3228,7 +3235,7 @@ window.GVI_DATA = {
         "score": 97.3,
         "delta": 0,
         "trend": "flat",
-        "note": "Strong, with elevated risk"
+        "note": "Technologically strong; regulatory risk rising"
       }
     ],
     "laggards": [
@@ -3238,7 +3245,7 @@ window.GVI_DATA = {
         "score": 61.3,
         "delta": 0,
         "trend": "flat",
-        "note": "Restructuring"
+        "note": "Restructuring; governance pressure"
       },
       {
         "rank": 2,
@@ -3258,7 +3265,7 @@ window.GVI_DATA = {
       },
       {
         "rank": 4,
-        "name": "Paramount Skydance",
+        "name": "Skydance",
         "score": 66.6,
         "delta": 0,
         "trend": "flat",
@@ -3286,7 +3293,7 @@ window.GVI_DATA = {
         "score": 69.8,
         "delta": 0,
         "trend": "flat",
-        "note": "Mixed-to-improving"
+        "note": "Operational recovery"
       },
       {
         "rank": 8,
@@ -3302,7 +3309,7 @@ window.GVI_DATA = {
         "score": 70.7,
         "delta": 0,
         "trend": "flat",
-        "note": "Stabilizing"
+        "note": "Strategic realignment"
       },
       {
         "rank": 10,
@@ -3310,14 +3317,38 @@ window.GVI_DATA = {
         "score": 72,
         "delta": 0,
         "trend": "flat",
-        "note": "Improving"
+        "note": "Improving capital productivity"
       }
     ],
-    "pillars": [],
+    "pillars": [
+      {
+        "pillar": "Regulatory sovereignty",
+        "leaders": [
+          "NVIDIA",
+          "ASML"
+        ]
+      },
+      {
+        "pillar": "Electrification",
+        "leaders": [
+          "Schneider Electric",
+          "Siemens AG",
+          "Siemens Energy"
+        ]
+      },
+      {
+        "pillar": "Recovery inside the laggards",
+        "leaders": [
+          "Cellnex",
+          "Nissan",
+          "Honda"
+        ]
+      }
+    ],
     "source": {
       "title": "GVI Corporate Benchmark",
-      "url": "/gvi-corporate-benchmark-2026-12-20",
-      "date": "2026-12-20",
+      "url": "/gvi-corporate-benchmark-2026-12-21",
+      "date": "2026-12-21",
       "slot": "Morning Brief"
     }
   },

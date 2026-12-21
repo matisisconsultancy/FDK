@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-21",
+    title: "GVI Corporate Benchmark",
+    excerpt: "The next great capital rotation is within AI, not away from it — but regulatory resilience is becoming an integral component of corporate value.",
+    tag: "Morning Brief · AI",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1524749292158-7540c2494485?auto=format&fit=crop&w=800&q=80",
+    date: "December 21, 2026",
+    read: "4 min read",
+    time: "07:47",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take-2026-12-21",
     title: "Global Velocity Index: The Big Take",
     excerpt: "Record chip exports, reopened strategic materials and tighter money reprice industrial leadership against equity valuations.",
