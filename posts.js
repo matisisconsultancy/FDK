@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-financial-consolidation-monday",
+    title: "EUROPEAN FINANCIAL CONSOLIDATION Monday",
+    excerpt: "The competition for capital, continental scale and sustainable shareholder returns in 2027.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80",
+    date: "December 21, 2026",
+    read: "4 min read",
+    time: "09:44",
+    kind: "day"
+  },
+  {
     url: "/the-great-transfer-of-risk",
     title: "The Great Transfer of Risk",
     excerpt: "Technological acceleration is redistributing financial and geopolitical risk throughout the global economy.",
