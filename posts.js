@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-battle-for-the-next-22-trillion",
+    title: "The Battle for the Next $22 Trillion",
+    excerpt: "Record sovereign and corporate borrowing, AI infrastructure and industrial rearmament are competing for the same pools of capital.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1536329583941-14287ec6fc4e?auto=format&fit=crop&w=800&q=80",
+    date: "December 21, 2026",
+    read: "5 min read",
+    time: "19:45",
+    kind: "night"
+  },
+  {
     url: "/the-inflection-point-the-big-take-2026-12-21",
     title: "The Inflection Point: The Big Take",
     excerpt: "A record $22 trillion bond wave, semiconductor restrictions and sovereign borrowing reframe the Next Economy around the cost of capital.",
