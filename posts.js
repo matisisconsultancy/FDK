@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-pre-market-edition-global-capital-allocation",
+    title: "European Pre-market Edition: Global Capital Allocation",
+    excerpt: "A record $22 trillion borrowing wave, tightening AI credit and semiconductor geopolitics are redefining the 2027 investment landscape.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    date: "December 21, 2026",
+    read: "5 min read",
+    time: "08:31",
+    kind: "day"
+  },
+  {
     url: "/the-world-is-running-a-capital-auction",
     title: "The World Is Running a Capital Auction",
     excerpt: "Governments, hyperscalers and industrial firms are converging on the same financial system — and access to capital is becoming competitive advantage.",
