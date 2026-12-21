@@ -1,6 +1,6 @@
 # Site health · fdkempowernet.com
 
-Checked 2026-12-15 01:51 UTC by .github/workflows/site-health.yml
+Checked 2026-12-21 15:29 UTC by .github/workflows/site-health.yml
 
 ## Certificate and domain
 
@@ -14,9 +14,9 @@ Checked 2026-12-15 01:51 UTC by .github/workflows/site-health.yml
 
 | Page | Performance | LCP | CLS | TBT |
 |---|---|---|---|---|
-| https://fdkempowernet.com/ | 78 | 4.2 s | 0 | 340 ms |
-| https://fdkempowernet.com/markets/ | 99 | 1.6 s | 0 | 40 ms |
-| https://fdkempowernet.com/the-inflection-point-the-big-take-2026-12-14/ | 79 | 5.1 s | 0 | 60 ms |
+| https://fdkempowernet.com/ | 74 | 1.8 s | 0 | 1,240 ms |
+| https://fdkempowernet.com/markets/ | 99 | 1.3 s | 0 | 110 ms |
+| https://fdkempowernet.com/the-inflection-point-the-big-take-2026-12-21/ | 82 | 4.3 s | 0.083 | 70 ms |
 
 ## Links
 
@@ -24,24 +24,24 @@ Checked 2026-12-15 01:51 UTC by .github/workflows/site-health.yml
 
 | Status         | Count |
 |----------------|-------|
-| 🔍 Total       | 38280 |
-| 🔗 Unique      | 1225  |
-| ✅ Successful  | 36045 |
+| 🔍 Total       | 41868 |
+| 🔗 Unique      | 1363  |
+| ✅ Successful  | 39426 |
 | ⏳ Timeouts    | 0     |
 | 🔀 Redirected  | 0     |
-| 👻 Excluded    | 2233  |
+| 👻 Excluded    | 2440  |
 | ❓ Unknown     | 0     |
 | 🚫 Errors      | 2     |
 | ⛔ Unsupported | 0     |
 
 ## Errors per input
 
-### Errors in the-age-of-intelligent-motion/index.html
+### Errors in the-age-of-pervasive-intelligence-2026-10-17/index.html
 
-* [503] <https://www.amazon.com/dp/B0HJH4FZ6N> (at 176:20) | Rejected status code: 503 Service Unavailable
+* [503] <https://fdkempowernet.com/the-age-of-pervasive-intelligence-2026-10-17/> (at 19:31) | Rejected status code: 503 Service Unavailable
 
-### Errors in the-rise-of-velocity/index.html
+### Errors in the-grid-draws-the-line/index.html
 
-* [503] <https://www.amazon.com/dp/B0G2HP5BCP> (at 186:20) | Rejected status code: 503 Service Unavailable
+* [503] <https://fdkempowernet.com/the-grid-draws-the-line/> (at 19:31) | Rejected status code: 503 Service Unavailable
 
-[Full Github Actions output](https://github.com/matisisconsultancy/FDK/actions/runs/49441548392?check_suite_focus=true)
+[Full Github Actions output](https://github.com/matisisconsultancy/FDK/actions/runs/50834081442?check_suite_focus=true)
