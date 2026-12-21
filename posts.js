@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-transfer-of-risk",
+    title: "The Great Transfer of Risk",
+    excerpt: "Technological acceleration is redistributing financial and geopolitical risk throughout the global economy.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80",
+    date: "December 21, 2026",
+    read: "9 min read",
+    time: "08:42",
+    kind: "day"
+  },
+  {
     url: "/european-pre-market-edition-global-capital-allocation",
     title: "European Pre-market Edition: Global Capital Allocation",
     excerpt: "A record $22 trillion borrowing wave, tightening AI credit and semiconductor geopolitics are redefining the 2027 investment landscape.",
