@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-2026-12-22",
+    title: "The Inflection Point: The Big Take",
+    excerpt: "Technological leadership, commercial leadership and economic sovereignty are becoming distinct propositions.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=80",
+    date: "December 22, 2026",
+    read: "5 min read",
+    time: "13:34",
+    kind: "day"
+  },
+  {
     url: "/the-new-architecture-of-monetary-risk",
     title: "The New Architecture of Monetary Risk",
     excerpt: "The ECB, the Fed and the RBA each moved this week toward a monetary regime built for the AI Supercycle.",
