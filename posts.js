@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-price-of-industrial-power",
+    title: "The New Price of Industrial Power",
+    excerpt: "Yields above 5%, unanimous US chip legislation and Amazon's nuclear agreements mark one transformation — power moving to those who control infrastructure.",
+    tag: "Morning Brief · Infrastructure",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=800&q=80",
+    date: "December 22, 2026",
+    read: "5 min read",
+    time: "08:10",
+    kind: "day"
+  },
+  {
     url: "/european-pre-market-edition-global-capital-allocation-2026-12-22",
     title: "European Pre-market Edition: Global Capital Allocation",
     excerpt: "Three overnight developments mark the convergence of technological sovereignty, financial selection and energy sovereignty.",
