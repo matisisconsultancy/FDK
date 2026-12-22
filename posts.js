@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-next-economy-intelligence-brief",
+    title: "THE NeXT ECONOMY INTELLIGENCE BRIEF",
+    excerpt: "How AI, capital concentration and industrial transformation are rewriting the rules of long-term value creation.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1431576901776-e539bd916ba2?auto=format&fit=crop&w=800&q=80",
+    date: "December 22, 2026",
+    read: "4 min read",
+    time: "08:18",
+    kind: "day"
+  },
+  {
     url: "/the-new-price-of-industrial-power",
     title: "The New Price of Industrial Power",
     excerpt: "Yields above 5%, unanimous US chip legislation and Amazon's nuclear agreements mark one transformation — power moving to those who control infrastructure.",
