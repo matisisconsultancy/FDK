@@ -4,7 +4,7 @@
     "tagline": "The Velocity Edge · by FDK",
     "scale": "0–100",
     "source": "FDK Velocity Intelligence Platform",
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "notesIngested": [
       "the-ai-trade-is-repricing-the-worlds-cost-of-capital",
       "the-ai-supercycle-meets-the-full-equation",
@@ -197,7 +197,8 @@
       "global-velocity-index-the-big-take-2026-12-20",
       "gvi-corporate-benchmark-2026-12-20",
       "global-velocity-index-the-big-take-2026-12-21",
-      "gvi-corporate-benchmark-2026-12-21"
+      "gvi-corporate-benchmark-2026-12-21",
+      "gvi-corporate-benchmark-2026-12-22"
     ]
   },
   "daily": {
@@ -2989,62 +2990,56 @@
     }
   },
   "today": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "edition": "Morning Brief",
-    "thesis": "Global Velocity Index: The Big Take",
-    "subtitle": "Record semiconductor exports, the selective reopening of strategic supply chains and monetary tightening are reshaping the relationship between industrial leadership, earnings visibility and global equity valuations.",
-    "standfirst": "Intelligence expands the frontier. Industrial power determines who controls it. Capital productivity determines who captures the wealth.",
+    "thesis": "GVI Corporate Benchmark",
+    "subtitle": "Energy sovereignty, regulatory fragmentation and capital productivity are redefining the global hierarchy of corporate power — rewarding the corporations that secure acceleration, not only those that invent it.",
+    "standfirst": "The next hierarchy belongs to those who own the conditions for acceleration.",
     "velocityReading": null,
     "strip": [
       {
-        "label": "S. Korea chip exports, Dec 1–20 YoY",
-        "value": "+237.3%",
+        "label": "Leaders avg GVI",
+        "value": "98.32",
         "delta": null,
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "label": "S. Korea total exports",
-        "value": "$78.86B",
+        "label": "Laggards avg GVI",
+        "value": "67.63",
         "delta": null,
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "label": "US 10-year yield",
-        "value": "~4.99%",
+        "label": "Leader–laggard gap",
+        "value": "30.69",
         "delta": null,
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "label": "Implied Jan Fed hike probability",
-        "value": "83.8%",
+        "label": "Brent",
+        "value": "$90.71",
         "delta": null,
-        "trend": "up"
+        "trend": "flat"
       },
       {
-        "label": "GVI (provisional benchmark)",
-        "value": "108.00",
+        "label": "Jan Fed hike odds",
+        "value": "~85%",
         "delta": null,
         "trend": "flat"
       }
     ],
     "source": {
-      "title": "Global Velocity Index: The Big Take",
-      "url": "/global-velocity-index-the-big-take-2026-12-21",
-      "date": "2026-12-21",
+      "title": "GVI Corporate Benchmark",
+      "url": "/gvi-corporate-benchmark-2026-12-22",
+      "date": "2026-12-22",
       "slot": "Morning Brief"
     },
     "notes": [
       {
-        "title": "Global Velocity Index: The Big Take",
-        "url": "/global-velocity-index-the-big-take-2026-12-21",
-        "slot": "Morning Brief",
-        "headline": "GVI holds at 108.00 provisional; US 94.0, China 91.2 and South Korea 88.8 lead the eleven-country ranked subset."
-      },
-      {
         "title": "GVI Corporate Benchmark",
-        "url": "/gvi-corporate-benchmark-2026-12-21",
+        "url": "/gvi-corporate-benchmark-2026-12-22",
         "slot": "Morning Brief",
-        "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead; scores held at the provisional baseline while NVIDIA and ASML face rising regulatory risk."
+        "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead; Amazon's 960 MW nuclear move is the day's key acceleration signal."
       }
     ]
   },
@@ -3175,7 +3170,7 @@
         "score": 99,
         "delta": 0,
         "trend": "flat",
-        "note": "Strengthening"
+        "note": "Accelerating"
       },
       {
         "rank": 4,
@@ -3183,7 +3178,7 @@
         "score": 98.9,
         "delta": 0,
         "trend": "flat",
-        "note": "Accelerating infrastructure diversification"
+        "note": "Accelerating"
       },
       {
         "rank": 5,
@@ -3191,7 +3186,7 @@
         "score": 98.2,
         "delta": 0,
         "trend": "flat",
-        "note": "Elevated regulatory risk"
+        "note": "Regulatory exposure rising"
       },
       {
         "rank": 6,
@@ -3231,7 +3226,7 @@
         "score": 97.3,
         "delta": 0,
         "trend": "flat",
-        "note": "Technologically strong; regulatory risk rising"
+        "note": "Elevated regulatory risk"
       }
     ],
     "laggards": [
@@ -3241,7 +3236,7 @@
         "score": 61.3,
         "delta": 0,
         "trend": "flat",
-        "note": "Restructuring; governance pressure"
+        "note": "Restructuring"
       },
       {
         "rank": 2,
@@ -3318,33 +3313,40 @@
     ],
     "pillars": [
       {
-        "pillar": "Regulatory sovereignty",
+        "pillar": "Technological sovereignty",
         "leaders": [
+          "TSMC",
           "NVIDIA",
-          "ASML"
+          "ASML",
+          "Broadcom"
         ]
       },
       {
-        "pillar": "Electrification",
+        "pillar": "Energy sovereignty",
         "leaders": [
-          "Schneider Electric",
-          "Siemens AG",
+          "Amazon",
           "Siemens Energy"
         ]
       },
       {
-        "pillar": "Recovery inside the laggards",
+        "pillar": "Industrial intelligence",
         "leaders": [
-          "Cellnex",
-          "Nissan",
-          "Honda"
+          "Schneider Electric",
+          "Siemens AG"
+        ]
+      },
+      {
+        "pillar": "Enterprise intelligence",
+        "leaders": [
+          "Microsoft",
+          "Palantir"
         ]
       }
     ],
     "source": {
       "title": "GVI Corporate Benchmark",
-      "url": "/gvi-corporate-benchmark-2026-12-21",
-      "date": "2026-12-21",
+      "url": "/gvi-corporate-benchmark-2026-12-22",
+      "date": "2026-12-22",
       "slot": "Morning Brief"
     }
   },

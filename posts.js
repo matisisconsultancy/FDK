@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-22",
+    title: "GVI Corporate Benchmark",
+    excerpt: "Two December 21 developments — a 331–0 US chip-control vote and Amazon's 960 MW nuclear move — crystallize the new rules of corporate competition.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1488972685288-c3fd157d7c7a?auto=format&fit=crop&w=800&q=80",
+    date: "December 22, 2026",
+    read: "5 min read",
+    time: "08:28",
+    kind: "day"
+  },
+  {
     url: "/the-next-economy-intelligence-brief",
     title: "THE NeXT ECONOMY INTELLIGENCE BRIEF",
     excerpt: "How AI, capital concentration and industrial transformation are rewriting the rules of long-term value creation.",
