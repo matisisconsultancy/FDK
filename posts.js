@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-pre-market-edition-global-capital-allocation-2026-12-22",
+    title: "European Pre-market Edition: Global Capital Allocation",
+    excerpt: "Three overnight developments mark the convergence of technological sovereignty, financial selection and energy sovereignty.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1473445730015-841f29a9490b?auto=format&fit=crop&w=800&q=80",
+    date: "December 22, 2026",
+    read: "5 min read",
+    time: "07:56",
+    kind: "day"
+  },
+  {
     url: "/the-battle-for-the-next-22-trillion",
     title: "The Battle for the Next $22 Trillion",
     excerpt: "Record sovereign and corporate borrowing, AI infrastructure and industrial rearmament are competing for the same pools of capital.",
