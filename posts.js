@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-22",
+    title: "Europe Next",
+    excerpt: "Sovereign spreads widen, gas prices fall and ASML's China exposure exposes Europe's place in the AI Supercycle.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=80",
+    date: "December 22, 2026",
+    read: "9 min read",
+    time: "14:16",
+    kind: "day"
+  },
+  {
     url: "/the-inflection-point-the-big-take-2026-12-22",
     title: "The Inflection Point: The Big Take",
     excerpt: "Technological leadership, commercial leadership and economic sovereignty are becoming distinct propositions.",
