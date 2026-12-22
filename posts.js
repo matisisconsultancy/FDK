@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-architecture-of-monetary-risk",
+    title: "The New Architecture of Monetary Risk",
+    excerpt: "The ECB, the Fed and the RBA each moved this week toward a monetary regime built for the AI Supercycle.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=800&q=80",
+    date: "December 22, 2026",
+    read: "5 min read",
+    time: "12:34",
+    kind: "day"
+  },
+  {
     url: "/the-great-repricing-of-intelligence-2026-12-22",
     title: "The Great Repricing of Intelligence",
     excerpt: "Four developments reinforce the governing thesis as the marginal price of intelligence falls faster than the cost of building its infrastructure.",
