@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-repricing-of-intelligence-2026-12-22",
+    title: "The Great Repricing of Intelligence",
+    excerpt: "Four developments reinforce the governing thesis as the marginal price of intelligence falls faster than the cost of building its infrastructure.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1493962853295-0fd70327578a?auto=format&fit=crop&w=800&q=80",
+    date: "December 22, 2026",
+    read: "5 min read",
+    time: "11:59",
+    kind: "day"
+  },
+  {
     url: "/the-end-of-national-banking",
     title: "The End of National Banking",
     excerpt: "Commerzbank's leadership transition reshapes UniCredit's German strategy and the balance of European financial power.",
