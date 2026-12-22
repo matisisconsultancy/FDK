@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/03-france-electricity-bottlenecks-challenge-the-nuclear-advantage",
+    title: "03: FRANCE: Electricity Bottlenecks Challenge the Nuclear Advantage",
+    excerpt: "Spain redesigns its investment model, private equity expands into Finland, and Brussels addresses the conditionality of gigafactory funding.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=800&q=80",
+    date: "December 22, 2026",
+    read: "5 min read",
+    time: "17:42",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-22",
     title: "Europe Next",
     excerpt: "Sovereign spreads widen, gas prices fall and ASML's China exposure exposes Europe's place in the AI Supercycle.",
