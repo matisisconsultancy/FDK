@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-end-of-national-banking",
+    title: "The End of National Banking",
+    excerpt: "Commerzbank's leadership transition reshapes UniCredit's German strategy and the balance of European financial power.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80",
+    date: "December 22, 2026",
+    read: "6 min read",
+    time: "10:08",
+    kind: "day"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-22",
     title: "GVI Corporate Benchmark",
     excerpt: "Two December 21 developments — a 331–0 US chip-control vote and Amazon's 960 MW nuclear move — crystallize the new rules of corporate competition.",
