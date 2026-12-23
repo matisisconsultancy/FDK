@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-geography-of-european-capital",
+    title: "The New Geography of European Capital",
+    excerpt: "Three fronts of European financial consolidation accelerate as Intesa's MPS tender doubles and the ECB hike takes effect.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+    date: "December 23, 2026",
+    read: "8 min read",
+    time: "11:35",
+    kind: "day"
+  },
+  {
     url: "/european-pre-market-edition-global-capital-allocation-2026-12-23",
     title: "European Pre-market Edition: Global Capital Allocation",
     excerpt: "How technological acceleration, rising financing costs and shifting liquidity are redefining valuations, risk premiums and the sources of alpha for 2027.",
