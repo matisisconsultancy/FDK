@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-economics-of-strategic-scarcity-2026-12-23",
+    title: "The Economics of Strategic Scarcity",
+    excerpt: "The AI Supercycle's hidden fault line is not abundant intelligence but concentrated control over the scarce resources that produce it.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80",
+    date: "December 23, 2026",
+    read: "5 min read",
+    time: "19:40",
+    kind: "night"
+  },
+  {
     url: "/the-first-stress-test-of-europes-ai-capital-ambitions",
     title: "The First Stress Test of Europe’s AI Capital Ambitions",
     excerpt: "Seven days before the EU gigafactory deadline, a new hierarchy is emerging between economies that can coordinate capital and those that cannot.",
