@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-next-frontier-of-economic-value",
+    title: "The Next Frontier of Economic Value",
+    excerpt: "AI abundance meets demand scarcity as export controls tighten, consumer confidence slips and Europe struggles to mobilise capital.",
+    tag: "Morning Brief · Macro",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80",
+    date: "December 23, 2026",
+    read: "4 min read",
+    time: "07:56",
+    kind: "day"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-23",
     title: "GVI Corporate Benchmark",
     excerpt: "The next capital rotation is within AI, not away from it — but supremacy without credibility no longer sustains leadership.",
