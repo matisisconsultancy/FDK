@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-architecture-of-scarcity",
+    title: "The Architecture of Scarcity",
+    excerpt: "Why electricity, credit and guaranteed demand now define the economics of AI.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=800&q=80",
+    date: "December 23, 2026",
+    read: "5 min read",
+    time: "08:02",
+    kind: "day"
+  },
+  {
     url: "/the-next-frontier-of-economic-value",
     title: "The Next Frontier of Economic Value",
     excerpt: "AI abundance meets demand scarcity as export controls tighten, consumer confidence slips and Europe struggles to mobilise capital.",
