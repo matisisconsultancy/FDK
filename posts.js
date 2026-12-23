@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-long-essay-series",
+    title: "The Long Essay Series",
+    excerpt: "Rising capital costs, AI credit risk and industrial concentration are resetting how returns are distributed across the Intelligence Economy.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1487014679447-9f8336841d58?auto=format&fit=crop&w=800&q=80",
+    date: "December 23, 2026",
+    read: "5 min read",
+    time: "13:26",
+    kind: "day"
+  },
+  {
     url: "/the-neutral-rate-is-no-longer-neutral",
     title: "The Neutral Rate Is No Longer Neutral",
     excerpt: "How AI, demographic contraction and competing demands for capital could redefine the equilibrium of global monetary policy.",
