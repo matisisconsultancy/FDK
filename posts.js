@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-23",
+    title: "GVI Corporate Benchmark",
+    excerpt: "The next capital rotation is within AI, not away from it — but supremacy without credibility no longer sustains leadership.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=800&q=80",
+    date: "December 23, 2026",
+    read: "5 min read",
+    time: "07:08",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take-2026-12-23",
     title: "Global Velocity Index: The Big Take",
     excerpt: "Trust becomes an economic variable in the AI Supercycle as NVIDIA is downgraded, Korea lifts its 2027 forecast and Smart Capital deteriorates.",
