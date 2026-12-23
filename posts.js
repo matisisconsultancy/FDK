@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-economics-of-computing-sovereignty",
+    title: "The New Economics of Computing Sovereignty",
+    excerpt: "Five developments show America moving to control the infrastructure of intelligence while China industrializes its domestic deployment.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+    date: "December 23, 2026",
+    read: "4 min read",
+    time: "12:18",
+    kind: "day"
+  },
+  {
     url: "/the-new-geography-of-european-capital",
     title: "The New Geography of European Capital",
     excerpt: "Three fronts of European financial consolidation accelerate as Intesa's MPS tender doubles and the ECB hike takes effect.",
