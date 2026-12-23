@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-first-stress-test-of-europes-ai-capital-ambitions",
+    title: "The First Stress Test of Europe’s AI Capital Ambitions",
+    excerpt: "Seven days before the EU gigafactory deadline, a new hierarchy is emerging between economies that can coordinate capital and those that cannot.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80",
+    date: "December 23, 2026",
+    read: "5 min read",
+    time: "17:38",
+    kind: "day"
+  },
+  {
     url: "/the-long-essay-series",
     title: "The Long Essay Series",
     excerpt: "Rising capital costs, AI credit risk and industrial concentration are resetting how returns are distributed across the Intelligence Economy.",
