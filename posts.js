@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/european-pre-market-edition-global-capital-allocation-2026-12-23",
+    title: "European Pre-market Edition: Global Capital Allocation",
+    excerpt: "How technological acceleration, rising financing costs and shifting liquidity are redefining valuations, risk premiums and the sources of alpha for 2027.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80",
+    date: "December 23, 2026",
+    read: "5 min read",
+    time: "08:08",
+    kind: "day"
+  },
+  {
     url: "/the-architecture-of-scarcity",
     title: "The Architecture of Scarcity",
     excerpt: "Why electricity, credit and guaranteed demand now define the economics of AI.",
