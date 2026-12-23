@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take-2026-12-23",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "Trust becomes an economic variable in the AI Supercycle as NVIDIA is downgraded, Korea lifts its 2027 forecast and Smart Capital deteriorates.",
+    tag: "Morning Brief · Macro",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1496564203457-11bb12075d90?auto=format&fit=crop&w=800&q=80",
+    date: "December 23, 2026",
+    read: "5 min read",
+    time: "07:02",
+    kind: "day"
+  },
+  {
     url: "/03-france-electricity-bottlenecks-challenge-the-nuclear-advantage",
     title: "03: FRANCE: Electricity Bottlenecks Challenge the Nuclear Advantage",
     excerpt: "Spain redesigns its investment model, private equity expands into Finland, and Brussels addresses the conditionality of gigafactory funding.",
