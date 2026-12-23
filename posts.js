@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-neutral-rate-is-no-longer-neutral",
+    title: "The Neutral Rate Is No Longer Neutral",
+    excerpt: "How AI, demographic contraction and competing demands for capital could redefine the equilibrium of global monetary policy.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1486718448742-163732cd1544?auto=format&fit=crop&w=800&q=80",
+    date: "December 23, 2026",
+    read: "4 min read",
+    time: "12:29",
+    kind: "day"
+  },
+  {
     url: "/the-new-economics-of-computing-sovereignty",
     title: "The New Economics of Computing Sovereignty",
     excerpt: "Five developments show America moving to control the infrastructure of intelligence while China industrializes its domestic deployment.",
