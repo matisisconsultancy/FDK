@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/previous-positive-economic-assessment-retained",
+    title: "Previous Positive Economic Assessment Retained",
+    excerpt: "South Korea's semiconductor windfall, resilient US technology investment and Europe's robotics strategy reveal how the AI Supercycle is reshaping capital formation.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=800&q=80",
+    date: "December 24, 2026",
+    read: "5 min read",
+    time: "07:28",
+    kind: "day"
+  },
+  {
     url: "/the-economics-of-strategic-scarcity-2026-12-23",
     title: "The Economics of Strategic Scarcity",
     excerpt: "The AI Supercycle's hidden fault line is not abundant intelligence but concentrated control over the scarce resources that produce it.",
