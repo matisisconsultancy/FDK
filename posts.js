@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-economics-of-managed-scarcity",
+    title: "The Economics of Managed Scarcity",
+    excerpt: "The next phase of the AI supercycle rewards ownership of scarce resources, not innovation alone.",
+    tag: "Morning Brief · Macro",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1460518451285-97b6aa326961?auto=format&fit=crop&w=800&q=80",
+    date: "December 24, 2026",
+    read: "5 min read",
+    time: "07:56",
+    kind: "day"
+  },
+  {
     url: "/previous-positive-economic-assessment-retained",
     title: "Previous Positive Economic Assessment Retained",
     excerpt: "South Korea's semiconductor windfall, resilient US technology investment and Europe's robotics strategy reveal how the AI Supercycle is reshaping capital formation.",
