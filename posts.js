@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-monetary-repricing-of-intelligence",
+    title: "The Monetary Repricing of Intelligence",
+    excerpt: "Central banks in Tokyo, Frankfurt and Washington signal that AI financing and productivity are now shaping the global cost of capital.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1529429617124-95b109e86bb8?auto=format&fit=crop&w=800&q=80",
+    date: "December 24, 2026",
+    read: "5 min read",
+    time: "13:25",
+    kind: "day"
+  },
+  {
     url: "/the-price-of-buying-consensus",
     title: "The Price of Buying Consensus",
     excerpt: "Three European economies, three fiscal trajectories — and a widening gap in long-term wealth creation.",
