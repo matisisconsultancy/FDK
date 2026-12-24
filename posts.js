@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-24",
+    title: "Europe Next",
+    excerpt: "France's electoral clock accelerates, the ECB warns on opaque AI financing, and Europe searches for a new investment doctrine.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1473091534298-04dcbce3278c?auto=format&fit=crop&w=800&q=80",
+    date: "December 24, 2026",
+    read: "9 min read",
+    time: "14:19",
+    kind: "day"
+  },
+  {
     url: "/the-inflection-point-the-big-take-2026-12-24",
     title: "The Inflection Point: The Big Take",
     excerpt: "A geopolitical reprieve meets the structural cost of financing the next industrial revolution.",
