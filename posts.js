@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-rally-and-the-reckoning",
+    title: "The Rally and the Reckoning",
+    excerpt: "Equities rallied on a trade truce, while the Bank of Japan and the ECB turned attention to the hidden financial architecture of AI.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1486299267070-83823f5448dd?auto=format&fit=crop&w=800&q=80",
+    date: "December 24, 2026",
+    read: "5 min read",
+    time: "19:40",
+    kind: "night"
+  },
+  {
     url: "/the-industrialisation-of-ai-capital",
     title: "The Industrialisation of AI Capital",
     excerpt: "France mobilises institutional capital, Finland secures power, and Italy reforms regulation six days before the EuroHPC gigafactory deadline.",
