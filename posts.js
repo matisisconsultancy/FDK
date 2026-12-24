@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-compounding-power-of-capital",
+    title: "The Compounding Power of Capital",
+    excerpt: "SK Hynix redeploys record surplus into AI as US financing conditions tighten — the recursive logic of capital concentration.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1464938050520-ef2270bb8ce8?auto=format&fit=crop&w=800&q=80",
+    date: "December 24, 2026",
+    read: "5 min read",
+    time: "08:08",
+    kind: "day"
+  },
+  {
     url: "/the-economics-of-managed-scarcity",
     title: "The Economics of Managed Scarcity",
     excerpt: "The next phase of the AI supercycle rewards ownership of scarce resources, not innovation alone.",
