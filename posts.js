@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-battle-for-the-european-capital-premium",
+    title: "The Battle for the European Capital Premium",
+    excerpt: "Intesa's MPS tender accelerates to 21.67% while Crédit Agricole defers an improved Banco BPM offer to January.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1470115636492-6d2b56f9146d?auto=format&fit=crop&w=800&q=80",
+    date: "December 24, 2026",
+    read: "8 min read",
+    time: "09:24",
+    kind: "day"
+  },
+  {
     url: "/global-financial-intelligence-christmas-eve-strategic-edition",
     title: "Global Financial Intelligence: Christmas Eve Strategic Edition",
     excerpt: "Beneath the Christmas rally, the real transition is the competition for capital, computing power and strategic resources that will shape 2027.",
