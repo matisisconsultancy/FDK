@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-financial-intelligence-christmas-eve-strategic-edition",
+    title: "Global Financial Intelligence: Christmas Eve Strategic Edition",
+    excerpt: "Beneath the Christmas rally, the real transition is the competition for capital, computing power and strategic resources that will shape 2027.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=800&q=80",
+    date: "December 24, 2026",
+    read: "4 min read",
+    time: "09:13",
+    kind: "day"
+  },
+  {
     url: "/the-compounding-power-of-capital",
     title: "The Compounding Power of Capital",
     excerpt: "SK Hynix redeploys record surplus into AI as US financing conditions tighten — the recursive logic of capital concentration.",
