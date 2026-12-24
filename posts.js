@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/expected-chinese-humanoid-shipments-in-2026",
+    title: "Expected Chinese Humanoid Shipments in 2026",
+    excerpt: "China opens another frontier model, Washington and Beijing extend their trade truce, and the economics of technological interdependence grow more complex.",
+    tag: "Morning Brief · AI",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80",
+    date: "December 24, 2026",
+    read: "4 min read",
+    time: "11:58",
+    kind: "day"
+  },
+  {
     url: "/the-battle-for-the-european-capital-premium",
     title: "The Battle for the European Capital Premium",
     excerpt: "Intesa's MPS tender accelerates to 21.67% while Crédit Agricole defers an improved Banco BPM offer to January.",
