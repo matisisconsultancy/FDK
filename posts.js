@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-2026-12-24",
+    title: "The Inflection Point: The Big Take",
+    excerpt: "A geopolitical reprieve meets the structural cost of financing the next industrial revolution.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1486946255434-2466348c2166?auto=format&fit=crop&w=800&q=80",
+    date: "December 24, 2026",
+    read: "5 min read",
+    time: "13:39",
+    kind: "day"
+  },
+  {
     url: "/the-monetary-repricing-of-intelligence",
     title: "The Monetary Repricing of Intelligence",
     excerpt: "Central banks in Tokyo, Frankfurt and Washington signal that AI financing and productivity are now shaping the global cost of capital.",
