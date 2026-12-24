@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-industrialisation-of-ai-capital",
+    title: "The Industrialisation of AI Capital",
+    excerpt: "France mobilises institutional capital, Finland secures power, and Italy reforms regulation six days before the EuroHPC gigafactory deadline.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?auto=format&fit=crop&w=800&q=80",
+    date: "December 24, 2026",
+    read: "5 min read",
+    time: "17:50",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-24",
     title: "Europe Next",
     excerpt: "France's electoral clock accelerates, the ECB warns on opaque AI financing, and Europe searches for a new investment doctrine.",
