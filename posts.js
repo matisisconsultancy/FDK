@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-global-battle-for-capital",
+    title: "The Global Battle for Capital",
+    excerpt: "The AI Supercycle and sovereign debt are now competing for the same global savings — and the cost of capital is the battleground.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80",
+    date: "December 25, 2026",
+    read: "5 min read",
+    time: "12:26",
+    kind: "day"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-25",
     title: "GVI Corporate Benchmark",
     excerpt: "The AI Supercycle, recursive capital concentration and the emerging hierarchy of corporate returns in 2027.",
