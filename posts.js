@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-economic-value-of-financial-sovereignty",
+    title: "The Economic Value of Financial Sovereignty",
+    excerpt: "Siena's municipalities escalate the MPS fight as Europe's consolidation moves beyond shareholders to institutional legitimacy.",
+    tag: "In Focus · Banking",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80",
+    date: "December 25, 2026",
+    read: "7 min read",
+    time: "10:25",
+    kind: "day"
+  },
+  {
     url: "/the-battle-for-the-worlds-capital",
     title: "The Battle for the World’s Capital",
     excerpt: "The defining constraint of the AI Supercycle in 2027 may be neither computation nor innovation, but the availability and cost of capital.",
