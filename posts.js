@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-battle-for-the-worlds-capital",
+    title: "The Battle for the World’s Capital",
+    excerpt: "The defining constraint of the AI Supercycle in 2027 may be neither computation nor innovation, but the availability and cost of capital.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1423666639041-f56000c27a9a?auto=format&fit=crop&w=800&q=80",
+    date: "December 25, 2026",
+    read: "5 min read",
+    time: "09:54",
+    kind: "day"
+  },
+  {
     url: "/the-monetary-consequences-of-intelligence",
     title: "The Monetary Consequences of Intelligence",
     excerpt: "How the AI Supercycle is reshaping the cost of capital, monetary transmission and the competitive hierarchy of industrial economies.",
