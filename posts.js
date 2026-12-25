@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take-2026-12-25",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "The AI Supercycle is evolving into a competition between national architectures of capital formation.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1460574283810-2aab119d8511?auto=format&fit=crop&w=800&q=80",
+    date: "December 25, 2026",
+    read: "5 min read",
+    time: "08:24",
+    kind: "day"
+  },
+  {
     url: "/the-rally-and-the-reckoning",
     title: "The Rally and the Reckoning",
     excerpt: "Equities rallied on a trade truce, while the Bank of Japan and the ECB turned attention to the hidden financial architecture of AI.",
