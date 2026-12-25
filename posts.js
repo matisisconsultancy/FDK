@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-cost-of-intelligence-the-price-of-sovereignty",
+    title: "The Cost of Intelligence, the Price of Sovereignty",
+    excerpt: "Two competing forces — statutory containment in Washington and cheaper agentic intelligence from China — are reshaping the financial architecture of the AI Supercycle.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1434626881859-194d67b2b86f?auto=format&fit=crop&w=800&q=80",
+    date: "December 25, 2026",
+    read: "5 min read",
+    time: "12:02",
+    kind: "day"
+  },
+  {
     url: "/the-economic-value-of-financial-sovereignty",
     title: "The Economic Value of Financial Sovereignty",
     excerpt: "Siena's municipalities escalate the MPS fight as Europe's consolidation moves beyond shareholders to institutional legitimacy.",
