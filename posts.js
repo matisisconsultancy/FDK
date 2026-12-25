@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-future-of-capital-returns",
+    title: "The Future of Capital Returns",
+    excerpt: "Why AI, sovereign debt and the industrial productivity revolution will redefine the 2027 investment landscape.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    date: "December 25, 2026",
+    read: "5 min read",
+    time: "20:32",
+    kind: "night"
+  },
+  {
     url: "/the-battle-for-europes-computational-value-chain",
     title: "The Battle for Europe’s Computational Value Chain",
     excerpt: "Portugal explores a Mistral partnership as Europe's gigafactory contest shifts from building capacity to securing demand.",
