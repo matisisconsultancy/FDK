@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-battle-for-europes-computational-value-chain",
+    title: "The Battle for Europe’s Computational Value Chain",
+    excerpt: "Portugal explores a Mistral partnership as Europe's gigafactory contest shifts from building capacity to securing demand.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=800&q=80",
+    date: "December 25, 2026",
+    read: "2 min read",
+    time: "17:41",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-25",
     title: "Europe Next",
     excerpt: "France's growing dependence on international capital, the financial architecture of the AI supercycle and the battle for economic sovereignty.",
