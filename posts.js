@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-25",
+    title: "Europe Next",
+    excerpt: "France's growing dependence on international capital, the financial architecture of the AI supercycle and the battle for economic sovereignty.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
+    date: "December 25, 2026",
+    read: "9 min read",
+    time: "14:12",
+    kind: "day"
+  },
+  {
     url: "/christmas-day-special-edition-the-inflection-point",
     title: "Christmas Day Special Edition: The Inflection Point",
     excerpt: "Japan's record budget, the energy shock and the AI credit cycle expose one contest — the competition for global capital.",
