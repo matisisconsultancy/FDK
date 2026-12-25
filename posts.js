@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/christmas-day-special-edition-the-inflection-point",
+    title: "Christmas Day Special Edition: The Inflection Point",
+    excerpt: "Japan's record budget, the energy shock and the AI credit cycle expose one contest — the competition for global capital.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1515378960530-7c0da6231fb1?auto=format&fit=crop&w=800&q=80",
+    date: "December 25, 2026",
+    read: "5 min read",
+    time: "13:11",
+    kind: "day"
+  },
+  {
     url: "/the-global-battle-for-capital",
     title: "The Global Battle for Capital",
     excerpt: "The AI Supercycle and sovereign debt are now competing for the same global savings — and the cost of capital is the battleground.",
