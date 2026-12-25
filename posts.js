@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-monetary-consequences-of-intelligence",
+    title: "The Monetary Consequences of Intelligence",
+    excerpt: "How the AI Supercycle is reshaping the cost of capital, monetary transmission and the competitive hierarchy of industrial economies.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&q=80",
+    date: "December 25, 2026",
+    read: "5 min read",
+    time: "08:59",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take-2026-12-25",
     title: "Global Velocity Index: The Big Take",
     excerpt: "The AI Supercycle is evolving into a competition between national architectures of capital formation.",
