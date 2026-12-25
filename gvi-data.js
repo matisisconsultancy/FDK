@@ -205,7 +205,8 @@ window.GVI_DATA = {
       "gvi-corporate-benchmark-2026-12-22",
       "gvi-corporate-benchmark-2026-12-23",
       "global-velocity-index-the-big-take-2026-12-23",
-      "global-velocity-index-the-big-take-2026-12-25"
+      "global-velocity-index-the-big-take-2026-12-25",
+      "gvi-corporate-benchmark-2026-12-25"
     ]
   },
   "daily": {
@@ -3069,6 +3070,12 @@ window.GVI_DATA = {
         "url": "/global-velocity-index-the-big-take-2026-12-25",
         "slot": "Morning Brief",
         "headline": "US 94.0, China 91.2 and South Korea 88.8 lead the December country scores; the GVI headline holds at 108.00."
+      },
+      {
+        "title": "GVI Corporate Benchmark",
+        "url": "/gvi-corporate-benchmark-2026-12-25",
+        "slot": "Midday Pulse",
+        "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead; Volkswagen 61.3 trails, with no numerical revisions today."
       }
     ]
   },
@@ -3174,7 +3181,7 @@ window.GVI_DATA = {
     ]
   },
   "corporateBenchmark": {
-    "asOf": "2026-12-23",
+    "asOf": "2026-12-25",
     "title": "GVI Corporate Benchmark",
     "leaders": [
       {
@@ -3183,7 +3190,7 @@ window.GVI_DATA = {
         "score": 99.8,
         "delta": 0,
         "trend": "flat",
-        "note": "Strengthening"
+        "note": "Structural leadership reinforced"
       },
       {
         "rank": 2,
@@ -3191,7 +3198,7 @@ window.GVI_DATA = {
         "score": 99.4,
         "delta": 0,
         "trend": "flat",
-        "note": "Strengthening"
+        "note": "Strong; enterprise competition"
       },
       {
         "rank": 3,
@@ -3199,7 +3206,7 @@ window.GVI_DATA = {
         "score": 99,
         "delta": 0,
         "trend": "flat",
-        "note": "Accelerating"
+        "note": "Industrial acceleration"
       },
       {
         "rank": 4,
@@ -3215,7 +3222,7 @@ window.GVI_DATA = {
         "score": 98.2,
         "delta": 0,
         "trend": "flat",
-        "note": "Industrial expansion; regulatory exposure"
+        "note": "Strong; regulatory exposure"
       },
       {
         "rank": 6,
@@ -3223,7 +3230,7 @@ window.GVI_DATA = {
         "score": 97.8,
         "delta": 0,
         "trend": "flat",
-        "note": "Constructive"
+        "note": "Capital generation strengthening"
       },
       {
         "rank": 7,
@@ -3231,7 +3238,7 @@ window.GVI_DATA = {
         "score": 97.7,
         "delta": 0,
         "trend": "flat",
-        "note": "Strengthening"
+        "note": "Physical AI acceleration"
       },
       {
         "rank": 8,
@@ -3239,7 +3246,7 @@ window.GVI_DATA = {
         "score": 97.6,
         "delta": 0,
         "trend": "flat",
-        "note": "Strengthening"
+        "note": "Infrastructure leadership"
       },
       {
         "rank": 9,
@@ -3247,7 +3254,7 @@ window.GVI_DATA = {
         "score": 97.5,
         "delta": 0,
         "trend": "flat",
-        "note": "Constructive"
+        "note": "Competitive differentiation"
       },
       {
         "rank": 10,
@@ -3255,7 +3262,7 @@ window.GVI_DATA = {
         "score": 97.3,
         "delta": 0,
         "trend": "flat",
-        "note": "Deteriorating risk profile"
+        "note": "Technological strength; elevated risk"
       }
     ],
     "laggards": [
@@ -3265,7 +3272,7 @@ window.GVI_DATA = {
         "score": 61.3,
         "delta": 0,
         "trend": "flat",
-        "note": "Execution pressure increasing"
+        "note": "Restructuring"
       },
       {
         "rank": 2,
@@ -3273,7 +3280,7 @@ window.GVI_DATA = {
         "score": 63.4,
         "delta": 0,
         "trend": "flat",
-        "note": "Recovering"
+        "note": "Recovery; financial constraints"
       },
       {
         "rank": 3,
@@ -3281,7 +3288,7 @@ window.GVI_DATA = {
         "score": 65.2,
         "delta": 0,
         "trend": "flat",
-        "note": "Industrial pressure increasing"
+        "note": "Industrial pressure"
       },
       {
         "rank": 4,
@@ -3305,7 +3312,7 @@ window.GVI_DATA = {
         "score": 68.9,
         "delta": 0,
         "trend": "flat",
-        "note": "Improving; energy exposure"
+        "note": "Energy-sensitive recovery"
       },
       {
         "rank": 7,
@@ -3313,7 +3320,7 @@ window.GVI_DATA = {
         "score": 69.8,
         "delta": 0,
         "trend": "flat",
-        "note": "Operational recovery"
+        "note": "Strategic realignment"
       },
       {
         "rank": 8,
@@ -3337,15 +3344,25 @@ window.GVI_DATA = {
         "score": 72,
         "delta": 0,
         "trend": "flat",
-        "note": "Improving capital productivity"
+        "note": "Capital productivity recovery"
       }
     ],
-    "pillars": [],
+    "pillars": [
+      {
+        "pillar": "Europe's productive intelligence",
+        "leaders": [
+          "Schneider Electric",
+          "Siemens AG",
+          "ASML",
+          "Siemens Energy"
+        ]
+      }
+    ],
     "source": {
       "title": "GVI Corporate Benchmark",
-      "url": "/gvi-corporate-benchmark-2026-12-23",
-      "date": "2026-12-23",
-      "slot": "Morning Brief"
+      "url": "/gvi-corporate-benchmark-2026-12-25",
+      "date": "2026-12-25",
+      "slot": "Midday Pulse"
     }
   },
   "indices": {

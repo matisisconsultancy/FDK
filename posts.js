@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-25",
+    title: "GVI Corporate Benchmark",
+    excerpt: "The AI Supercycle, recursive capital concentration and the emerging hierarchy of corporate returns in 2027.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1459257831348-f0cdd359235f?auto=format&fit=crop&w=800&q=80",
+    date: "December 25, 2026",
+    read: "5 min read",
+    time: "12:15",
+    kind: "day"
+  },
+  {
     url: "/the-cost-of-intelligence-the-price-of-sovereignty",
     title: "The Cost of Intelligence, the Price of Sovereignty",
     excerpt: "Two competing forces — statutory containment in Washington and cheaper agentic intelligence from China — are reshaping the financial architecture of the AI Supercycle.",
