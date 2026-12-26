@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-repricing-of-the-ai-supercycle",
+    title: "The Great Repricing of the AI Supercycle",
+    excerpt: "The AI Supercycle enters a more discriminating phase of capital formation, where value migrates toward scarce, contractually protected industrial assets.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80",
+    date: "December 26, 2026",
+    read: "5 min read",
+    time: "08:54",
+    kind: "day"
+  },
+  {
     url: "/source-morgan-stanley-december-22-rounded-estimates-2027-capex-is-projected-to-exceed-1-6-trillion-morganstanley-com",
     title: "Source: Morgan Stanley, December 22. Rounded Estimates; 2027 Capex Is Projected to Exceed $1.6 Trillion. Morganstanley.com",
     excerpt: "From the Industrial Revolution to the AI Supercycle — where the economic value of intelligence may ultimately accumulate.",
