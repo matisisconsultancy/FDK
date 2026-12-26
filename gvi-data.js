@@ -207,7 +207,8 @@ window.GVI_DATA = {
       "global-velocity-index-the-big-take-2026-12-23",
       "global-velocity-index-the-big-take-2026-12-25",
       "gvi-corporate-benchmark-2026-12-25",
-      "global-velocity-index-the-big-take-2026-12-26"
+      "global-velocity-index-the-big-take-2026-12-26",
+      "gvi-corporate-benchmark-2026-12-26"
     ]
   },
   "daily": {
@@ -3082,6 +3083,12 @@ window.GVI_DATA = {
         "url": "/global-velocity-index-the-big-take-2026-12-26",
         "slot": "Morning Brief",
         "headline": "Headline index held at 108.00; US 94.0, China 91.2 and South Korea 88.8 lead the country rankings."
+      },
+      {
+        "title": "GVI Corporate Benchmark",
+        "url": "/gvi-corporate-benchmark-2026-12-26",
+        "slot": "Morning Brief",
+        "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead; Volkswagen 61.3 trails, with scores unchanged from December 25."
       }
     ]
   },
@@ -3187,7 +3194,7 @@ window.GVI_DATA = {
     ]
   },
   "corporateBenchmark": {
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-26",
     "title": "GVI Corporate Benchmark",
     "leaders": [
       {
@@ -3196,7 +3203,7 @@ window.GVI_DATA = {
         "score": 99.8,
         "delta": 0,
         "trend": "flat",
-        "note": "Structural leadership reinforced"
+        "note": null
       },
       {
         "rank": 2,
@@ -3204,7 +3211,7 @@ window.GVI_DATA = {
         "score": 99.4,
         "delta": 0,
         "trend": "flat",
-        "note": "Strong; enterprise competition"
+        "note": null
       },
       {
         "rank": 3,
@@ -3212,7 +3219,7 @@ window.GVI_DATA = {
         "score": 99,
         "delta": 0,
         "trend": "flat",
-        "note": "Industrial acceleration"
+        "note": "Extends into the physical systems needed to deploy intelligence reliably"
       },
       {
         "rank": 4,
@@ -3220,7 +3227,7 @@ window.GVI_DATA = {
         "score": 98.9,
         "delta": 0,
         "trend": "flat",
-        "note": "Expanding strategic optionality"
+        "note": "Nuclear agreements with Vistra and X-energy make energy sovereignty a differentiator"
       },
       {
         "rank": 5,
@@ -3228,7 +3235,7 @@ window.GVI_DATA = {
         "score": 98.2,
         "delta": 0,
         "trend": "flat",
-        "note": "Strong; regulatory exposure"
+        "note": null
       },
       {
         "rank": 6,
@@ -3236,7 +3243,7 @@ window.GVI_DATA = {
         "score": 97.8,
         "delta": 0,
         "trend": "flat",
-        "note": "Capital generation strengthening"
+        "note": "Internally generated capital: $13.3bn quarterly free cash flow, 38% of revenue"
       },
       {
         "rank": 7,
@@ -3244,7 +3251,7 @@ window.GVI_DATA = {
         "score": 97.7,
         "delta": 0,
         "trend": "flat",
-        "note": "Physical AI acceleration"
+        "note": "Extends into the physical systems needed to deploy intelligence reliably"
       },
       {
         "rank": 8,
@@ -3252,7 +3259,7 @@ window.GVI_DATA = {
         "score": 97.6,
         "delta": 0,
         "trend": "flat",
-        "note": "Infrastructure leadership"
+        "note": "Extends into the physical systems needed to deploy intelligence reliably"
       },
       {
         "rank": 9,
@@ -3260,7 +3267,7 @@ window.GVI_DATA = {
         "score": 97.5,
         "delta": 0,
         "trend": "flat",
-        "note": "Competitive differentiation"
+        "note": null
       },
       {
         "rank": 10,
@@ -3268,7 +3275,7 @@ window.GVI_DATA = {
         "score": 97.3,
         "delta": 0,
         "trend": "flat",
-        "note": "Technological strength; elevated risk"
+        "note": "Principal risk revision: semiconductor sales, customer financing and infrastructure are interdependent"
       }
     ],
     "laggards": [
@@ -3278,7 +3285,7 @@ window.GVI_DATA = {
         "score": 61.3,
         "delta": 0,
         "trend": "flat",
-        "note": "Restructuring"
+        "note": null
       },
       {
         "rank": 2,
@@ -3286,7 +3293,7 @@ window.GVI_DATA = {
         "score": 63.4,
         "delta": 0,
         "trend": "flat",
-        "note": "Recovery; financial constraints"
+        "note": "Priority reassessment candidate; operating improvement not yet in inherited score"
       },
       {
         "rank": 3,
@@ -3294,7 +3301,7 @@ window.GVI_DATA = {
         "score": 65.2,
         "delta": 0,
         "trend": "flat",
-        "note": "Industrial pressure"
+        "note": null
       },
       {
         "rank": 4,
@@ -3302,7 +3309,7 @@ window.GVI_DATA = {
         "score": 66.6,
         "delta": 0,
         "trend": "flat",
-        "note": "Integration-intensive"
+        "note": null
       },
       {
         "rank": 5,
@@ -3310,7 +3317,7 @@ window.GVI_DATA = {
         "score": 68.1,
         "delta": 0,
         "trend": "flat",
-        "note": "Improving"
+        "note": null
       },
       {
         "rank": 6,
@@ -3318,7 +3325,7 @@ window.GVI_DATA = {
         "score": 68.9,
         "delta": 0,
         "trend": "flat",
-        "note": "Energy-sensitive recovery"
+        "note": null
       },
       {
         "rank": 7,
@@ -3326,7 +3333,7 @@ window.GVI_DATA = {
         "score": 69.8,
         "delta": 0,
         "trend": "flat",
-        "note": "Strategic realignment"
+        "note": null
       },
       {
         "rank": 8,
@@ -3334,7 +3341,7 @@ window.GVI_DATA = {
         "score": 70.3,
         "delta": 0,
         "trend": "flat",
-        "note": "Selectively improving"
+        "note": null
       },
       {
         "rank": 9,
@@ -3342,7 +3349,7 @@ window.GVI_DATA = {
         "score": 70.7,
         "delta": 0,
         "trend": "flat",
-        "note": "Strategic realignment"
+        "note": null
       },
       {
         "rank": 10,
@@ -3350,25 +3357,52 @@ window.GVI_DATA = {
         "score": 72,
         "delta": 0,
         "trend": "flat",
-        "note": "Capital productivity recovery"
+        "note": "Priority reassessment candidate; operating improvement not yet in inherited score"
       }
     ],
     "pillars": [
       {
-        "pillar": "Europe's productive intelligence",
+        "pillar": "Strategic Energy Ownership",
         "leaders": [
+          "Amazon",
           "Schneider Electric",
           "Siemens AG",
-          "ASML",
           "Siemens Energy"
+        ]
+      },
+      {
+        "pillar": "Internally Generated Capital",
+        "leaders": [
+          "Broadcom",
+          "SK hynix"
+        ]
+      },
+      {
+        "pillar": "AI Supercycle's Financing Test",
+        "leaders": [
+          "SoftBank",
+          "NVIDIA"
+        ]
+      },
+      {
+        "pillar": "European Sovereign AI",
+        "leaders": [
+          "Cohere",
+          "Aleph Alpha"
+        ]
+      },
+      {
+        "pillar": "Architecture of Trust",
+        "leaders": [
+          "Cloudflare"
         ]
       }
     ],
     "source": {
       "title": "GVI Corporate Benchmark",
-      "url": "/gvi-corporate-benchmark-2026-12-25",
-      "date": "2026-12-25",
-      "slot": "Midday Pulse"
+      "url": "/gvi-corporate-benchmark-2026-12-26",
+      "date": "2026-12-26",
+      "slot": "Morning Brief"
     }
   },
   "indices": {

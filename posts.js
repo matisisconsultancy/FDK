@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-corporate-benchmark-2026-12-26",
+    title: "GVI Corporate Benchmark",
+    excerpt: "SoftBank's SB Energy delay exposes the AI Supercycle's financing test, as capital capacity — not demand — becomes the scarce resource.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&w=800&q=80",
+    date: "December 26, 2026",
+    read: "5 min read",
+    time: "09:02",
+    kind: "day"
+  },
+  {
     url: "/the-great-repricing-of-the-ai-supercycle",
     title: "The Great Repricing of the AI Supercycle",
     excerpt: "The AI Supercycle enters a more discriminating phase of capital formation, where value migrates toward scarce, contractually protected industrial assets.",
