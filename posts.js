@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-reallocation-of-european-capital",
+    title: "The Great Reallocation of European Capital",
+    excerpt: "December's relative performance and the economics of Intesa's conditional cash sharpen the 2027 question of scale versus domestic concentration.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?auto=format&fit=crop&w=800&q=80",
+    date: "December 26, 2026",
+    read: "9 min read",
+    time: "09:21",
+    kind: "day"
+  },
+  {
     url: "/gvi-corporate-benchmark-2026-12-26",
     title: "GVI Corporate Benchmark",
     excerpt: "SoftBank's SB Energy delay exposes the AI Supercycle's financing test, as capital capacity — not demand — becomes the scarce resource.",
