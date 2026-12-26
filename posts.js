@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/source-morgan-stanley-december-22-rounded-estimates-2027-capex-is-projected-to-exceed-1-6-trillion-morganstanley-com",
+    title: "Source: Morgan Stanley, December 22. Rounded Estimates; 2027 Capex Is Projected to Exceed $1.6 Trillion. Morganstanley.com",
+    excerpt: "From the Industrial Revolution to the AI Supercycle — where the economic value of intelligence may ultimately accumulate.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1535320903710-d993d3d77d29?auto=format&fit=crop&w=800&q=80",
+    date: "December 26, 2026",
+    read: "4 min read",
+    time: "08:39",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take-2026-12-26",
     title: "Global Velocity Index: The Big Take",
     excerpt: "A distributed competition for the economic returns of AI, with the global headline index held at 108.00.",
