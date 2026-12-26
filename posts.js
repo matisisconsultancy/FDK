@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/weekend-strategic-edition-the-inflection-point",
+    title: "Weekend Strategic Edition: The Inflection Point",
+    excerpt: "The next great capital rotation could be geographical before it becomes sectoral.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80",
+    date: "December 26, 2026",
+    read: "5 min read",
+    time: "13:19",
+    kind: "day"
+  },
+  {
     url: "/gvi-global-cities-signature-survey-2026-12-26",
     title: "GVI Global Cities: Signature Survey",
     excerpt: "The year-end GVI maps a new geography of economic power, led by Singapore and Seoul.",
