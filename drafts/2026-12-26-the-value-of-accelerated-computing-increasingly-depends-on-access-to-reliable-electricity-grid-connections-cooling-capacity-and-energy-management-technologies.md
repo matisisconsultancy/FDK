@@ -54,59 +54,7 @@ Financing these assets through structures that inadequately distinguish their te
 The next financial test of the AI Supercycle will increasingly concern collateral quality, contractual demand and the alignment between asset longevity and debt maturity.
 02 | NVIDIA — The emergence of the Compass Corporate
 NVIDIA remains one of the most consequential corporations for understanding the directionality of global capital.
-Its financial significance extends beyond its market capitalisation.Its technology roadmap influences the investment decisions of hyperscalers, electricity producers, semiconductor manufacturers, infrastructure funds and industrial companies.
-Financial indicator Latest available
-Share price $141.83
-Market capitalisation $3.41T
-Trailing annual revenue $361.81B
-Trailing net income $226.26B
-Trailing P/E 15.24x
-Forward P/E 9.83x
-52-week high $243.37
-Decline from 52-week high −41.7%
-24 December closing price and associated statistics. Forward earnings multiples are based on analyst estimates. Stock Quote & Chart +1Selected historical observations from NVIDIA’s investor-relations data. Stock Quote & Chart
-The concept of the Compass Corporate introduces a distinction between companies that participate in capital markets and companies whose strategic decisions help determine the direction of capital markets.
-NVIDIA’s platform evolution can influence capital-expenditure decisions across multiple industries before the resulting revenues become visible.
-Its economic influence is therefore substantially broader than its individual financial statements.
-For investors, the emerging analytical challenge is to understand not only the valuation of these dominant corporations, but their capacity to orient investment throughout the global economy.
-03 | The energy intensity of the token economy
-The IEA’s updated electricity projections imply approximately 465 TWh of additional annual data-centre consumption by 2030.
-Consider the financial sensitivity of that incremental demand to electricity prices.
-Annual cost of 465 TWh of electricity
-€50/MWh
-€23.3B
-€75/MWh
-€34.9B
-€100/MWh
-€46.5B
-€125/MWh
-€58.1B
-€150/MWh
-€69.8B
-FDK illustrative global electricity-cost sensitivity. Assumes uniform electricity prices in euros, rather than actual geographical procurement prices. Excludes network charges and other operating expenditure.
-Every €25/MWh increase in the average electricity price would add approximately €11.6 billion to the annual cost of supplying that incremental consumption.
-This introduces a new competitive variable into the economics of artificial intelligence: the cost of energy per economically useful token.
-Accelerated computing and vertical acceleration libraries can improve computational efficiency. Industrial AI can increase the economic value of each computation.
-The companies that combine these capabilities with competitive energy access could establish structurally superior investment economics.
-04 | FOLLOW THE MONEY — The latest institutional capital flows
-LSEG Lipper data reported by Reuters on 18 December, covering the week ending 16 December. No newer comparable release was located today. Categories overlap and are not additive. Reuters
-Europe’s relative attractiveness remains one of the more consequential signals entering 2027.
-The STOXX Europe 600 has advanced approximately 11.2% this year, while the S&P 500 has gained 8.6% through Christmas Eve, measured in their respective local currencies. Reuters +1
-This comparison does not account for dividends, exchange rates or differences in sector composition.
-Nevertheless, it challenges the assumption that superior access to frontier technology necessarily translates into superior equity-market performance.
-05 | EUROPE NEXT — The financial economics of strategic resilience
-Europe’s investment agenda is increasingly converging around three complementary industrial priorities: defence, infrastructure and artificial intelligence.
-EUROPE’S STRATEGIC CAPITAL FRONTIER
-€141B+
-SAFE defence loans taken up by 21 EU member states
-€18.3B
-SAFE financing already disbursed
-€30B+
-European AI gigafactory investment ambition
-€107M
-Alstom’s new Salvador Metro contract
-European Commission, Reuters and Alstom disclosures, 17–22 December. These figures represent financing uptake, disbursements, investment ambitions and a commercial contract respectively. Defence Industry and Space +2
-The strategic opportunity is to connect these investment priorities through a common technological architecture.THE VELOCITY EDGE — CLOSING OF THE DAY
+Its financial significance extends beyond its market capitalisation.THE VELOCITY EDGE — CLOSING OF THE DAY
 THE PHYSICAL LIMITS OF FINANCIAL POWER
 Why Energy Security, the Cost of Capital and the Industrial Deployment of Artificial Intelligence Will Define the Next Global Investment Regime
 SATURDAY, 26 DECEMBER 2026 | FDK
@@ -162,7 +110,59 @@ AI-focused data-centre electricity demand
 ~3x
 2025–2030 projected growth
 Source: IEA — Key Questions on Energy and AI⁠. IEA
-The financial implications are profound.Industrial AI can improve the resilience of electricity networks, increase manufacturing productivity, optimise transportation infrastructure and strengthen the operating efficiency of defence supply chains.
+The financial implications are profound.Its technology roadmap influences the investment decisions of hyperscalers, electricity producers, semiconductor manufacturers, infrastructure funds and industrial companies.
+Financial indicator Latest available
+Share price $141.83
+Market capitalisation $3.41T
+Trailing annual revenue $361.81B
+Trailing net income $226.26B
+Trailing P/E 15.24x
+Forward P/E 9.83x
+52-week high $243.37
+Decline from 52-week high −41.7%
+24 December closing price and associated statistics. Forward earnings multiples are based on analyst estimates. Stock Quote & Chart +1Selected historical observations from NVIDIA’s investor-relations data. Stock Quote & Chart
+The concept of the Compass Corporate introduces a distinction between companies that participate in capital markets and companies whose strategic decisions help determine the direction of capital markets.
+NVIDIA’s platform evolution can influence capital-expenditure decisions across multiple industries before the resulting revenues become visible.
+Its economic influence is therefore substantially broader than its individual financial statements.
+For investors, the emerging analytical challenge is to understand not only the valuation of these dominant corporations, but their capacity to orient investment throughout the global economy.
+03 | The energy intensity of the token economy
+The IEA’s updated electricity projections imply approximately 465 TWh of additional annual data-centre consumption by 2030.
+Consider the financial sensitivity of that incremental demand to electricity prices.
+Annual cost of 465 TWh of electricity
+€50/MWh
+€23.3B
+€75/MWh
+€34.9B
+€100/MWh
+€46.5B
+€125/MWh
+€58.1B
+€150/MWh
+€69.8B
+FDK illustrative global electricity-cost sensitivity. Assumes uniform electricity prices in euros, rather than actual geographical procurement prices. Excludes network charges and other operating expenditure.
+Every €25/MWh increase in the average electricity price would add approximately €11.6 billion to the annual cost of supplying that incremental consumption.
+This introduces a new competitive variable into the economics of artificial intelligence: the cost of energy per economically useful token.
+Accelerated computing and vertical acceleration libraries can improve computational efficiency. Industrial AI can increase the economic value of each computation.
+The companies that combine these capabilities with competitive energy access could establish structurally superior investment economics.
+04 | FOLLOW THE MONEY — The latest institutional capital flows
+LSEG Lipper data reported by Reuters on 18 December, covering the week ending 16 December. No newer comparable release was located today. Categories overlap and are not additive. Reuters
+Europe’s relative attractiveness remains one of the more consequential signals entering 2027.
+The STOXX Europe 600 has advanced approximately 11.2% this year, while the S&P 500 has gained 8.6% through Christmas Eve, measured in their respective local currencies. Reuters +1
+This comparison does not account for dividends, exchange rates or differences in sector composition.
+Nevertheless, it challenges the assumption that superior access to frontier technology necessarily translates into superior equity-market performance.
+05 | EUROPE NEXT — The financial economics of strategic resilience
+Europe’s investment agenda is increasingly converging around three complementary industrial priorities: defence, infrastructure and artificial intelligence.
+EUROPE’S STRATEGIC CAPITAL FRONTIER
+€141B+
+SAFE defence loans taken up by 21 EU member states
+€18.3B
+SAFE financing already disbursed
+€30B+
+European AI gigafactory investment ambition
+€107M
+Alstom’s new Salvador Metro contract
+European Commission, Reuters and Alstom disclosures, 17–22 December. These figures represent financing uptake, disbursements, investment ambitions and a commercial contract respectively. Defence Industry and Space +2
+The strategic opportunity is to connect these investment priorities through a common technological architecture.Industrial AI can improve the resilience of electricity networks, increase manufacturing productivity, optimise transportation infrastructure and strengthen the operating efficiency of defence supply chains.
 Europe’s industrial heritage could become a source of competitive advantage if it succeeds in combining existing physical assets with next-generation intelligence.
 Italy — A decisive week for the AI gigafactory race
 The financial viability of Italy’s proposed AI gigafactory remains under scrutiny.
