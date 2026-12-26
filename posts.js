@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-26",
+    title: "Europe Next",
+    excerpt: "France's refinancing challenge, Italy's AI Gigafactory dilemma and renewed Russian attacks converge on one variable — the velocity of European capital.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80",
+    date: "December 26, 2026",
+    read: "9 min read",
+    time: "14:16",
+    kind: "day"
+  },
+  {
     url: "/weekend-strategic-edition-the-inflection-point",
     title: "Weekend Strategic Edition: The Inflection Point",
     excerpt: "The next great capital rotation could be geographical before it becomes sectoral.",
