@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take-2026-12-26",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "A distributed competition for the economic returns of AI, with the global headline index held at 108.00.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=800&q=80",
+    date: "December 26, 2026",
+    read: "5 min read",
+    time: "07:40",
+    kind: "day"
+  },
+  {
     url: "/the-future-of-capital-returns",
     title: "The Future of Capital Returns",
     excerpt: "Why AI, sovereign debt and the industrial productivity revolution will redefine the 2027 investment landscape.",
