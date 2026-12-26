@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/source-semianalysis-customs-data-reported-by-toms-hardware-on-december-24-selected-equipment-categories",
+    title: "Source: SemiAnalysis Customs Data, Reported by Tom’s Hardware on December 24. Selected Equipment Categories.",
+    excerpt: "SoftBank pauses the SB Energy IPO, China launches a national research computing network, and ByteDance loses its AI chief — three signals of a more financially demanding phase.",
+    tag: "Morning Brief · AI",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=800&q=80",
+    date: "December 26, 2026",
+    read: "5 min read",
+    time: "11:57",
+    kind: "day"
+  },
+  {
     url: "/the-great-reallocation-of-european-capital",
     title: "The Great Reallocation of European Capital",
     excerpt: "December's relative performance and the economics of Intesa's conditional cash sharpen the 2027 question of scale versus domestic concentration.",
