@@ -208,7 +208,8 @@ window.GVI_DATA = {
       "global-velocity-index-the-big-take-2026-12-25",
       "gvi-corporate-benchmark-2026-12-25",
       "global-velocity-index-the-big-take-2026-12-26",
-      "gvi-corporate-benchmark-2026-12-26"
+      "gvi-corporate-benchmark-2026-12-26",
+      "gvi-global-cities-signature-survey-2026-12-26"
     ]
   },
   "daily": {
@@ -3089,6 +3090,12 @@ window.GVI_DATA = {
         "url": "/gvi-corporate-benchmark-2026-12-26",
         "slot": "Morning Brief",
         "headline": "TSMC 99.8, Microsoft 99.4 and Schneider Electric 99.0 lead; Volkswagen 61.3 trails, with scores unchanged from December 25."
+      },
+      {
+        "title": "GVI Global Cities: Signature Survey",
+        "url": "/gvi-global-cities-signature-survey-2026-12-26",
+        "slot": "Midday Pulse",
+        "headline": "Singapore (93.11), Seoul (92.15) and New York (91.55) lead the provisional 50-city GVI ranking, with Bengaluru the strongest weekly mover at +0.18."
       }
     ]
   },

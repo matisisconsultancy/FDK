@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-global-cities-signature-survey-2026-12-26",
+    title: "GVI Global Cities: Signature Survey",
+    excerpt: "The year-end GVI maps a new geography of economic power, led by Singapore and Seoul.",
+    tag: "Midday Pulse · Global Cities",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1516357231954-91487b459602?auto=format&fit=crop&w=800&q=80",
+    date: "December 26, 2026",
+    read: "5 min read",
+    time: "12:51",
+    kind: "day"
+  },
+  {
     url: "/source-semianalysis-customs-data-reported-by-toms-hardware-on-december-24-selected-equipment-categories",
     title: "Source: SemiAnalysis Customs Data, Reported by Tom’s Hardware on December 24. Selected Equipment Categories.",
     excerpt: "SoftBank pauses the SB Energy IPO, China launches a national research computing network, and ByteDance loses its AI chief — three signals of a more financially demanding phase.",
