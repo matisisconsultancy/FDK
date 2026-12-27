@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/verified-developments",
+    title: "Verified Developments",
+    excerpt: "The Great Split is now visible in realized industrial profits as capital gravitates toward the ecosystems that determine future growth.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1518544866330-4e716499f800?auto=format&fit=crop&w=800&q=80",
+    date: "December 27, 2026",
+    read: "5 min read",
+    time: "13:07",
+    kind: "day"
+  },
+  {
     url: "/the-price-of-technological-leadership",
     title: "The Price of Technological Leadership",
     excerpt: "Korea's 2027 policy shift, chipflation and the widening divergence between AI-producing and AI-importing economies.",
