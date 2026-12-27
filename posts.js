@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-first-verdict-on-european-ai-capital",
+    title: "The First Verdict on European AI Capital",
+    excerpt: "Spain reports its gigafactory bid is ready for submission as Europe's decisive 72 hours begin.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1536329583941-14287ec6fc4e?auto=format&fit=crop&w=800&q=80",
+    date: "December 27, 2026",
+    read: "2 min read",
+    time: "17:51",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-27",
     title: "Europe Next",
     excerpt: "Energy independence, a record French financing programme and the AI Gigafactory test collide into one question for 2027.",
