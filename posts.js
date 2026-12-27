@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-divergence-of-industrial-profits",
+    title: "The Great Divergence of Industrial Profits",
+    excerpt: "China's electronics profits more than double while traditional industries decline, reshaping where industrial earnings accumulate.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80",
+    date: "December 27, 2026",
+    read: "4 min read",
+    time: "12:33",
+    kind: "day"
+  },
+  {
     url: "/europes-unfinished-financial-union",
     title: "Europe’s Unfinished Financial Union",
     excerpt: "Why UniCredit–Commerzbank is a test of Europe's financial sovereignty in the Age of Industrial AI.",
