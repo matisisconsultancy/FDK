@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-two-economies-of-the-ai-age",
+    title: "The Two Economies of the AI Age",
+    excerpt: "China's electronics profits doubled while automotive fell nearly 30% — the empirical anatomy of the AI Supercycle's divergence.",
+    tag: "Morning Brief · Macro",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1550565118-3a14e8d0386f?auto=format&fit=crop&w=800&q=80",
+    date: "December 27, 2026",
+    read: "4 min read",
+    time: "07:55",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-26",
     title: "Europe Next",
     excerpt: "France's refinancing challenge, Italy's AI Gigafactory dilemma and renewed Russian attacks converge on one variable — the velocity of European capital.",
