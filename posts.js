@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-price-of-technological-leadership",
+    title: "The Price of Technological Leadership",
+    excerpt: "Korea's 2027 policy shift, chipflation and the widening divergence between AI-producing and AI-importing economies.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80",
+    date: "December 27, 2026",
+    read: "4 min read",
+    time: "12:41",
+    kind: "day"
+  },
+  {
     url: "/the-great-divergence-of-industrial-profits",
     title: "The Great Divergence of Industrial Profits",
     excerpt: "China's electronics profits more than double while traditional industries decline, reshaping where industrial earnings accumulate.",
