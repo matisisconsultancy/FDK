@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-cost-of-the-future-2026-12-27",
+    title: "The Cost of the Future",
+    excerpt: "As hyperscaler credit-default costs hit records, a fault line opens between equity acceleration and credit risk.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1473445730015-841f29a9490b?auto=format&fit=crop&w=800&q=80",
+    date: "December 27, 2026",
+    read: "5 min read",
+    time: "19:23",
+    kind: "night"
+  },
+  {
     url: "/the-first-verdict-on-european-ai-capital",
     title: "The First Verdict on European AI Capital",
     excerpt: "Spain reports its gigafactory bid is ready for submission as Europe's decisive 72 hours begin.",
