@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/london-remains-closed-on-december-28-bbn-times-2",
+    title: "London Remains Closed on December 28. BBN Times +2",
+    excerpt: "China's industrial split, SK Hynix's HBM4E and $1.6tn of AI capex reveal where incremental economic profit now accumulates.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1524749292158-7540c2494485?auto=format&fit=crop&w=800&q=80",
+    date: "December 27, 2026",
+    read: "4 min read",
+    time: "08:00",
+    kind: "day"
+  },
+  {
     url: "/the-two-economies-of-the-ai-age",
     title: "The Two Economies of the AI Age",
     excerpt: "China's electronics profits doubled while automotive fell nearly 30% — the empirical anatomy of the AI Supercycle's divergence.",
