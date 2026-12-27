@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europes-unfinished-financial-union",
+    title: "Europe’s Unfinished Financial Union",
+    excerpt: "Why UniCredit–Commerzbank is a test of Europe's financial sovereignty in the Age of Industrial AI.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    date: "December 27, 2026",
+    read: "9 min read",
+    time: "11:04",
+    kind: "day"
+  },
+  {
     url: "/the-new-geography-of-economic-rents",
     title: "The New Geography of Economic Rents",
     excerpt: "New Chinese profit data and SK Hynix's HBM4E milestone sharpen the evidence for concentrated industrial profitability.",
