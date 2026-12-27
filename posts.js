@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-27",
+    title: "Europe Next",
+    excerpt: "Energy independence, a record French financing programme and the AI Gigafactory test collide into one question for 2027.",
+    tag: "In Focus · Macro",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=80",
+    date: "December 27, 2026",
+    read: "8 min read",
+    time: "15:19",
+    kind: "day"
+  },
+  {
     url: "/verified-developments",
     title: "Verified Developments",
     excerpt: "The Great Split is now visible in realized industrial profits as capital gravitates toward the ecosystems that determine future growth.",
