@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/reuters-1",
+    title: "Reuters +1",
+    excerpt: "China's industrial profit split and SK Hynix's HBM4E launch expose an asymmetric AI transformation redrawing the boundaries of profitability.",
+    tag: "The Close · Industrial AI",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=800&q=80",
+    date: "December 27, 2026",
+    read: "5 min read",
+    time: "19:40",
+    kind: "night"
+  },
+  {
     url: "/the-cost-of-the-future-2026-12-27",
     title: "The Cost of the Future",
     excerpt: "As hyperscaler credit-default costs hit records, a fault line opens between equity acceleration and credit risk.",
