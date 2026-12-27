@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-geography-of-economic-rents",
+    title: "The New Geography of Economic Rents",
+    excerpt: "New Chinese profit data and SK Hynix's HBM4E milestone sharpen the evidence for concentrated industrial profitability.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=800&q=80",
+    date: "December 27, 2026",
+    read: "5 min read",
+    time: "08:31",
+    kind: "day"
+  },
+  {
     url: "/london-remains-closed-on-december-28-bbn-times-2",
     title: "London Remains Closed on December 28. BBN Times +2",
     excerpt: "China's industrial split, SK Hynix's HBM4E and $1.6tn of AI capex reveal where incremental economic profit now accumulates.",
