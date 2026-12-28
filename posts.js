@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-28",
+    title: "Europe Next",
+    excerpt: "France's sovereign risk premium, the repricing of strategic industrial assets and Europe's emerging investment hierarchy.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80",
+    date: "December 28, 2026",
+    read: "9 min read",
+    time: "14:54",
+    kind: "day"
+  },
+  {
     url: "/the-inflection-point-the-big-take-2026-12-28",
     title: "The Inflection Point: The Big Take",
     excerpt: "Equity markets price AI's possibilities; credit markets are pricing the probability some will never pay.",
