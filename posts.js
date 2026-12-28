@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-economics-of-technological-sovereignty",
+    title: "The Economics of Technological Sovereignty",
+    excerpt: "Two developments in 24 hours mark the transition from company rivalry to institutional and industrial competition in AI.",
+    tag: "Midday Pulse · AI",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=800&q=80",
+    date: "December 28, 2026",
+    read: "5 min read",
+    time: "12:11",
+    kind: "day"
+  },
+  {
     url: "/the-price-of-europes-financial-fragmentation",
     title: "The Price of Europe’s Financial Fragmentation",
     excerpt: "Three trading sessions, a budget vote and a tender count set the terms of Europe's banking repricing.",
