@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-development-exposes-the-limitations-of-the-recently-extended-us-china-trade-truce",
+    title: "The Development Exposes the Limitations of the Recently Extended US: China Trade Truce.",
+    excerpt: "The AI Supercycle enters the age of financial selection as credit fragility, chip restrictions and new industrial alliances reorder global capital.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1488972685288-c3fd157d7c7a?auto=format&fit=crop&w=800&q=80",
+    date: "December 28, 2026",
+    read: "5 min read",
+    time: "08:15",
+    kind: "day"
+  },
+  {
     url: "/netherlands",
     title: "🇳🇱 Netherlands",
     excerpt: "Technological acceleration now carries rising geopolitical, regulatory and financial costs that favour the largest Gravitational Anchors.",
