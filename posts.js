@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/netherlands",
+    title: "🇳🇱 Netherlands",
+    excerpt: "Technological acceleration now carries rising geopolitical, regulatory and financial costs that favour the largest Gravitational Anchors.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1431576901776-e539bd916ba2?auto=format&fit=crop&w=800&q=80",
+    date: "December 28, 2026",
+    read: "4 min read",
+    time: "07:49",
+    kind: "day"
+  },
+  {
     url: "/reuters-1",
     title: "Reuters +1",
     excerpt: "China's industrial profit split and SK Hynix's HBM4E launch expose an asymmetric AI transformation redrawing the boundaries of profitability.",
