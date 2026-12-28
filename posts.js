@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-inflection-point-the-big-take-2026-12-28",
+    title: "The Inflection Point: The Big Take",
+    excerpt: "Equity markets price AI's possibilities; credit markets are pricing the probability some will never pay.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=800&q=80",
+    date: "December 28, 2026",
+    read: "5 min read",
+    time: "13:11",
+    kind: "day"
+  },
+  {
     url: "/special-purpose-vehicles-fragmentation-of-financial-exposures",
     title: "Special-purpose Vehicles Fragmentation of Financial Exposures",
     excerpt: "The BOJ's summary of opinions signals a new monetary reaction function — where higher rates may contain inflation while reinforcing capital concentration.",
