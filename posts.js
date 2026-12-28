@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-economics-of-the-next-power-shift-2026-12-28",
+    title: "The Economics of the Next Power Shift",
+    excerpt: "Economic power is concentrating around corporations that control the conditions under which entire industries can grow.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80",
+    date: "December 28, 2026",
+    read: "4 min read",
+    time: "08:25",
+    kind: "day"
+  },
+  {
     url: "/the-development-exposes-the-limitations-of-the-recently-extended-us-china-trade-truce",
     title: "The Development Exposes the Limitations of the Recently Extended US: China Trade Truce.",
     excerpt: "The AI Supercycle enters the age of financial selection as credit fragility, chip restrictions and new industrial alliances reorder global capital.",
