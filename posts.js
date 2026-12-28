@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/special-purpose-vehicles-fragmentation-of-financial-exposures",
+    title: "Special-purpose Vehicles Fragmentation of Financial Exposures",
+    excerpt: "The BOJ's summary of opinions signals a new monetary reaction function — where higher rates may contain inflation while reinforcing capital concentration.",
+    tag: "Midday Pulse · Central Banks",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1496564203457-11bb12075d90?auto=format&fit=crop&w=800&q=80",
+    date: "December 28, 2026",
+    read: "5 min read",
+    time: "13:02",
+    kind: "day"
+  },
+  {
     url: "/the-economics-of-technological-sovereignty",
     title: "The Economics of Technological Sovereignty",
     excerpt: "Two developments in 24 hours mark the transition from company rivalry to institutional and industrial competition in AI.",
