@@ -1,6 +1,6 @@
 # Site health · fdkempowernet.com
 
-Checked 2026-12-21 15:29 UTC by .github/workflows/site-health.yml
+Checked 2026-12-28 16:44 UTC by .github/workflows/site-health.yml
 
 ## Certificate and domain
 
@@ -14,9 +14,9 @@ Checked 2026-12-21 15:29 UTC by .github/workflows/site-health.yml
 
 | Page | Performance | LCP | CLS | TBT |
 |---|---|---|---|---|
-| https://fdkempowernet.com/ | 74 | 1.8 s | 0 | 1,240 ms |
-| https://fdkempowernet.com/markets/ | 99 | 1.3 s | 0 | 110 ms |
-| https://fdkempowernet.com/the-inflection-point-the-big-take-2026-12-21/ | 82 | 4.3 s | 0.083 | 70 ms |
+| https://fdkempowernet.com/ | 81 | 2.9 s | 0 | 360 ms |
+| https://fdkempowernet.com/markets/ | 98 | 1.2 s | 0 | 140 ms |
+| https://fdkempowernet.com/europe-next-2026-12-28/ | 77 | 5.3 s | 0.01 | 140 ms |
 
 ## Links
 
@@ -24,24 +24,14 @@ Checked 2026-12-21 15:29 UTC by .github/workflows/site-health.yml
 
 | Status         | Count |
 |----------------|-------|
-| 🔍 Total       | 41868 |
-| 🔗 Unique      | 1363  |
-| ✅ Successful  | 39426 |
+| 🔍 Total       | 45820 |
+| 🔗 Unique      | 1515  |
+| ✅ Successful  | 43152 |
 | ⏳ Timeouts    | 0     |
 | 🔀 Redirected  | 0     |
-| 👻 Excluded    | 2440  |
+| 👻 Excluded    | 2668  |
 | ❓ Unknown     | 0     |
-| 🚫 Errors      | 2     |
+| 🚫 Errors      | 0     |
 | ⛔ Unsupported | 0     |
 
-## Errors per input
-
-### Errors in the-age-of-pervasive-intelligence-2026-10-17/index.html
-
-* [503] <https://fdkempowernet.com/the-age-of-pervasive-intelligence-2026-10-17/> (at 19:31) | Rejected status code: 503 Service Unavailable
-
-### Errors in the-grid-draws-the-line/index.html
-
-* [503] <https://fdkempowernet.com/the-grid-draws-the-line/> (at 19:31) | Rejected status code: 503 Service Unavailable
-
-[Full Github Actions output](https://github.com/matisisconsultancy/FDK/actions/runs/50834081442?check_suite_focus=true)
+[Full Github Actions output](https://github.com/matisisconsultancy/FDK/actions/runs/52339559422?check_suite_focus=true)
