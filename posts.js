@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-architecture-of-europes-ai-capita",
+    title: "The Architecture of Europe’s AI Capita",
+    excerpt: "Spain structures its gigafactory bid in three layers as EuroHPC Phase II funding turns conditional.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=800&q=80",
+    date: "December 28, 2026",
+    read: "4 min read",
+    time: "18:01",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-28",
     title: "Europe Next",
     excerpt: "France's sovereign risk premium, the repricing of strategic industrial assets and Europe's emerging investment hierarchy.",
