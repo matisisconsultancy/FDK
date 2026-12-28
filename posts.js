@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-price-of-acceleration",
+    title: "The Price of Acceleration",
+    excerpt: "AI advances while credit markets reprice its expansion — the gap between capital formation and commercial monetization becomes 2027's defining risk.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1493962853295-0fd70327578a?auto=format&fit=crop&w=800&q=80",
+    date: "December 28, 2026",
+    read: "5 min read",
+    time: "08:32",
+    kind: "day"
+  },
+  {
     url: "/the-economics-of-the-next-power-shift-2026-12-28",
     title: "The Economics of the Next Power Shift",
     excerpt: "Economic power is concentrating around corporations that control the conditions under which entire industries can grow.",
