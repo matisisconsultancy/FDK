@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/0-recursive-capital-formation",
+    title: "0 Recursive Capital Formation",
+    excerpt: "Three December 27 developments crystallize an emerging architecture of self-reinforcing corporate power.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=800&q=80",
+    date: "December 28, 2026",
+    read: "5 min read",
+    time: "08:38",
+    kind: "day"
+  },
+  {
     url: "/the-price-of-acceleration",
     title: "The Price of Acceleration",
     excerpt: "AI advances while credit markets reprice its expansion — the gap between capital formation and commercial monetization becomes 2027's defining risk.",
