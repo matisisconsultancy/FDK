@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-price-of-europes-financial-fragmentation",
+    title: "The Price of Europe’s Financial Fragmentation",
+    excerpt: "Three trading sessions, a budget vote and a tender count set the terms of Europe's banking repricing.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=80",
+    date: "December 28, 2026",
+    read: "9 min read",
+    time: "09:40",
+    kind: "day"
+  },
+  {
     url: "/this-is-precisely-where-central-bankers-must-extend-their-analytical-perimeter-beyond-traditional-bank-lending",
     title: "This Is Precisely Where Central Bankers Must Extend Their Analytical Perimeter Beyond Traditional Bank Lending.",
     excerpt: "Why 2027 will redefine the relationship between artificial intelligence, financial capital and national competitiveness.",
