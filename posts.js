@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/this-is-precisely-where-central-bankers-must-extend-their-analytical-perimeter-beyond-traditional-bank-lending",
+    title: "This Is Precisely Where Central Bankers Must Extend Their Analytical Perimeter Beyond Traditional Bank Lending.",
+    excerpt: "Why 2027 will redefine the relationship between artificial intelligence, financial capital and national competitiveness.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=80",
+    date: "December 28, 2026",
+    read: "5 min read",
+    time: "08:54",
+    kind: "day"
+  },
+  {
     url: "/0-recursive-capital-formation",
     title: "0 Recursive Capital Formation",
     excerpt: "Three December 27 developments crystallize an emerging architecture of self-reinforcing corporate power.",
