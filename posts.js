@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-cost-of-financial-power-2026-12-29",
+    title: "The Cost of Financial Power",
+    excerpt: "Governance friction in Frankfurt, a moderating MPS tender and Italy's budget vote reframe the economics of European banking control.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1487014679447-9f8336841d58?auto=format&fit=crop&w=800&q=80",
+    date: "December 29, 2026",
+    read: "9 min read",
+    time: "10:53",
+    kind: "day"
+  },
+  {
     url: "/they-are-becoming-more-selective-about-concentrated-sector-exposure-valuation-and-the-sustainability-of-anticipated-returns",
     title: "They Are Becoming More Selective About Concentrated Sector Exposure, Valuation and the Sustainability of Anticipated Returns.",
     excerpt: "FDK GVI Corporate Benchmark for December 29, 2026 — leaders, laggards and the four forces reshaping corporate power.",
