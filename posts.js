@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-velocity-index-the-big-take-2026-12-29",
+    title: "Global Velocity Index: The Big Take",
+    excerpt: "The defining financial question of 2027 is shifting from the availability of capital to the productivity of capital.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80",
+    date: "December 29, 2026",
+    read: "5 min read",
+    time: "07:27",
+    kind: "day"
+  },
+  {
     url: "/the-architecture-of-europes-ai-capita",
     title: "The Architecture of Europe’s AI Capita",
     excerpt: "Spain structures its gigafactory bid in three layers as EuroHPC Phase II funding turns conditional.",
