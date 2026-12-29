@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-rise-of-the-industrial-token-economy",
+    title: "The Rise of the Industrial Token Economy",
+    excerpt: "Shanghai's AI blueprint, Moore Threads' domestic token factory and CXMT's delisting signal an alternative architecture of AI competitiveness.",
+    tag: "Midday Pulse · AI Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80",
+    date: "December 29, 2026",
+    read: "5 min read",
+    time: "12:20",
+    kind: "day"
+  },
+  {
     url: "/the-cost-of-financial-power-2026-12-29",
     title: "The Cost of Financial Power",
     excerpt: "Governance friction in Frankfurt, a moderating MPS tender and Italy's budget vote reframe the economics of European banking control.",
