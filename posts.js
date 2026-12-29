@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-frontiers-of-capitalism",
+    title: "The New Frontiers of Capitalism",
+    excerpt: "Rome, Washington and Taipei reveal one structural transformation — the race to finance successive technological revolutions.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+    date: "December 29, 2026",
+    read: "5 min read",
+    time: "08:48",
+    kind: "day"
+  },
+  {
     url: "/the-new-economics-of-financial-independence",
     title: "The New Economics of Financial Independence",
     excerpt: "Italy stalls on its Gigafactory bid as China deepens integrated AI ecosystems — and the competitive question shifts from who builds intelligence to who can finance it.",
