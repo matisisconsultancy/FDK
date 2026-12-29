@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/anticipating-structural-inflection-points-identifying-hidden-patterns-rethinking-capital-allocation",
+    title: "Anticipating Structural Inflection Points. Identifying Hidden Patterns. Rethinking Capital Allocation.",
+    excerpt: "Europe's gigafactory race exposes a fundamental divide in national capital formation capabilities.",
+    tag: "Midday Pulse · AI",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1460518451285-97b6aa326961?auto=format&fit=crop&w=800&q=80",
+    date: "December 29, 2026",
+    read: "3 min read",
+    time: "17:40",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-29",
     title: "Europe Next",
     excerpt: "Italy's wavering Gigafactory bid, France's rising yields and Europe's energy gap converge on a single question of capital productivity.",
