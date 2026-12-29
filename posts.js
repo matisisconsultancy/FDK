@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/they-are-becoming-more-selective-about-concentrated-sector-exposure-valuation-and-the-sustainability-of-anticipated-returns",
+    title: "They Are Becoming More Selective About Concentrated Sector Exposure, Valuation and the Sustainability of Anticipated Returns.",
+    excerpt: "FDK GVI Corporate Benchmark for December 29, 2026 — leaders, laggards and the four forces reshaping corporate power.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1486718448742-163732cd1544?auto=format&fit=crop&w=800&q=80",
+    date: "December 29, 2026",
+    read: "4 min read",
+    time: "09:06",
+    kind: "day"
+  },
+  {
     url: "/the-new-frontiers-of-capitalism",
     title: "The New Frontiers of Capitalism",
     excerpt: "Rome, Washington and Taipei reveal one structural transformation — the race to finance successive technological revolutions.",
