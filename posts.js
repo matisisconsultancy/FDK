@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-economics-of-financial-independence",
+    title: "The New Economics of Financial Independence",
+    excerpt: "Italy stalls on its Gigafactory bid as China deepens integrated AI ecosystems — and the competitive question shifts from who builds intelligence to who can finance it.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80",
+    date: "December 29, 2026",
+    read: "5 min read",
+    time: "08:42",
+    kind: "day"
+  },
+  {
     url: "/global-velocity-index-the-big-take-2026-12-29",
     title: "Global Velocity Index: The Big Take",
     excerpt: "The defining financial question of 2027 is shifting from the availability of capital to the productivity of capital.",
