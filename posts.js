@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-systemic-cost-of-intelligence",
+    title: "The Systemic Cost of Intelligence",
+    excerpt: "The AI Supercycle is introducing a new financial stability premium into banking, monetary transmission and capital allocation.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80",
+    date: "December 29, 2026",
+    read: "4 min read",
+    time: "13:08",
+    kind: "day"
+  },
+  {
     url: "/the-rise-of-the-industrial-token-economy",
     title: "The Rise of the Industrial Token Economy",
     excerpt: "Shanghai's AI blueprint, Moore Threads' domestic token factory and CXMT's delisting signal an alternative architecture of AI competitiveness.",
