@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-29",
+    title: "Europe Next",
+    excerpt: "Italy's wavering Gigafactory bid, France's rising yields and Europe's energy gap converge on a single question of capital productivity.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=800&q=80",
+    date: "December 29, 2026",
+    read: "8 min read",
+    time: "14:34",
+    kind: "day"
+  },
+  {
     url: "/the-systemic-cost-of-intelligence",
     title: "The Systemic Cost of Intelligence",
     excerpt: "The AI Supercycle is introducing a new financial stability premium into banking, monetary transmission and capital allocation.",
