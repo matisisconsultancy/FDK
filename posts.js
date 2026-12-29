@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-repricing-of-economic-power-2026-12-29",
+    title: "The Repricing of Economic Power",
+    excerpt: "Rising yields, fragmenting AI leadership and a battle for infrastructure control signal a repricing of economic power.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1464938050520-ef2270bb8ce8?auto=format&fit=crop&w=800&q=80",
+    date: "December 29, 2026",
+    read: "4 min read",
+    time: "19:35",
+    kind: "night"
+  },
+  {
     url: "/anticipating-structural-inflection-points-identifying-hidden-patterns-rethinking-capital-allocation",
     title: "Anticipating Structural Inflection Points. Identifying Hidden Patterns. Rethinking Capital Allocation.",
     excerpt: "Europe's gigafactory race exposes a fundamental divide in national capital formation capabilities.",
