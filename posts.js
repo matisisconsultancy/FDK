@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/higher-resilience-costs-greater-scale-requirements-selective-capital-access-industrial-concentration",
+    title: "Higher Resilience Costs → Greater Scale Requirements → Selective Capital Access → Industrial Concentration.",
+    excerpt: "Technological resilience is becoming the new fault line of systemic financial risk.",
+    tag: "Midday Pulse · Central Banks & AI",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1486946255434-2466348c2166?auto=format&fit=crop&w=800&q=80",
+    date: "December 30, 2026",
+    read: "5 min read",
+    time: "14:49",
+    kind: "day"
+  },
+  {
     url: "/the-battle-for-the-computing-architecture",
     title: "The Battle for the Computing Architecture",
     excerpt: "Moore Threads' integrated computing architecture and China's robotics export controls mark a new phase of the AI Supercycle.",
