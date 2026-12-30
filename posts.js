@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-battle-for-the-computing-architecture",
+    title: "The Battle for the Computing Architecture",
+    excerpt: "Moore Threads' integrated computing architecture and China's robotics export controls mark a new phase of the AI Supercycle.",
+    tag: "Morning Brief · AI",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1529429617124-95b109e86bb8?auto=format&fit=crop&w=800&q=80",
+    date: "December 30, 2026",
+    read: "5 min read",
+    time: "11:49",
+    kind: "day"
+  },
+  {
     url: "/the-repricing-of-european-financial-power",
     title: "The Repricing of European Financial Power",
     excerpt: "European banking enters 2027 on a widening split between political influence, financial ownership and the capacity to generate superior returns on capital.",
