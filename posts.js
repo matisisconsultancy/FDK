@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/amazon",
+    title: "Amazon",
+    excerpt: "The next rotation of global capital separates the corporations building the intelligence economy from those able to extract sustainable profit from it.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80",
+    date: "December 30, 2026",
+    read: "5 min read",
+    time: "08:46",
+    kind: "day"
+  },
+  {
     url: "/the-new-centres-of-economic-gravity",
     title: "The New Centres of Economic Gravity",
     excerpt: "Historic concentration of US capital expenditure meets a widening gap in European industrial ambition.",
