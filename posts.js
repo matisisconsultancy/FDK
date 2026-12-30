@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-next-age-of-capitalism",
+    title: "The Next Age of Capitalism",
+    excerpt: "As markets question the durability of AI returns, a new economics of recursive capital concentration is taking shape.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=800&q=80",
+    date: "December 30, 2026",
+    read: "5 min read",
+    time: "08:26",
+    kind: "day"
+  },
+  {
     url: "/the-repricing-of-economic-power-2026-12-29",
     title: "The Repricing of Economic Power",
     excerpt: "Rising yields, fragmenting AI leadership and a battle for infrastructure control signal a repricing of economic power.",
