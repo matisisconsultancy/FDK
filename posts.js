@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-repricing-of-european-financial-power",
+    title: "The Repricing of European Financial Power",
+    excerpt: "European banking enters 2027 on a widening split between political influence, financial ownership and the capacity to generate superior returns on capital.",
+    tag: "In Focus · Banking",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=80",
+    date: "December 30, 2026",
+    read: "4 min read",
+    time: "09:45",
+    kind: "day"
+  },
+  {
     url: "/amazon",
     title: "Amazon",
     excerpt: "The next rotation of global capital separates the corporations building the intelligence economy from those able to extract sustainable profit from it.",
