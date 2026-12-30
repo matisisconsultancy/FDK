@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-30",
+    title: "Europe Next",
+    excerpt: "Rebuilding the foundations of European economic power in the age of accelerated computing.",
+    tag: "In Focus · Europe",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1473091534298-04dcbce3278c?auto=format&fit=crop&w=800&q=80",
+    date: "December 30, 2026",
+    read: "9 min read",
+    time: "16:49",
+    kind: "day"
+  },
+  {
     url: "/higher-resilience-costs-greater-scale-requirements-selective-capital-access-industrial-concentration",
     title: "Higher Resilience Costs → Greater Scale Requirements → Selective Capital Access → Industrial Concentration.",
     excerpt: "Technological resilience is becoming the new fault line of systemic financial risk.",
