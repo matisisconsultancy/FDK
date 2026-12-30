@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-centres-of-economic-gravity",
+    title: "The New Centres of Economic Gravity",
+    excerpt: "Historic concentration of US capital expenditure meets a widening gap in European industrial ambition.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1470115636492-6d2b56f9146d?auto=format&fit=crop&w=800&q=80",
+    date: "December 30, 2026",
+    read: "5 min read",
+    time: "08:34",
+    kind: "day"
+  },
+  {
     url: "/the-next-age-of-capitalism",
     title: "The Next Age of Capitalism",
     excerpt: "As markets question the durability of AI returns, a new economics of recursive capital concentration is taking shape.",
