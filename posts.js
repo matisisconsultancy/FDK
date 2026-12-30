@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/todays-american-petroleum-inventory-report-delivered-a-material-surprise",
+    title: "Today’s American Petroleum Inventory Report Delivered a Material Surprise.",
+    excerpt: "Markets are repricing technological leadership against the rising cost of financing it — the defining challenge of 2027.",
+    tag: "The Close · Capital",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1486299267070-83823f5448dd?auto=format&fit=crop&w=800&q=80",
+    date: "December 30, 2026",
+    read: "5 min read",
+    time: "22:33",
+    kind: "night"
+  },
+  {
     url: "/the-great-selection-of-european-ai-capital",
     title: "The Great Selection of European AI Capital",
     excerpt: "The EuroHPC large-scale gigafactory tender closes, exposing a widening divide between European capital, ambition and execution.",
