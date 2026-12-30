@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-great-selection-of-european-ai-capital",
+    title: "The Great Selection of European AI Capital",
+    excerpt: "The EuroHPC large-scale gigafactory tender closes, exposing a widening divide between European capital, ambition and execution.",
+    tag: "Midday Pulse · Industrial AI",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?auto=format&fit=crop&w=800&q=80",
+    date: "December 30, 2026",
+    read: "4 min read",
+    time: "17:38",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-30",
     title: "Europe Next",
     excerpt: "Rebuilding the foundations of European economic power in the age of accelerated computing.",
