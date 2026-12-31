@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-geography-of-economic-power-2026-12-31",
+    title: "The New Geography of Economic Power",
+    excerpt: "NRG anchors AI power, Xiaomi advances generalist robotics, and Reuters exposes China's semiconductor dependence as 2026 closes.",
+    tag: "Midday Pulse · AI Supercycle",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80",
+    date: "December 31, 2026",
+    read: "5 min read",
+    time: "12:21",
+    kind: "day"
+  },
+  {
     url: "/france",
     title: "🇫🇷 France",
     excerpt: "A year-end GVI read on monetary tightening, the Great Split and Europe's gigafactory race.",
