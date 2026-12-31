@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/france",
+    title: "🇫🇷 France",
+    excerpt: "A year-end GVI read on monetary tightening, the Great Split and Europe's gigafactory race.",
+    tag: "Morning Brief · Macro",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1423666639041-f56000c27a9a?auto=format&fit=crop&w=800&q=80",
+    date: "December 31, 2026",
+    read: "5 min read",
+    time: "09:21",
+    kind: "day"
+  },
+  {
     url: "/the-new-laws-of-competitive-advantage",
     title: "The New Laws of Competitive Advantage",
     excerpt: "Recursive capital concentration, accelerated computing and Gravitational Anchors are reshaping industrial competition and asymmetric returns.",
