@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2026-12-31",
+    title: "Europe Next",
+    excerpt: "On the last day of 2026, France's budget, Italy's Gigafactory bid and renewed energy pressure frame Europe's defining choice for 2027.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1459257831348-f0cdd359235f?auto=format&fit=crop&w=800&q=80",
+    date: "December 31, 2026",
+    read: "9 min read",
+    time: "14:11",
+    kind: "day"
+  },
+  {
     url: "/year-end-strategic-edition-the-inflection-point",
     title: "Year-end Strategic Edition: The Inflection Point",
     excerpt: "Monetary tightening, industrial protectionism and AI expansion are becoming mutually reinforcing — repricing the Supercycle.",
