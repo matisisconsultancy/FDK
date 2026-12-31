@@ -49,7 +49,7 @@ The year-end investment landscape challenges the assumption that technological l
 European equity closing returns and approximate year-to-date observations for US equities and commodities.THE VELOCITY EDGE — CLOSING OF THE DAY FDK
 THE PRICE OF ECONOMIC POWER
 Why the Convergence of Monetary Restraint, Resource Nationalism and the AI Investment Supercycle Will Redefine Global Capital Returns in 2027
-MTHURSDAY, 31 DECEMBER 2026 | FDK
+THURSDAY, 31 DECEMBER 2026 | FDK
 Year-End Strategic Edition · Global Financial Markets · Industrial AI · EUROPE NEXT
 THE BIG TAKE
 The final trading session of 2026 may prove more revealing about the economics of 2027 than the extraordinary technological announcements that dominated the past twelve months.
