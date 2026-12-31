@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-laws-of-competitive-advantage",
+    title: "The New Laws of Competitive Advantage",
+    excerpt: "Recursive capital concentration, accelerated computing and Gravitational Anchors are reshaping industrial competition and asymmetric returns.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&q=80",
+    date: "December 31, 2026",
+    read: "4 min read",
+    time: "09:13",
+    kind: "day"
+  },
+  {
     url: "/the-next-frontier-of-alpha",
     title: "The Next Frontier of Alpha",
     excerpt: "How industrial AI, capital reallocation and scarcity will reshape global valuations through 2030.",
