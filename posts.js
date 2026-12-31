@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/investors-distinguish-technological-competitiveness-from-project-bankability",
+    title: "Investors: Distinguish Technological Competitiveness From Project Bankability.",
+    excerpt: "Five bids, four countries, three gigafactories — and a widening gap between European procurement conditions and private-sector investment economics.",
+    tag: "Midday Pulse · AI Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80",
+    date: "December 31, 2026",
+    read: "4 min read",
+    time: "18:01",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2026-12-31",
     title: "Europe Next",
     excerpt: "On the last day of 2026, France's budget, Italy's Gigafactory bid and renewed energy pressure frame Europe's defining choice for 2027.",
