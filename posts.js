@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/year-end-strategic-edition-the-inflection-point",
+    title: "Year-end Strategic Edition: The Inflection Point",
+    excerpt: "Monetary tightening, industrial protectionism and AI expansion are becoming mutually reinforcing — repricing the Supercycle.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1434626881859-194d67b2b86f?auto=format&fit=crop&w=800&q=80",
+    date: "December 31, 2026",
+    read: "5 min read",
+    time: "13:21",
+    kind: "day"
+  },
+  {
     url: "/the-new-geography-of-economic-power-2026-12-31",
     title: "The New Geography of Economic Power",
     excerpt: "NRG anchors AI power, Xiaomi advances generalist robotics, and Reuters exposes China's semiconductor dependence as 2026 closes.",
