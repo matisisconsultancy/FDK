@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-next-frontier-of-alpha",
+    title: "The Next Frontier of Alpha",
+    excerpt: "How industrial AI, capital reallocation and scarcity will reshape global valuations through 2030.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1460574283810-2aab119d8511?auto=format&fit=crop&w=800&q=80",
+    date: "December 31, 2026",
+    read: "4 min read",
+    time: "09:01",
+    kind: "day"
+  },
+  {
     url: "/todays-american-petroleum-inventory-report-delivered-a-material-surprise",
     title: "Today’s American Petroleum Inventory Report Delivered a Material Surprise.",
     excerpt: "Markets are repricing technological leadership against the rising cost of financing it — the defining challenge of 2027.",
