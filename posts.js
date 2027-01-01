@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-price-of-productivity",
+    title: "The Price of Productivity",
+    excerpt: "The 2027 equation linking AI, equilibrium interest rates and capital productivity.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1535320903710-d993d3d77d29?auto=format&fit=crop&w=800&q=80",
+    date: "January 1, 2027",
+    read: "5 min read",
+    time: "13:39",
+    kind: "day"
+  },
+  {
     url: "/the-new-economic-order-of-ai",
     title: "The New Economic Order of AI",
     excerpt: "China's first draft AI law and Washington's export-control push mark a contest between entire economic systems.",
