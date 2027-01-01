@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/semiconductor-equipment-opportunity-versus-energy-risks",
+    title: "Semiconductor Equipment Opportunity Versus Energy Risks",
+    excerpt: "The first major release of 2027 exposes the increasingly asymmetric distribution of AI-era economic returns.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=800&q=80",
+    date: "January 1, 2027",
+    read: "5 min read",
+    time: "10:11",
+    kind: "day"
+  },
+  {
     url: "/global-financial-intelligence-new-year-strategic-edition",
     title: "Global Financial Intelligence: New Year Strategic Edition",
     excerpt: "Three structural rotations — capital productivity, geography and sustainable profits — could define the 2027 investment landscape.",
