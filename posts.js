@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-emerging-market-for-ai-infrastructure-debt",
+    title: "The Emerging Market for AI Infrastructure Debt",
+    excerpt: "A second NIB loan to Verda signals a new model for financing European computational power.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?auto=format&fit=crop&w=800&q=80",
+    date: "January 1, 2027",
+    read: "3 min read",
+    time: "17:43",
+    kind: "day"
+  },
+  {
     url: "/europe-next-2027-01-01",
     title: "Europe Next",
     excerpt: "Why AI must become the foundation of European productivity, financial sovereignty and economic power in 2027.",
