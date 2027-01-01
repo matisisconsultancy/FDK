@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-battle-for-the-next-economic-order",
+    title: "The Battle for the Next Economic Order",
+    excerpt: "Sovereign capital turns towards Asia and AI as technological leadership stops guaranteeing superior financial returns.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1515378960530-7c0da6231fb1?auto=format&fit=crop&w=800&q=80",
+    date: "January 1, 2027",
+    read: "4 min read",
+    time: "09:46",
+    kind: "day"
+  },
+  {
     url: "/investors-distinguish-technological-competitiveness-from-project-bankability",
     title: "Investors: Distinguish Technological Competitiveness From Project Bankability.",
     excerpt: "Five bids, four countries, three gigafactories — and a widening gap between European procurement conditions and private-sector investment economics.",
