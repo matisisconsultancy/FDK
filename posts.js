@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-economic-order-of-ai",
+    title: "The New Economic Order of AI",
+    excerpt: "China's first draft AI law and Washington's export-control push mark a contest between entire economic systems.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=800&q=80",
+    date: "January 1, 2027",
+    read: "5 min read",
+    time: "12:35",
+    kind: "day"
+  },
+  {
     url: "/the-new-hierarchy-of-european-finance",
     title: "The New Hierarchy of European Finance",
     excerpt: "European banking enters 2027 with capital discipline, not balance-sheet expansion, becoming the decisive competitive advantage.",
