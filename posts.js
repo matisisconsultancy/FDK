@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-hierarchy-of-european-finance",
+    title: "The New Hierarchy of European Finance",
+    excerpt: "European banking enters 2027 with capital discipline, not balance-sheet expansion, becoming the decisive competitive advantage.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    date: "January 1, 2027",
+    read: "9 min read",
+    time: "10:35",
+    kind: "day"
+  },
+  {
     url: "/semiconductor-equipment-opportunity-versus-energy-risks",
     title: "Semiconductor Equipment Opportunity Versus Energy Risks",
     excerpt: "The first major release of 2027 exposes the increasingly asymmetric distribution of AI-era economic returns.",
