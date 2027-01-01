@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/new-year-strategic-edition-the-inflection-point",
+    title: "New Year Strategic Edition: The Inflection Point",
+    excerpt: "Sovereign capital rotates, South Korea captures the AI dividend, and a 5.21% Treasury yield resets global investment economics.",
+    tag: "Midday Pulse · Capital",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80",
+    date: "January 1, 2027",
+    read: "4 min read",
+    time: "15:03",
+    kind: "day"
+  },
+  {
     url: "/the-price-of-productivity",
     title: "The Price of Productivity",
     excerpt: "The 2027 equation linking AI, equilibrium interest rates and capital productivity.",
