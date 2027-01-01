@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-geography-of-capital-returns",
+    title: "The New Geography of Capital Returns",
+    excerpt: "The first phase of the AI Supercycle changed the economics of technology; the second will change the geography of wealth.",
+    tag: "The Close · Industrial AI",
+    slot: "The Close",
+    image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=800&q=80",
+    date: "January 1, 2027",
+    read: "5 min read",
+    time: "19:43",
+    kind: "night"
+  },
+  {
     url: "/the-emerging-market-for-ai-infrastructure-debt",
     title: "The Emerging Market for AI Infrastructure Debt",
     excerpt: "A second NIB loan to Verda signals a new model for financing European computational power.",
