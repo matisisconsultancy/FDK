@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/europe-next-2027-01-01",
+    title: "Europe Next",
+    excerpt: "Why AI must become the foundation of European productivity, financial sovereignty and economic power in 2027.",
+    tag: "In Focus · Macro",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&w=800&q=80",
+    date: "January 1, 2027",
+    read: "8 min read",
+    time: "15:26",
+    kind: "day"
+  },
+  {
     url: "/new-year-strategic-edition-the-inflection-point",
     title: "New Year Strategic Edition: The Inflection Point",
     excerpt: "Sovereign capital rotates, South Korea captures the AI dividend, and a 5.21% Treasury yield resets global investment economics.",
