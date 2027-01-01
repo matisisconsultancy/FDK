@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/global-financial-intelligence-new-year-strategic-edition",
+    title: "Global Financial Intelligence: New Year Strategic Edition",
+    excerpt: "Three structural rotations — capital productivity, geography and sustainable profits — could define the 2027 investment landscape.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
+    date: "January 1, 2027",
+    read: "5 min read",
+    time: "09:56",
+    kind: "day"
+  },
+  {
     url: "/the-battle-for-the-next-economic-order",
     title: "The Battle for the Next Economic Order",
     excerpt: "Sovereign capital turns towards Asia and AI as technological leadership stops guaranteeing superior financial returns.",
