@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/can-stellantis-regain-its-competitive-edge",
+    title: "Can Stellantis Regain Its Competitive Edge?",
+    excerpt: "Applying the Global Velocity Index to Stellantis, five competitive challenges frame a high-risk turnaround priced at €2.89 a share.",
+    tag: "Morning Brief · Autos",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1550565118-3a14e8d0386f?auto=format&fit=crop&w=800&q=80",
+    date: "January 2, 2027",
+    read: "5 min read",
+    time: "09:35",
+    kind: "day"
+  },
+  {
     url: "/the-new-geography-of-competitive-advantage",
     title: "The New Geography of Competitive Advantage",
     excerpt: "The Global Velocity Index measures the speed at which innovation, capital and computing become durable economic value.",
