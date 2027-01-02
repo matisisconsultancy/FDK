@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-economics-of-competitive-power",
+    title: "The New Economics of Competitive Power",
+    excerpt: "2027 opens with simultaneous escalation in the contest for energy, intelligence and productive capital.",
+    tag: "Morning Brief · Macro",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1516357231954-91487b459602?auto=format&fit=crop&w=800&q=80",
+    date: "January 2, 2027",
+    read: "5 min read",
+    time: "08:11",
+    kind: "day"
+  },
+  {
     url: "/the-new-geography-of-capital-returns",
     title: "The New Geography of Capital Returns",
     excerpt: "The first phase of the AI Supercycle changed the economics of technology; the second will change the geography of wealth.",
