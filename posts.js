@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/u-s-china-ai-watch",
+    title: "U.s.: China AI Watch",
+    excerpt: "The 2027 AI race is now an asymmetric contest between American capital concentration and Chinese industrial deployment.",
+    tag: "Midday Pulse · AI",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80",
+    date: "January 2, 2027",
+    read: "5 min read",
+    time: "13:45",
+    kind: "day"
+  },
+  {
     url: "/2026-reported-losses",
     title: "2026 Reported Losses",
     excerpt: "Two developments — the RBI's Chief AI Officer recruitment and Italy's 85-hour banking suspension — reveal an emerging asymmetry between machine-speed markets and human-speed supervision.",
