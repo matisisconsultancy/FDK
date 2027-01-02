@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-economics-of-financial-sovereignty",
+    title: "The Economics of Financial Sovereignty",
+    excerpt: "Europe's new merger guidelines take effect as Italian banking consolidation accelerates into a decisive January.",
+    tag: "In Focus · Capital",
+    slot: "In Focus",
+    image: "https://images.unsplash.com/photo-1524749292158-7540c2494485?auto=format&fit=crop&w=800&q=80",
+    date: "January 2, 2027",
+    read: "9 min read",
+    time: "11:31",
+    kind: "day"
+  },
+  {
     url: "/can-stellantis-regain-its-competitive-edge",
     title: "Can Stellantis Regain Its Competitive Edge?",
     excerpt: "Applying the Global Velocity Index to Stellantis, five competitive challenges frame a high-risk turnaround priced at €2.89 a share.",
