@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-price-of-computational-sovereignty",
+    title: "The Price of Computational Sovereignty",
+    excerpt: "US export controls become law as China Mobile funds 11,000 domestic AI accelerators — the AI Supercycle enters a capital-intensive phase.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1486304873000-235643847519?auto=format&fit=crop&w=800&q=80",
+    date: "January 2, 2027",
+    read: "5 min read",
+    time: "11:51",
+    kind: "day"
+  },
+  {
     url: "/the-economics-of-financial-sovereignty",
     title: "The Economics of Financial Sovereignty",
     excerpt: "Europe's new merger guidelines take effect as Italian banking consolidation accelerates into a decisive January.",
