@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/si",
+    title: "SÌ",
+    excerpt: "Energy, capital and intelligence have become the interconnected foundations of European economic power — and all three are now under stress.",
+    tag: "Midday Pulse · Macro",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1518544866330-4e716499f800?auto=format&fit=crop&w=800&q=80",
+    date: "January 2, 2027",
+    read: "5 min read",
+    time: "14:39",
+    kind: "day"
+  },
+  {
     url: "/gvi-global-cities-signature-survey-2027-01-02",
     title: "GVI Global Cities: Signature Survey",
     excerpt: "Singapore holds the GVI lead at 93.08 as Seoul closes on record chip exports and Europe enters its AI Gigafactory test.",
