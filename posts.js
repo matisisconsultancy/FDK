@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-new-geography-of-competitive-advantage",
+    title: "The New Geography of Competitive Advantage",
+    excerpt: "The Global Velocity Index measures the speed at which innovation, capital and computing become durable economic value.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80",
+    date: "January 2, 2027",
+    read: "5 min read",
+    time: "08:58",
+    kind: "day"
+  },
+  {
     url: "/the-next-economy-research-centre-2027-01-02",
     title: "**THE NeXT ECONOMY RESEARCH CENTRE**",
     excerpt: "How the convergence of AI, sovereign wealth and energy scarcity is redrawing the global map of economic power.",
