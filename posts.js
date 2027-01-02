@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/2026-reported-losses",
+    title: "2026 Reported Losses",
+    excerpt: "Two developments — the RBI's Chief AI Officer recruitment and Italy's 85-hour banking suspension — reveal an emerging asymmetry between machine-speed markets and human-speed supervision.",
+    tag: "Midday Pulse · Central Banks",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    date: "January 2, 2027",
+    read: "5 min read",
+    time: "13:37",
+    kind: "day"
+  },
+  {
     url: "/the-price-of-computational-sovereignty",
     title: "The Price of Computational Sovereignty",
     excerpt: "US export controls become law as China Mobile funds 11,000 domestic AI accelerators — the AI Supercycle enters a capital-intensive phase.",
