@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/gvi-global-cities-signature-survey-2027-01-02",
+    title: "GVI Global Cities: Signature Survey",
+    excerpt: "Singapore holds the GVI lead at 93.08 as Seoul closes on record chip exports and Europe enters its AI Gigafactory test.",
+    tag: "Midday Pulse · Cities",
+    slot: "Midday Pulse",
+    image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80",
+    date: "January 2, 2027",
+    read: "5 min read",
+    time: "13:54",
+    kind: "day"
+  },
+  {
     url: "/u-s-china-ai-watch",
     title: "U.s.: China AI Watch",
     excerpt: "The 2027 AI race is now an asymmetric contest between American capital concentration and Chinese industrial deployment.",

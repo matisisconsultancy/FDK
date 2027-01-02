@@ -211,7 +211,8 @@ window.GVI_DATA = {
       "gvi-corporate-benchmark-2026-12-26",
       "gvi-global-cities-signature-survey-2026-12-26",
       "global-velocity-index-the-big-take-2026-12-29",
-      "the-next-economy-research-centre-2027-01-02"
+      "the-next-economy-research-centre-2027-01-02",
+      "gvi-global-cities-signature-survey-2027-01-02"
     ]
   },
   "daily": {
@@ -3047,56 +3048,56 @@ window.GVI_DATA = {
     }
   },
   "today": {
-    "date": "2026-12-29",
-    "edition": "Morning Brief",
-    "thesis": "Global Velocity Index: The Big Take",
-    "subtitle": "America's AI infrastructure financing, OpenAI's reported monetization challenges, Italy's gigafactory setback and deteriorating South Korean confidence expose the defining contradiction of 2027: technological acceleration without proportionate economic conversion.",
-    "standfirst": "Technology determines what is possible. Capital determines what can be built. Economic returns determine what can endure.",
+    "date": "2027-01-02",
+    "edition": "Midday Pulse",
+    "thesis": "GVI Global Cities: Signature Survey",
+    "subtitle": "The first global edition of 2027 finds Singapore holding the lead at 93.08, Seoul closing fast on record chip exports, and Europe entering its AI capital-formation test.",
+    "standfirst": "The future belongs to cities where intelligence accelerates, capital compounds and human potential expands.",
     "velocityReading": null,
     "strip": [
       {
-        "label": "FDK Global Velocity Index (provisional)",
-        "value": "108.00",
+        "label": "Singapore GVI",
+        "value": "93.08",
+        "delta": "-0.03",
+        "trend": "down"
+      },
+      {
+        "label": "Seoul GVI",
+        "value": "92.27",
+        "delta": "+0.12",
+        "trend": "up"
+      },
+      {
+        "label": "Seoul Urban Velocity",
+        "value": "99.1",
         "delta": null,
         "trend": "flat"
       },
       {
-        "label": "TeraWulf financing (10.25% coupon)",
-        "value": "$5.25B",
-        "delta": null,
-        "trend": "flat"
-      },
-      {
-        "label": "OpenAI quarterly cash burn (reported)",
-        "value": "$13.5B",
-        "delta": null,
-        "trend": "flat"
-      },
-      {
-        "label": "Global equity fund inflows",
-        "value": "+$54.39B",
+        "label": "Korea Dec chip exports (YoY)",
+        "value": "+258.5%",
         "delta": null,
         "trend": "up"
       },
       {
-        "label": "South Korea all-industry sentiment",
-        "value": "100.7",
-        "delta": "-2.8",
-        "trend": "down"
+        "label": "China manufacturing PMI",
+        "value": "49.5",
+        "delta": null,
+        "trend": "flat"
       }
     ],
     "source": {
-      "title": "Global Velocity Index: The Big Take",
-      "url": "/global-velocity-index-the-big-take-2026-12-29",
-      "date": "2026-12-29",
-      "slot": "Morning Brief"
+      "title": "GVI Global Cities: Signature Survey",
+      "url": "/gvi-global-cities-signature-survey-2027-01-02",
+      "date": "2027-01-02",
+      "slot": "Midday Pulse"
     },
     "notes": [
       {
-        "title": "Global Velocity Index: The Big Take",
-        "url": "/global-velocity-index-the-big-take-2026-12-29",
-        "slot": "Morning Brief",
-        "headline": "The GVI holds its provisional 108.00 headline while the United States (94.0), China (91.2) and South Korea (88.8) lead the country rankings; the note frames 2027 around capital productivity rather than capital availability."
+        "title": "GVI Global Cities: Signature Survey",
+        "url": "/gvi-global-cities-signature-survey-2027-01-02",
+        "slot": "Midday Pulse",
+        "headline": "Singapore leads the GVI Global Cities survey at 93.08, Seoul closes at 92.27, and New York (91.55) and London (91.19) follow."
       }
     ]
   },
