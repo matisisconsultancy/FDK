@@ -4,7 +4,7 @@
     "tagline": "The Velocity Edge · by FDK",
     "scale": "0–100",
     "source": "FDK Velocity Intelligence Platform",
-    "updated": "2026-12-29",
+    "updated": "2027-01-02",
     "notesIngested": [
       "the-ai-trade-is-repricing-the-worlds-cost-of-capital",
       "the-ai-supercycle-meets-the-full-equation",
@@ -206,7 +206,8 @@
       "global-velocity-index-the-big-take-2026-12-26",
       "gvi-corporate-benchmark-2026-12-26",
       "gvi-global-cities-signature-survey-2026-12-26",
-      "global-velocity-index-the-big-take-2026-12-29"
+      "global-velocity-index-the-big-take-2026-12-29",
+      "the-next-economy-research-centre-2027-01-02"
     ]
   },
   "daily": {
@@ -3559,33 +3560,69 @@
     }
   },
   "nextEconomy": {
-    "asOf": "2026-12-09",
+    "asOf": "2027-01-02",
     "title": "Next Economy Dashboard",
-    "hypothesis": "The next decade will not be defined by who builds the most powerful intelligence, but by who redesigns the economy around it.",
+    "hypothesis": "Could accelerated computing and specialized libraries reduce the marginal requirement for physical capital by unlocking capacity embedded in existing assets? (Intelligence–Capital Substitution Effect, measured by the Intelligence Capital Substitution Ratio, ICSR)",
     "rows": [
       {
-        "k": "The Inference Economy",
-        "latest": null,
-        "trend": null,
-        "reading": "Intelligence becomes an increasingly affordable and ubiquitous factor of production."
+        "k": "Global sovereign wealth fund assets",
+        "latest": "$17T+",
+        "trend": "flat",
+        "reading": "Reported stock of long-duration state capital; distinct from annual investment flows."
       },
       {
-        "k": "The Intelligent Industrial Economy",
-        "latest": null,
-        "trend": null,
-        "reading": "Artificial intelligence transforms the economics of the physical world."
+        "k": "State-owned technology investment, 2026",
+        "latest": "$62.3B",
+        "trend": "flat",
+        "reading": "Sovereign capital is rotating geographically rather than simply growing."
       },
       {
-        "k": "The Great Capital Migration",
-        "latest": null,
-        "trend": null,
-        "reading": "Investment shifts towards businesses that can turn technological acceleration into sustainable cash flows and superior returns on capital."
+        "k": "State-owned investment, China",
+        "latest": "4× annual increase",
+        "trend": "up",
+        "reading": "Reported fourfold rise in state-owned investment."
+      },
+      {
+        "k": "State-owned investment, United States",
+        "latest": "−18.9%",
+        "trend": "down",
+        "reading": "Reported decline, the counterpart to China's rise."
+      },
+      {
+        "k": "Huawei Cloud decoding latency",
+        "latest": "−49.4%",
+        "trend": "up",
+        "reading": "Intelligence accelerating itself, but the benchmark is selected and company-generated, so leadership is not independently verified."
+      },
+      {
+        "k": "DeepMind electricity-network optimization speed-up",
+        "latest": "100–1,000×",
+        "trend": "up",
+        "reading": "Earlier research on selected simulations, suggesting intelligence can raise the productivity of existing infrastructure."
+      },
+      {
+        "k": "Electricity cost differential, 200 MW Gigafactory (5 years)",
+        "latest": "€788.4M",
+        "trend": "up",
+        "reading": "Illustrative: every €10/MWh adds €15.8M a year at a 90% load factor, so energy is the new economic geography."
+      },
+      {
+        "k": "European AI Gigafactory competition",
+        "latest": "€30B+ total; €20B+ private",
+        "trend": "flat",
+        "reading": "No new qualification decision, award or financing closure is established."
+      },
+      {
+        "k": "ICSR (illustrative €1bn programme, 15% CapEx avoided)",
+        "latest": "1.80×",
+        "trend": "flat",
+        "reading": "€150.0M avoided against €83.6M of AI expenditure gives €66.4M net present savings. Hypothetical ten-year scenario, original and empirically unvalidated."
       }
     ],
     "source": {
-      "title": "THE NeXT ECONOMY RESEARCH CENTRE",
-      "url": "/the-next-economy-research-centre-2026-12-09",
-      "date": "2026-12-09",
+      "title": "**THE NeXT ECONOMY RESEARCH CENTRE**",
+      "url": "/the-next-economy-research-centre-2027-01-02",
+      "date": "2027-01-02",
       "slot": "Morning Brief"
     }
   }

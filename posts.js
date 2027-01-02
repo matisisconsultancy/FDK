@@ -7,6 +7,18 @@
    ============================================================ */
 window.FDK_POSTS = [
   {
+    url: "/the-next-economy-research-centre-2027-01-02",
+    title: "**THE NeXT ECONOMY RESEARCH CENTRE**",
+    excerpt: "How the convergence of AI, sovereign wealth and energy scarcity is redrawing the global map of economic power.",
+    tag: "Morning Brief · Capital",
+    slot: "Morning Brief",
+    image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80",
+    date: "January 2, 2027",
+    read: "5 min read",
+    time: "08:24",
+    kind: "day"
+  },
+  {
     url: "/the-new-economics-of-competitive-power",
     title: "The New Economics of Competitive Power",
     excerpt: "2027 opens with simultaneous escalation in the contest for energy, intelligence and productive capital.",
